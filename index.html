@@ -21,6 +21,7 @@ body{margin:0}img{max-width:100%}[hidden]{display:none!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0F1217;--surface:#171C24;--ink:#EDF0F5;--muted:#9BA6B5;--line:#2A323E;
   --accent:#FF6477;--accent-ink:#2A0309;--desk:#0A0D11;color-scheme:dark}}
+:root[data-theme="light"]{color-scheme:light}
 :root[data-theme="dark"]{
   --bg:#0F1217;--surface:#171C24;--ink:#EDF0F5;--muted:#9BA6B5;--line:#2A323E;
   --accent:#FF6477;--accent-ink:#2A0309;--desk:#0A0D11;color-scheme:dark}
@@ -184,12 +185,89 @@ summary h2{display:inline}
 .fb2 ul{margin:0;padding:8px 12px 8px 28px;font-size:calc(13px*var(--f-point,1));line-height:1.55;color:#1B2230}.fb2 li{overflow-wrap:anywhere}.fb2 li+li{margin-top:2px}
 .aim small{font-size:13px;font-weight:700;margin-bottom:2px;color:#5A6577;display:block}
 .flow{position:relative;width:1059px}
+.kpick{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.kpick .btn{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:78px;padding:8px 8px 6px;font-size:12px;line-height:1.2}.kpick .btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pkmsg{background:#FFF6D6;border:2px solid #E0A100;border-radius:10px;padding:10px 12px;font-size:16px;line-height:1.5;color:#3A2D00}
+.pkgrid{display:grid;gap:6px;margin:6px 0}.pkgrid .gh{font:700 16px var(--mono);text-align:center;background:var(--ink);color:var(--bg);border-radius:6px;padding:3px}.pkgrid .gr{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;background:var(--ink);color:var(--bg);border-radius:6px}.pkgrid .gr small{font-size:10px;opacity:.85}
+.pkgrid .gc{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:96px;border:2px dashed #AEB8C6;border-radius:10px;background:var(--bg);color:var(--ink);padding:6px 4px 14px;cursor:pointer;font-family:inherit;border-bottom:7px solid #8B95A5}
+.pkgrid .gc.has{border-style:solid;border-bottom:7px solid #6B7686;box-shadow:0 2px 0 rgba(0,0,0,.08)}.pkgrid .gc.sel{outline:4px solid #E0A100;outline-offset:2px;animation:pkb .9s ease-in-out infinite alternate}@keyframes pkb{to{transform:translateY(-3px)}}
+.pkgrid .gc i{position:absolute;right:5px;bottom:-1px;font:700 10px var(--mono);color:var(--muted);font-style:normal}.pkgrid .gc small{font-size:11px;font-weight:700;border-radius:4px;padding:0 6px}.pkgrid .gm{font-size:13px;font-weight:700;overflow-wrap:anywhere;text-align:center;line-height:1.25}.pkgrid .gp{font-size:13px;color:var(--muted)}.pkgrid .gi{display:flex;min-height:34px}
+.kic{display:flex;align-items:center;justify-content:center;background:#F3F5F8;border-radius:8px}.shfoot{display:flex;align-items:center;justify-content:center;gap:10px;margin:8px 0 0;padding:7px 12px;border-radius:10px;background:repeating-linear-gradient(90deg,#E9EDF2 0 18px,#DFE4EB 18px 36px);color:#3C4757;font-size:14px;font-weight:700}
+.shsign{display:flex;align-items:center;gap:14px;background:var(--dc,#111827);color:#fff;border-radius:12px;padding:10px 18px;margin:0 0 10px;box-shadow:0 3px 0 rgba(0,0,0,.18)}.shsign .shi{display:flex}.shsign .sht1{font-size:26px;font-weight:800;line-height:1.2}.shsign .sht2{margin-left:auto;font-size:12px;opacity:.9}
+.fx-sav .sbd{background:repeating-linear-gradient(90deg,rgba(10,124,140,.08) 0 2px,transparent 2px 46px),#fffc}.fx-sav .spl{height:12px;background:linear-gradient(#2B3846,#161E27);box-shadow:0 -2px 0 #35C4D6 inset}
+.fx-kaden .sbd{background:linear-gradient(#fff9,#FBE9D4cc)}.fx-kaden .spl{height:18px;background:repeating-linear-gradient(90deg,#C99A66 0 36px,#B98A56 36px 38px);border-radius:3px;box-shadow:0 5px 0 rgba(0,0,0,.18)}
+.fx-joho .sbd{background:linear-gradient(#fffc,#E8E4FA)}.fx-joho .spl{height:12px;background:linear-gradient(#E3C79A,#C9A56F);border-radius:3px}.fx-joho .spl::before,.fx-joho .spl::after{content:"";position:absolute;top:100%;width:8px;height:12px;background:#8D7448}.fx-joho .spl::before{left:12px}.fx-joho .spl::after{right:12px}
+.fx-tsushin .sbd{background:linear-gradient(115deg,#fffd 0 40%,#E4F3DC 40% 46%,#F4FAEF 46%);border-color:#9DC58A}.fx-tsushin .spl{height:14px;background:linear-gradient(#fff,#D3DBD0);border-radius:7px;box-shadow:0 2px 0 #9DB08F}
+.sn{position:absolute}.sart{position:absolute;left:0;right:0;top:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:0;filter:drop-shadow(0 5px 3px rgba(15,23,42,.28))}.pa{display:block}.pph{width:90%;height:100%;background:center bottom/contain no-repeat}
+.stag{position:absolute;left:2px;right:2px;height:84px;background:#fff;border:2px solid;border-radius:8px;overflow:hidden;box-shadow:0 2px 0 rgba(0,0,0,.12);display:flex;flex-direction:column}
+.stb{display:flex;justify-content:space-between;align-items:center;padding:1px 8px;font-size:12px;line-height:17px;flex:none}.stb b{font-family:var(--mono);font-size:13px}.stb span{font-weight:700}
+.stm{padding:2px 8px 0;flex:1;min-height:0;overflow:hidden}.stm small{display:block;font-size:11px;color:#3C4757;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.smd{font-family:var(--mono);font-weight:700;line-height:1.15;color:#111827;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sft{font-size:11px;color:#2A3646;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spr{padding:0 8px 3px;font:700 calc(18px*var(--f-price,1)) var(--mono);color:var(--pc,#B0102A);line-height:1.1}.spr small{font:500 10px var(--f);color:#5A6577;margin-left:3px}
+.shr2{display:grid;grid-template-columns:78px 150px 1fr;gap:10px;align-items:baseline;border-bottom:1px solid #D6DBE3;padding:4px 4px;font-size:13px}.shr2 .sht{padding:1px 0}.shpt{grid-column:1/-1;font-size:12px;color:#3C4757;padding:0 4px 2px 80px}
+.sin{position:absolute;left:0;top:0;z-index:2;display:flex;align-items:center;gap:3px;background:#111827;color:#fff;border-radius:6px;padding:2px 8px 2px 4px;font-size:12px;font-weight:700}.sin i{font-style:normal;background:#fff;color:#111827;border-radius:50%;min-width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.sgd{position:absolute;left:5px;right:5px;display:flex;flex-direction:column;gap:2px}.sgd small{font-size:11px;color:#3C4757;font-weight:700;line-height:16px}
+.sg{display:flex;align-items:center;gap:6px;height:22px;background:#fff;border:2px solid;border-radius:7px;padding:0 4px;font-size:calc(12px*var(--f-label,1));font-weight:700;overflow:hidden;white-space:nowrap}.sg i{font-style:normal;flex:none;border-radius:50%;min-width:17px;height:17px;display:inline-flex;align-items:center;justify-content:center;font-size:11px}.sg .sgl{flex:1;overflow:hidden;text-overflow:ellipsis}.sg b{flex:none;font:700 12px var(--mono);border-radius:4px;padding:0 6px}
+.smw{margin:4px 0 8px}.smw small{font-size:12px;font-weight:500;color:#5A6577}
+.smap{display:grid;gap:8px}.smh{font:700 16px var(--mono);text-align:center;background:#111827;color:#fff;border-radius:7px;padding:3px}.smr{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#111827;color:#fff;border-radius:7px;font-size:14px}.smr small{font-size:10px;color:#fff;opacity:.85}
+.smrole{position:absolute;right:6px;top:6px;font-style:normal;font-size:12px;font-weight:800;background:#111827;color:#fff;border-radius:5px;padding:0 8px;line-height:20px}.smtag{display:flex;justify-content:space-between;width:100%;padding:1px 8px;border-radius:5px;font-size:12px;margin-top:4px}.smtag b{font:800 15px var(--mono)}.smmd{font:700 14px var(--mono)!important;color:#111827}.smx{display:flex;align-items:center;gap:4px;font-size:12px;color:#3C4757;margin-top:2px}.smx i{font-style:normal;width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:800 13px var(--f)}
+.smc{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;min-height:210px;background:#fff;border:3px solid;border-bottom:8px solid #8B95A5;border-radius:10px;padding:6px 4px 6px;text-align:center}.smc.e{background:transparent;border:2px dashed #C3CBD6;border-bottom:8px solid #DDE2E9;opacity:.7}.smc b{font:700 15px var(--mono);color:#111827}.smc span{font-size:12px;color:#2A3646;overflow-wrap:anywhere;line-height:1.2}.sma{display:flex;align-items:flex-end;justify-content:center;filter:drop-shadow(0 3px 2px rgba(15,23,42,.25))}
+.smn{position:absolute;left:-10px;top:-12px;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 22px var(--f);font-style:normal;box-shadow:0 0 0 4px #fff}
+.ch{border:3px solid;border-radius:14px;overflow:hidden;background:#fff;margin:10px 0;break-inside:avoid}
+.chh{display:flex;align-items:center;gap:12px;padding:8px 16px;font-weight:800}.chn{font-size:22px;background:#fff;color:#111827;border-radius:999px;padding:0 16px;line-height:34px}.chr{background:#111827;color:#fff;border-radius:6px;padding:0 10px;font-size:14px;line-height:26px}.cht{font-size:21px;flex:1}.chs{font:800 20px var(--mono);background:#fff;color:#111827;border-radius:8px;padding:0 12px;line-height:34px}
+.chb{display:grid;grid-template-columns:230px 1fr;gap:16px;padding:14px 16px}.cl{display:flex;flex-direction:column;gap:8px}.cpa{display:flex;flex-direction:column;align-items:center;filter:drop-shadow(0 4px 3px rgba(15,23,42,.25))}.cpb{width:100%;height:9px;border-radius:3px;background:linear-gradient(#8B95A5,#5E6877);margin-top:-1px}.cpa svg{display:block}
+.ctag{border:2px solid;border-radius:8px;overflow:hidden;background:#fff}.ctb{display:flex;justify-content:space-between;padding:2px 10px;font-size:13px}.ctb b{font:700 15px var(--mono)}.ctm{padding:4px 10px 0}.ctm small{display:block;font-size:12px;color:#3C4757}.cmd{font:700 21px var(--mono);color:#111827;overflow-wrap:anywhere}.cft{font-size:13px;color:#2A3646}.cpr{padding:0 10px 6px;font:700 22px var(--mono);color:var(--pc,#B0102A)}.cpr small{font:500 11px var(--f);color:#5A6577;margin-left:4px}
+.cr{display:flex;flex-direction:column;gap:10px;min-width:0}.cpt{background:#FFF6D6;border-left:6px solid #E0A100;border-radius:8px;padding:8px 12px;font-size:16px;line-height:1.55;font-weight:600}
+.clb{display:inline-block;font-size:14px;font-weight:800;color:#fff;border-radius:6px;padding:0 10px;line-height:24px;margin-right:8px;flex:none}.clb.y{background:#B7791F}.clb.b{background:#2F6FDB}.clb.g{background:#1F8A4C}.clb.r{background:#D62839}
+.cbh{font-size:15px;font-weight:800;color:#3C4757}
+.cbr{border:3px solid;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;background:#fff}
+.cbt{display:flex;align-items:center;gap:10px}.cbn{flex:none;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:800}.cbk{flex:1;font-size:19px;font-weight:800;line-height:1.35}.cbk small{font-size:13px;font-weight:600;color:#5A6577;margin:0 4px}
+.cbd{flex:none;display:flex;align-items:center;gap:8px;border:2.5px solid;border-radius:10px;padding:4px 10px 4px 8px;background:#F8FAFC}.cbd::before{content:"▶";color:#111827;font-size:16px;margin-right:2px}.cbm{display:flex;align-items:flex-end}.cbg{display:flex;flex-direction:column;align-items:center;gap:1px}.cbg small{font-size:10px;color:#5A6577}.cbg b{font:800 16px var(--mono);border-radius:5px;padding:0 8px}.cbq{display:flex;flex-direction:column;font:700 14px var(--mono);max-width:128px;overflow-wrap:anywhere;line-height:1.2}.cbq small{font:700 12px var(--f);color:#111827}
+.cbl{display:flex;align-items:flex-start;gap:6px;font-size:16px;line-height:1.55}.cq{display:flex;gap:8px;align-items:baseline}.cq i{font-style:normal;font-weight:800;color:#2F6FDB;font-size:14px}.cta{font-weight:600}
+.cgoal{background:#FDECEE;border-left:6px solid #D62839;border-radius:8px;padding:10px 12px;font-size:16px;line-height:1.6;font-weight:600}
+.mlab{position:absolute;box-sizing:border-box;z-index:5;background:#fff;border:2.5px solid #2F62C9;border-radius:8px;padding:2px 6px;text-align:center;font:800 15px/20px var(--mono);color:#111827;display:flex;align-items:center;justify-content:center;word-break:keep-all;overflow-wrap:anywhere}
+.mkore{position:absolute;left:50%;top:-6px;transform:translateX(-50%);z-index:4;background:#D62839;color:#fff;font:900 17px/24px var(--mono);font-style:normal;border-radius:12px;padding:0 12px;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.mpl{position:absolute;left:50%;top:70px;transform:translate(-50%,-50%);width:max-content;max-width:94%;min-width:96px;box-sizing:border-box;background:rgba(15,23,42,.88);border:2.5px solid;border-radius:9px;padding:2px 8px 3px;text-align:center;z-index:2;display:flex;flex-direction:column;align-items:center;gap:0}.mpl .mpk{font:600 10px/1.05 system-ui,sans-serif;color:#AEB8C6;letter-spacing:.05em;white-space:nowrap}.mpl b{font:800 17px/1.15 var(--mono);color:#fff;white-space:nowrap}.mpl em{font:800 19px/1.1 var(--mono);color:#FFD84A;font-style:normal;white-space:nowrap}.mpr{display:flex;align-items:center;gap:6px}.mpc{font:800 11px/16px var(--mono);border-radius:5px;padding:0 7px}
+.mtag{position:absolute;left:4px;right:4px;border:2px solid;border-radius:7px;background:#fff;overflow:hidden}.mtb{display:flex;justify-content:space-between;padding:1px 8px;font-size:12px;line-height:18px}.mtb b{font:800 14px var(--mono)}.mtm{padding:2px 8px 3px;font:700 14px var(--mono);color:#111827;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sn .smn{left:-6px;top:-4px;z-index:3}.sn .smrole{right:4px;top:0;z-index:3}
+.pill.imp{background:#FFF1B8;border:2.5px solid #D62839!important;font-weight:800;font-size:calc(15px*var(--f-label,1));color:#7A0A18}
+.pgwrap [data-pv]{cursor:pointer}.pgwrap [data-pv]:hover{outline:3px dashed #FF8A00;outline-offset:2px}.pvhl{outline:5px solid #FF8A00!important;outline-offset:3px;border-radius:6px;animation:pvp 1.4s ease-in-out infinite}@keyframes pvp{50%{outline-color:#FFC46B}}
+.ezc.sel{outline:4px solid #FF8A00;outline-offset:1px}.ezgwrap{overflow-x:auto}
+.ezselw{position:relative}.ezsel{width:100%;min-height:62px;font-size:19px;font-weight:800;padding:8px 54px 8px 86px!important;text-align:left;border:3px solid var(--line,#cbd5e1);border-radius:12px;background:#fff;color:inherit;appearance:none;-webkit-appearance:none;cursor:pointer;text-overflow:ellipsis}.ezsel optgroup{font-size:15px;font-weight:800}.ezsel option{font-size:17px;font-weight:600}.ezarr{position:absolute;right:0;top:0;bottom:0;width:48px;display:flex;align-items:center;justify-content:center;font-size:18px;background:#0F1B2D;color:#fff;border-radius:0 9px 9px 0;pointer-events:none;margin:3px}.eztag{position:absolute;left:10px;top:50%;transform:translateY(-50%);font-weight:800;font-size:14px;padding:4px 10px;border-radius:999px;pointer-events:none}}
+.ezflash{box-shadow:0 0 0 3px #FF8A00;border-radius:10px}
+.ezmore{border:1px dashed var(--line,#B7C0CC);border-radius:10px;padding:6px 10px;margin:6px 0}.ezmore>summary{cursor:pointer;font-weight:700;font-size:14px;padding:6px 0}.eztier{border-left:6px solid;padding:8px 0 8px 12px;margin:10px 0;display:flex;flex-direction:column;gap:6px}.ezbig input,.ezbig textarea{font-size:18px}
+.ezq+.lvp .lvl{display:none}
+.ezgwrap{margin:8px 0}.ezgrid{display:grid;gap:6px;align-items:stretch}.ezgh{background:#111827;color:#fff;font:800 15px/28px var(--mono);text-align:center;border-radius:6px}.ezgr{display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;color:#6B7686}
+.ezc{min-height:84px;border:2px dashed #9AA6B5;border-radius:10px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px;font:inherit;color:inherit;cursor:pointer}.ezc .ezplus{font-size:28px;font-weight:900;color:#2F62C9;line-height:1}.ezc small{font-size:11px;color:#6B7686}
+.ezc.on{border:3px solid var(--c);border-style:solid;background:#F6F8FB}.ezc.on b{font:800 13px/1.2 var(--mono);word-break:break-all}.ezc.sel{box-shadow:0 0 0 3px var(--c);background:#fff}.ezc:disabled{cursor:default;opacity:.75}
+.ezselhd{font-weight:800;font-size:15px;margin:10px 0 2px;padding:4px 10px;background:#111827;color:#fff;border-radius:8px;align-self:flex-start}
+.lvp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.lvl{font-weight:700;font-size:13px}.lvb i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px}.lvp .btn[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:1px}
+.mlg{flex:none;color:#fff;font:900 13px/18px var(--mono);border-radius:5px;padding:0 6px;margin-right:6px}
+.paper.ls{padding:14px 26px 12px;gap:6px}.paper.ls .pt{font-size:calc(30px*var(--f-head,1))}.paper.ls .aim{font-size:calc(15px*var(--f-head,1));padding:4px 12px;line-height:1.35}.paper.ls .aim small{font-size:10px;margin-bottom:0}.paper.ls .band{gap:10px}.paper.ls .shfix{font-size:15px;margin:0 0 2px}.paper.ls .smw .h2p{font-size:15px;margin:0 0 2px}.paper.ls .smleg{margin-bottom:2px}.paper.ls .foot2{gap:8px}.paper.ls .dband{margin:-14px -26px 0 -36px;padding:4px 26px 4px 36px}.paper.ls .fb2 ul{padding:4px 12px 4px 26px;font-size:calc(12px*var(--f-point,1));line-height:1.4}.paper.ls .fb2 h3{padding:3px 12px}.paper.ls .pf{font-size:10px}
+.lgt{font-weight:800;color:#111827}.lg3 i{width:36px;height:9px}.lg3{font-weight:700}
+.smleg{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;font-size:13px;margin-bottom:6px;color:#3C4757}.smleg i{display:inline-block;vertical-align:middle;margin-right:6px;border-radius:3px}.lg1 i{width:36px;height:9px;background:#D62839}.lg2 i{width:36px;height:7px;background:#2F62C9}.lgn{font-size:11px;color:#8A94A3}
+.cbh small{font-size:12px;font-weight:600;color:#6B7686;margin-left:8px}.smw .pill{font-size:16px;line-height:22px;font-weight:800;white-space:nowrap;word-break:keep-all;overflow-wrap:normal;width:auto!important;padding-right:8px}.smw .pill:not(.inl){min-height:30px}
+.cbfr{display:flex;flex-direction:column;align-items:center;line-height:1.1}.cbfr b{font:800 14px var(--mono);background:#111827;color:#fff;border-radius:5px;padding:1px 8px}.cbfr small{font-size:10px;color:#6B7686}.cbar{font-size:22px;font-weight:900;color:#2F62C9;margin:0 4px}
+.cbimp{align-self:flex-start;background:#D62839;color:#fff;font-weight:800;font-size:14px;border-radius:6px;padding:0 10px;line-height:24px}
+.impb{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0}.impb .btn[aria-pressed="true"]{background:#D62839;color:#fff;border-color:#D62839}
+.pvtool{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.pvtool .mt{font-size:13px;font-weight:700;color:var(--muted)}
+.lcb{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:3px 10px;font-size:14px;line-height:20px;flex:none}.lcb b{font-family:var(--mono);font-size:15px;letter-spacing:.03em}.lcb span{font-size:12px;font-weight:700;opacity:.95}
+.lcc{display:inline-flex;flex:none;white-space:nowrap;align-items:center;background:#111827;color:#fff;border-radius:4px;padding:0 6px;font:700 calc(12px*var(--f-label,1)) var(--mono);margin:0 2px}
+.sby{position:absolute;top:0;background:rgba(15,23,42,.045);border-radius:10px}
+.sax{position:absolute;top:6px;height:28px;display:flex;align-items:center;justify-content:center;background:#111827;color:#fff;border-radius:8px;font:700 17px var(--mono);letter-spacing:.06em}
+.sbd{position:absolute;border-radius:10px;background:rgba(255,255,255,.55);border:1px solid #CBD2DC}
+.spl{position:absolute;height:9px;border-radius:3px;background:linear-gradient(#8B95A5,#5E6877)}
+.srl{position:absolute;left:0;width:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#111827;color:#fff;border-radius:8px}.srl b{font-size:15px}.srl small{font-size:11px;opacity:.85}
+.shl{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:0 0 8px;font-size:13px}.shk{display:inline-flex;align-items:center;gap:6px}.shk i{width:14px;height:14px;border-radius:4px;display:inline-block}.shk small{color:#5A6577}.shn{margin-left:auto;color:#5A6577;font-size:12px}
+.shfix{display:flex;align-items:baseline;gap:10px;font-size:18px;font-weight:700;margin:0 0 6px}.shfix small{font-size:12px;background:#111827;color:#fff;border-radius:4px;padding:1px 8px}
+.shtab{margin-top:16px;display:flex;flex-direction:column;gap:5px}.shr{display:grid;grid-template-columns:78px 28px 64px 1fr auto;grid-auto-flow:row;gap:10px;align-items:center;border:1px solid #D6DBE3;border-radius:8px;padding:5px 10px;background:#fff;font-size:14px}
+.sht{border-radius:5px;font:700 14px var(--mono);text-align:center;padding:2px 0}.shg{border-left:4px solid;padding-left:8px;font-weight:700}.shp{font:700 15px var(--mono);color:var(--pc,#B0102A)}
+.ezgrid{display:grid;gap:5px;margin-top:4px}.ezgrid .gh{font:700 13px var(--mono);text-align:center;background:var(--ink);color:var(--bg);border-radius:5px;padding:2px}.ezgrid .gc{border:2px solid;border-radius:7px;padding:4px 6px;font-size:13px;min-height:42px;background:var(--bg);overflow-wrap:anywhere}.ezgrid .gc small{display:block;font:700 11px var(--mono);opacity:.8}
+.ezloc{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center}
 .ln{position:absolute;top:0;border-radius:10px}
 .lh{position:absolute;top:0;height:30px;border-radius:10px 10px 0 0;font-weight:700;font-size:14px;padding:3px 12px;display:flex;align-items:center;gap:10px}
 .eb{position:absolute;width:22px;height:22px;border-radius:50%;border:2px solid #fff;box-sizing:border-box;font-size:12px;font-weight:800;line-height:18px;text-align:center;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
 .tblk{position:absolute;border:2px solid;border-radius:10px}.tstrip{position:absolute;height:24px;border-radius:8px 8px 0 0;font-size:13px;font-weight:700;padding:0 10px;line-height:24px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.tstrip small{font-weight:500;margin-left:6px;opacity:.9}
 .lh{white-space:nowrap;overflow:hidden}.lh small{font-weight:500;font-size:12px;overflow:hidden;text-overflow:ellipsis}
-.flow svg{position:absolute;left:0;top:0}
+.flow>svg{position:absolute;left:0;top:0}
 .nd{position:absolute;border:2px solid;border-radius:10px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
 .nh{display:flex;align-items:baseline;gap:8px;padding:4px 12px;font-weight:700;font-size:16px;line-height:22px}
 .nh small{font-size:12px;font-weight:500;opacity:.92}
@@ -235,8 +313,9 @@ summary h2{display:inline}
 <body>
 <div class="top">
   <div class="bar">
-    <h1>戦略メーカー <button type="button" data-act="ver" id="verbtn" title="更新履歴を見る" style="font:inherit;font-size:12px;font-weight:600;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;padding:1px 8px;vertical-align:middle;cursor:pointer">Ver.2.7</button></h1>
+    <h1>戦略メーカー <button type="button" data-act="ver" id="verbtn" title="更新履歴を見る" style="font:inherit;font-size:12px;font-weight:600;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;padding:1px 8px;vertical-align:middle;cursor:pointer">Ver.7.5</button></h1>
     <span class="sp"></span>
+    <button class="btn" data-act="theme" id="themebtn" title="画面の明るさ：デバイスに合わせる／明るい／暗い"></button>
     <button class="btn" data-act="newplan">新規</button>
     <button class="btn" data-act="sample">サンプル</button>
     <select id="plansel" aria-label="保存した作戦表"></select>
@@ -250,7 +329,7 @@ summary h2{display:inline}
   <div class="tabs"><button class="btn" data-act="pane" data-p="edit" aria-selected="true">作成</button><button class="btn" data-act="pane" data-p="view" aria-selected="false">プレビュー</button></div>
   <div class="panes" id="panes" data-pane="edit">
     <div class="ed" id="ed"></div>
-    <div class="pv" id="pv"><div class="pvbox" id="pvbox"></div></div>
+    <div class="pv" id="pv"><div class="pvtool" id="pvtool"></div><div class="pvbox" id="pvbox"></div></div>
   </div>
 </div>
 <div id="holder"></div>
@@ -259,12 +338,15 @@ summary h2{display:inline}
 
 <script>
 var TIERS=[
- {id:'STD',sub:'アテンション・入口',color:'#E0A100',text:'#3B2A00',tint:'#FFF6D9'},
+ {id:'STD',sub:'アテンション・入口',color:'#2E9B57',text:'#FFFFFF',tint:'#E6F5EC'},
  {id:'MID',sub:'ステップアップ',color:'#2F6FDB',text:'#FFFFFF',tint:'#E8F0FD'},
  {id:'FLAG',sub:'ゴール・着地',color:'#D62839',text:'#FFFFFF',tint:'#FDE9EC'}
 ];
 var KEYL='tv43plans-v3';
 var db=null,dlcap=null,plans=[],local={};
+function getTheme(){try{var v=localStorage.getItem('sm_theme');return v==='light'||v==='dark'?v:'auto'}catch(e){return 'auto'}}
+function setTheme(v,nosave){var r=document.documentElement;if(v==='light'||v==='dark')r.setAttribute('data-theme',v);else r.removeAttribute('data-theme');if(!nosave){try{if(v==='auto')localStorage.removeItem('sm_theme');else localStorage.setItem('sm_theme',v)}catch(e){}}
+ var b=document.getElementById('themebtn');if(b){b.textContent=v==='light'?'☀ 明るい':v==='dark'?'☾ 暗い':'◐ 自動';b.setAttribute('aria-label','画面の明るさ：'+(v==='light'?'明るい':v==='dark'?'暗い':'デバイスに合わせる（自動）')+'。押すと切り替え')}}
 var st={mode:(function(){try{return localStorage.getItem('sm_mode')==='full'?'full':'easy'}catch(e){return 'easy'}})(),step:0,cur:null,pane:'edit',dirty:false,status:'local',canWrite:null,msg:'',err:'',busy:false,touched:false,saved:false};
 
 function $(s){return document.querySelector(s)}
@@ -296,12 +378,31 @@ var DEPTS=[
 ];
 function deptOf(p){var id=(p||st.cur).dept;return DEPTS.filter(function(d){return d.id===id})[0]||null}
 function deptIc(d,sz,col,sw){return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 24 24" fill="none" stroke="'+col+'" stroke-width="'+(sw||1.7)+'" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d.ic+'</svg>'}
-var DEFC={STD:'#E0A100',MID:'#2F6FDB',FLAG:'#D62839'};
+var KINDS=[
+ {id:'tv',n:'テレビ',d:'sav',ic:'<rect x="2.5" y="4.5" width="19" height="12.5" rx="1.6"/><path d="M8 20.5h8M12 17v3.5"/>'},
+ {id:'ac',n:'エアコン',d:'sav',ic:'<rect x="2.5" y="4" width="19" height="7.5" rx="2"/><path d="M5.5 8h13M6.5 15v4M12 15v5.5M17.5 15v4"/>'},
+ {id:'fn',n:'扇風機',d:'sav',ic:'<circle cx="12" cy="8.5" r="6.5"/><path d="M12 8.5l3.2-2.2M12 8.5l-3.2-2.2M12 8.5v3.8M12 15v5M8 21h8"/>'},
+ {id:'ht',n:'ヒーター',d:'sav',ic:'<rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7h7M8.5 10h7M8.5 13h7M9 17.5h6"/>'},
+ {id:'hu',n:'加湿器',d:'sav',ic:'<path d="M12 3s5.5 5.8 5.5 9.8a5.5 5.5 0 0 1-11 0C6.5 8.8 12 3 12 3z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/>'},
+ {id:'ap',n:'空気清浄機',d:'sav',ic:'<rect x="5.5" y="2.5" width="13" height="19" rx="2.5"/><path d="M8.5 6h7M8.5 9h7M8.5 12h7"/><circle cx="12" cy="17" r="1.2"/>'},
+ {id:'fr',n:'冷蔵庫',d:'kaden',ic:'<rect x="5.5" y="2.5" width="13" height="19" rx="2"/><path d="M5.5 9.5h13M8.5 5.5v1.5M8.5 12v3"/>'},
+ {id:'wm',n:'洗濯機',d:'kaden',ic:'<rect x="4.5" y="2.5" width="15" height="19" rx="2"/><circle cx="12" cy="13.5" r="4.6"/><path d="M9.6 13.5c.9-.9 1.7-.9 2.4 0s1.5.9 2.4 0M8 6h.01M11 6h.01M15 6h2"/>'},
+ {id:'mw',n:'電子レンジ',d:'kaden',ic:'<rect x="2.5" y="6" width="19" height="12.5" rx="2"/><rect x="5.5" y="8.5" width="9" height="7.5" rx="1"/><path d="M18 9h.01M18 12h.01M18 15h.01"/>'},
+ {id:'hd',n:'ドライヤー',d:'kaden',ic:'<path d="M3.5 6.5h12a4 4 0 0 1 0 8h-12z"/><path d="M9 14.5l-1.5 7h4l1-7M19.5 8l2-1M20 10.5h2.2M19.5 13l2 1"/>'},
+ {id:'rc',n:'炊飯器',d:'kaden',ic:'<path d="M4.5 12a7.5 7.5 0 0 1 15 0z"/><rect x="3.5" y="12" width="17" height="8.5" rx="2"/><path d="M12 4.5V2.5M9 16h6"/>'},
+ {id:'pc',n:'パソコン',d:'joho',ic:'<rect x="5" y="4.5" width="14" height="10" rx="1.4"/><path d="M2.5 19h19l-1.6-4.5H4.1z"/>'},
+ {id:'ep',n:'イヤホン',d:'tsushin',ic:'<circle cx="8" cy="7.5" r="3.2"/><path d="M8 10.7v7.8a2 2 0 0 0 4 0"/><circle cx="17" cy="9.5" r="2.6"/><path d="M17 12.1v6"/>'},
+ {id:'sp',n:'スマートフォン',d:'tsushin',ic:'<rect x="7" y="2.5" width="10" height="19" rx="2.4"/><path d="M10.5 5.5h3M11 18.5h2"/>'}];
+function kindOf(id){return KINDS.filter(function(k){return k.id===id})[0]||null}
+function kindIc(id,sz,col,sw){var k=kindOf(id);return k?'<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 24 24" fill="none" stroke="'+col+'" stroke-width="'+(sw||1.6)+'" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+k.ic+'</svg>':''}
+function kindsFor(p){var d=(p||st.cur).dept;var l=KINDS.filter(function(k){return !d||k.d===d});return l.length?l:KINDS}
+function kindPick(n){return '<div class="wide"><span class="hint">商品の種類（タップで選ぶ）</span><div class="kpick">'+kindsFor().map(function(k){return '<button class="btn" data-act="nkind" data-id="'+n.id+'" data-v="'+k.id+'" aria-pressed="'+(n.kind===k.id)+'">'+kindIc(k.id,30,'currentColor',1.6)+'<span>'+k.n+'</span></button>'}).join('')+'</div></div>'}
+var DEFC={STD:'#2E9B57',MID:'#2F6FDB',FLAG:'#D62839'};
 function okHex(h,d){return /^#[0-9a-fA-F]{6}$/.test(h||'')?h:d}
 var TKEYS=['maker','model','price','feat','point','label','hear','talk','head'];
 function tsOf(d){var o={},t=d.t||{};TKEYS.forEach(function(k){var v=t[k]||d.fs||'m';o[k]=(v==='s'||v==='l')?v:'m'});return o}
 function dz(p){var d=(p&&p.design)||{},c=d.c||{};
-  return {t:tsOf(d),num:d.num||'m',photo:d.photo||'m',paper:d.paper==='a3'?'a3':'a4',orient:d.orient||'auto',res:({std:1,hi:1,max:1})[d.res]?d.res:'hi',price:okHex(d.price,'#B0102A'),
+  return {t:tsOf(d),num:d.num||'m',photo:d.photo||'m',paper:d.paper==='a3'?'a3':'a4',orient:d.orient||'land',res:({std:1,hi:1,max:1})[d.res]?d.res:'hi',price:okHex(d.price,'#B0102A'),
     c:{STD:okHex(c.STD,DEFC.STD),MID:okHex(c.MID,DEFC.MID),FLAG:okHex(c.FLAG,DEFC.FLAG)}}}
 function rgbOf(h){return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)]}
 function mixHex(a,b,f){var x=rgbOf(a),y=rgbOf(b);return '#'+x.map(function(v,i){return ('0'+Math.round(v+(y[i]-v)*f).toString(16)).slice(-2)}).join('')}
@@ -318,55 +419,106 @@ function yen(n){return (n===''||n==null||isNaN(Number(n)))?'':'¥'+Number(n).toL
 function clone(o){return JSON.parse(JSON.stringify(o))}
 function nlabel(n){return tnOf(n.tier).name+' '+(n.model||n.name||'（未入力）')}
 
+/* ---------- 買い場の棚割り（列=左からA,B,C… / 段=上から1,2,3…） ---------- */
+var SHL='ABCDEFGH',SHROWN={1:['全段'],2:['上段','下段'],3:['上段','中段','下段']};
+function shelfPos(p){p=p||st.cur;var cm=tierColIdx(p),pos={},used={},ex=[],au=[];
+  p.nodes.forEach(function(n){(n.sc>=1&&n.sr>=1)?ex.push(n):au.push(n)});
+  function put(n,c,r){while(used[c+'_'+r])r++;used[c+'_'+r]=1;pos[n.id]={c:c,r:r}}
+  ex.forEach(function(n){put(n,n.sc,n.sr)});
+  au.forEach(function(n){put(n,n.sc>=1?n.sc:(cm[n.tier]||0)+1,n.sr>=1?n.sr:1)});
+  return pos}
+function locTag(q){return '左'+q.c+'・'+q.r+'段'}
+function viewOf(p){return (p&&(p.view==='shelf'||p.view==='both'||p.view==='story'))?p.view:'story'}
+function hasShelf(p){return p.nodes.some(function(n){return n.sc>=1||n.sr>=1})}
+function locOf(p){var sp=shelfPos(p),on=viewOf(p)!=='flow'||hasShelf(p);return function(id){return (on&&sp[id])?locTag(sp[id]):''}}
+function nodeById2(id){return st.cur.nodes.filter(function(n){return n.id===id})[0]}
+function shelfSize(p){var pos=shelfPos(p),c=Math.max(1,(p.sg&&p.sg.c)||3),r=Math.max(1,(p.sg&&p.sg.r)||2);p.nodes.forEach(function(n){c=Math.max(c,pos[n.id].c);r=Math.max(r,pos[n.id].r)});return {c:Math.min(c,30),r:Math.min(r,20),pos:pos}}
+function shelfFreeze(p){var pos=shelfPos(p);p.nodes.forEach(function(n){n.sc=pos[n.id].c;n.sr=pos[n.id].r})}
+function shelfPicker(p){
+  var S=shelfSize(p),sel=st.pk&&nodeById2(st.pk)?nodeById2(st.pk):null,rn=SHROWN[S.r]||[],g='';
+  var msg=!p.nodes.length?'先に、機種を入れてください（前のステップに戻れます）。':sel?'<b>「'+esc(sel.model||sel.name||'（未入力）')+'」</b>を選んでいます。<b>置きたい場所</b>をタップしてください。':'<b>① 動かしたい機種</b>をタップ　→　<b>② 置きたい場所</b>をタップ';
+  g+='<div class="pkgrid" style="grid-template-columns:44px repeat('+S.c+',minmax(0,1fr))"><span></span>'+Array.apply(null,Array(S.c)).map(function(_,k){return '<div class="gh">左から'+(k+1)+'</div>'}).join('');
+  for(var r=1;r<=S.r;r++){
+    g+='<div class="gr"><b>'+r+'段</b>'+(rn[r-1]?'<small>'+rn[r-1]+'</small>':'')+'</div>';
+    for(var c=1;c<=S.c;c++){
+      var m=p.nodes.filter(function(n){return S.pos[n.id].c===c&&S.pos[n.id].r===r})[0],u=m?tier(m.tier):null,tg=locTag({c:c,r:r});
+      g+=m?'<button class="gc has'+(sel&&sel.id===m.id?' sel':'')+'" data-act="scell" data-c="'+c+'" data-r="'+r+'" style="border-color:'+u.color+'"><span class="gi" style="color:'+u.color+'">'+(m.kind?kindIc(m.kind,34,'currentColor',1.5):'')+'</span><small style="background:'+u.color+';color:'+u.text+'">'+esc(u.name)+'</small><span class="gm">'+esc(m.model||m.name||'（未入力）')+'</span><i>'+tg+'</i></button>'
+          :'<button class="gc" data-act="scell" data-c="'+c+'" data-r="'+r+'"'+(sel?'':' tabindex="-1"')+'><span class="gp">'+(sel?'ここに置く':'空き')+'</span><i>'+tg+'</i></button>'}}
+  g+='</div>';
+  var cm=function(v,t,dis){return '<button class="btn sm" data-act="sgrid" data-v="'+v+'"'+(dis?' disabled':'')+'>'+t+'</button>'};
+  var used=S.pos,maxc=0,maxr=0;p.nodes.forEach(function(n){maxc=Math.max(maxc,used[n.id].c);maxr=Math.max(maxr,used[n.id].r)});
+  return '<div class="pkmsg">'+msg+'</div>'+g+'<div class="row">'+cm('c+','＋ 列をふやす',S.c>=30)+cm('c-','－ 列をへらす',S.c<=maxc||S.c<=1)+cm('r+','＋ 段をふやす',S.r>=20)+cm('r-','－ 段をへらす',S.r<=maxr||S.r<=1)+'<button class="btn sm" data-act="sone"'+(S.r===1&&!p.nodes.some(function(n){return used[n.id].r>1})?' disabled':'')+'>▭ 1段だけにする</button></div>'}
 function samplePlan(){
-  return {id:uid('p'),title:'43型 週末コンサル作戦',period:'11/21(土)・11/22(日)',store:'駅前店',author:'店長',
-   aim:'安さで入り、使い方で上げる。ゲーム・映画の相談はFLAGへ。配信の相談はMIDで音と画質を比べる。',
+  return {id:uid('p'),title:'43V型 週末コンサル作戦',period:'12/12(土)・12/13(日)',store:'駅前店',author:'店長',
+   aim:'手頃な4Kで入り、使い方でMID・FLAGへ上げる。配信はMIDで比べ、映画・ゲームの相談はFLAGへ。明るい部屋で見る人は、高輝度のFLAGへ。',view:'story',fix:'テレビ買い場 壁面A（入口から見て左→右）',
    nodes:[
-    {id:'n1',tier:'STD',maker:'シャープ',model:'AQ-43S1',name:'43型 4K 標準',price:54800,point:'今週の目玉。まず大画面の価格で足を止める。',photo:''},
-    {id:'n2',tier:'STD',maker:'シャープ',model:'AQ-43S2',name:'43型 4K 録画対応',price:59800,point:'録画したい人の入口。',photo:''},
-    {id:'n3',tier:'MID',maker:'パナソニック',model:'VX-43P3',name:'43型 4K 配信と音',price:79800,point:'配信と音の差を、実機で並べて比べる。',photo:''},
-    {id:'n4',tier:'FLAG',maker:'ソニー',model:'KD-43B5',name:'43型 4K 120Hz ゲーム',price:109800,point:'ゲーム機があるなら迷わずこれ。',photo:''},
-    {id:'n5',tier:'FLAG',maker:'ソニー',model:'KD-43B4',name:'43型 4K 高画質',price:98000,point:'映画や配信を、暗い場面で見せる。',photo:''}
+    {id:'n1',tier:'STD',maker:'ハイセンス',model:'43E50S',kind:'tv',name:'43V型 4K・Wチューナー',price:59800,point:'4Kの大画面を、いちばん手頃な価格で。Wチューナーなので、外付けHDDがあれば裏番組も録画できる。',photo:'',sc:1,sr:1},
+    {id:'n2',tier:'STD',maker:'TVS REGZA',model:'43M550M',kind:'tv',name:'43V型 4K・直下型バックライト',price:73000,point:'レグザエンジンZRと直下型バックライトで、放送をきれいに見たい人の入口。録画には外付けHDDが別に必要。',photo:'',sc:1,sr:2},
+    {id:'n3',tier:'MID',maker:'パナソニック',model:'TV-43W80B',kind:'tv',name:'43V型 4K・Fire TV・Dolby Atmos',price:80000,point:'Fire TVで、放送とネット動画が同じ画面で選べる。Dolby Atmosの音を、実機で並べて比べる。',photo:'',sc:2,sr:1},
+    {id:'n4',tier:'FLAG',maker:'ソニー',model:'KJ-43X83L',kind:'tv',name:'43V型 4K・Google TV・Dolby Vision',price:115300,point:'PS5をお持ちならまずここ。ALLMとPS5向け機能、Dolby Visionの映像を触ってもらう。',photo:'',sc:3,sr:1},
+    {id:'n5',tier:'FLAG',maker:'パナソニック',model:'TV-43W90B',kind:'tv',name:'43V型 4K・高輝度液晶・Fire TV',price:134800,point:'高輝度の液晶で、明るい部屋でも見やすい。液晶ハイグレードの映像を見せる。',photo:'',sc:3,sr:2}
    ],
    edges:[
-    {id:'e1',from:'n1',to:'n3',label:'配信を見る',hearing:'ふだん動画は何で見ますか？\n今のテレビで、映像や音に不満はありますか？',talk:'配信が多いと分かったら、画面の綺麗さと音の差を並べて見せる。'},
-    {id:'e2',from:'n3',to:'n5',label:'映画が好き',hearing:'好きな映画のジャンルは何ですか？\n夜に暗い部屋で見ることは多いですか？',talk:'暗い場面の映像で画質差を体感してもらう。差額は月あたりで伝える。'},
-    {id:'e3',from:'n1',to:'n4',label:'ゲームする',hearing:'ゲーム機は何をお持ちですか？',talk:'MIDは飛ばしてFLAGへ。120Hzと低遅延を触ってもらう。'},
-    {id:'e4',from:'n2',to:'n3',label:'録画も使う',hearing:'録画は週にどのくらいしますか？\n配信と録画、どちらをよく見ますか？',talk:'録画の使い方を聞き、HDDとあわせて配信機能の便利さを見せる。'},
-    {id:'e5',from:'n3',to:'n4',label:'ゲーム機あり',hearing:'ゲームは、どのくらいの頻度で遊びますか？',talk:'配信より先にゲーム機の機種を聞き、FLAGの低遅延へつなぐ。'}
+    {id:'e1',from:'n1',to:'n3',imp:true,label:'配信を見る',hearing:'ふだん動画は何で見ますか？\n今のテレビで、ネット動画を見るのに手間を感じますか？',talk:'Fire TVなら、放送と動画が同じ画面で選べる。実機でリモコンを触ってもらい、Dolby Atmosの音の差も聞き比べる。'},
+    {id:'e2',from:'n3',to:'n5',label:'明るい部屋',hearing:'テレビを置く部屋は、昼間も明るいですか？\n今のテレビで、見えにくいと感じることはありますか？',talk:'高輝度の液晶で、明るい部屋での見え方を並べて見せる。差額は月あたりで伝える。'},
+    {id:'e3',from:'n1',to:'n4',label:'ゲームする',hearing:'ゲーム機は何をお持ちですか？',talk:'PS5をお持ちなら、MIDは飛ばしてFLAGへ。ALLMとPS5向け機能を実機で触ってもらう。'},
+    {id:'e4',from:'n2',to:'n3',label:'録画も使う',hearing:'録画は週にどのくらいしますか？\n配信と録画、どちらをよく見ますか？',talk:'録画は外付けHDDが必要と先に伝え、HDDもセットで案内する。配信が多いなら、Fire TVのMIDへつなぐ。'},
+    {id:'e5',from:'n3',to:'n4',label:'映画が好き',hearing:'好きな映画のジャンルは何ですか？\n夜に暗い部屋で見ることは多いですか？',talk:'Dolby Visionの映像を、暗めの場面で見比べてもらう。差額は月あたりで伝える。'}
    ],
-   notes:'・土曜の午前は混むので、まずSTDで声かけを優先する。\n・FLAGの値引きは店長承認。\n・延長保証5年を必ず一言添える。',
+   notes:'・土曜の午前は混むので、まずSTDで声かけを優先する。\n・録画は、HDDを別に用意する機種が多い。HDDも一緒に案内する。\n・FLAGの値引きは店長承認。',
    dept:'sav',acc:'・HDMIケーブルを必ず提案する\n・壁掛け金具・テレビ台は設置場所を聞いてから\n・リモコン用の電池をサービスで付ける',
    s4:'・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する',updated:0};
 }
-function blankPlan(){return {id:uid('p'),title:'',period:'',store:'',author:'',aim:'',nodes:[],edges:[],notes:'',acc:'',s4:'',accT:'付帯品',s4T:'S4',updated:0}}
+var SAMPLES=[{"kind": "ac", "dept": "sav", "name": "エアコン（横6列×縦4段）", "title": "エアコン 買い替えコンサル作戦", "aim": "右から左へ、手頃なグレードから上位のグレードへ。まず部屋の広さ（段）を決め、お客様の悩みを聞いて、左の列へ案内する。", "fix": "エアコン買い場 壁面（右→左：標準から上位 ／ 上→下：6畳・8畳・10畳・14畳）", "nodes": [{"tier": "STD", "maker": "日立", "model": "RAS-AJ2226S-W", "name": "白くまくん AJ・6畳", "price": 50234, "point": "いちばん手頃な入口。APF 5.8。運転終了後に送風で内部を乾燥する。", "sc": 6, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "パナソニック", "model": "CS-225DFL-W", "name": "エオリア F・6畳", "price": 53301, "point": "APF 5.8。内部クリーン運転の機能がある。", "sc": 5, "sr": 1, "id": "n2"}, {"tier": "MID", "maker": "三菱電機", "model": "MSZ-GV2226-W", "name": "霧ヶ峰 GV・6畳", "price": 61500, "point": "標準グレード。無線LANを使うときは、別売のアダプターが必要。", "sc": 4, "sr": 1, "id": "n3"}, {"tier": "MID", "maker": "ダイキン", "model": "S226ATES-W", "name": "Eシリーズ・6畳", "price": 64484, "point": "ストリーマによる空気清浄と、結露水による内部クリーン。APF 5.8。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "三菱電機", "model": "MSZ-JXV2226-W", "name": "霧ヶ峰 JXV・6畳", "price": 118000, "point": "APF 6.7。年間電気代の目安は19,251円。", "sc": 2, "sr": 1, "id": "n5"}, {"tier": "FLAG", "maker": "ダイキン", "model": "S226ATAS-W", "name": "AXシリーズ・6畳", "price": 142800, "point": "APF 6.9。年間電気代の目安は18,693円。", "sc": 1, "sr": 1, "id": "n6"}, {"tier": "STD", "maker": "日立", "model": "RAS-AJ2526S-W", "name": "白くまくん AJ・8畳", "price": 60400, "point": "同じ AJ シリーズの8畳。年間電気代の目安は25,265円。", "sc": 6, "sr": 2, "id": "n7"}, {"tier": "MID", "maker": "ダイキン", "model": "S256ATES-W", "name": "Eシリーズ・8畳", "price": 73400, "point": "APF 5.8。結露水による内部クリーン。", "sc": 3, "sr": 2, "id": "n8"}, {"tier": "STD", "maker": "パナソニック", "model": "CS-285DFL-W", "name": "エオリア F・10畳", "price": 76500, "point": "APF 5.8。年間電気代の目安は28,303円。内部クリーン運転の機能がある。", "sc": 5, "sr": 3, "id": "n9"}, {"tier": "MID", "maker": "ダイキン", "model": "S286ATES-W", "name": "Eシリーズ・10畳", "price": 82990, "point": "年間電気代の目安は28,303円。結露水による内部クリーン。", "sc": 3, "sr": 3, "id": "n10"}, {"tier": "MID", "maker": "ダイキン", "model": "S406ATEP-W", "name": "Eシリーズ・14畳", "price": 107560, "point": "APF 4.9。14畳の年間電気代の目安は47,864円。", "sc": 3, "sr": 4, "id": "n11"}, {"tier": "FLAG", "maker": "ダイキン", "model": "S406ATAP-W", "name": "AXシリーズ・14畳", "price": 264800, "point": "APF 7.3。年間電気代の目安は32,116円。暖房の立ち上がりが速い。", "sc": 1, "sr": 4, "id": "n12"}], "edges": [{"id": "e1", "from": "n1", "to": "n4", "label": "カビ・においが気になる", "hearing": "エアコン内部のカビやにおいで、困ったことはありますか？", "talk": "ダイキンEは、ストリーマの空気清浄と、結露水による内部クリーンがある。日立は、運転終了後の送風で内部を乾燥する。違いを並べて話す。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "電気代を下げたい", "hearing": "今の電気代で、エアコンはどのくらいかかっていますか？\n1日に何時間使いますか？", "talk": "6畳の年間電気代の目安は、GVの22,227円に対して、JXVは19,251円。使う年数をかけて、本体の差額と比べて話す。"}, {"id": "e3", "from": "n4", "to": "n6", "label": "省エネと暖房も重視", "hearing": "暖房も、このエアコンで使いますか？\n電気代と、暖房の立ち上がりの、どちらが気になりますか？", "talk": "同じダイキンで、APFは5.8から6.9へ。6畳の年間電気代の目安は、22,227円から18,693円。"}, {"id": "e4", "from": "n11", "to": "n12", "label": "広いリビングで使う", "hearing": "リビングは何畳ですか？\n日中ずっと使いますか？", "talk": "14畳の年間電気代の目安は、Eが47,864円、AXが32,116円。差額で本体の価格差を回収できるかを、一緒に計算する。暖房の立ち上がりも速い。"}, {"id": "e5", "from": "n1", "to": "n7", "label": "部屋が少し広い", "hearing": "お部屋は何畳ですか？ 向きは南向きですか？", "talk": "同じ日立 AJ の8畳へ。年間電気代の目安は25,265円。畳数は、広さと日当たりを聞いて決める。"}], "notes": "・畳数は、部屋の広さと向き（日当たり）を聞いて決める。\n・標準取付工事の範囲と、追加費用を、見積りの前に伝える。\n・価格は掲載時点の最安値の目安。実際の売価に直して使う。", "acc": "・据付工事（標準・追加）の案内\n・室外機の置き台・配管カバー\n・リモコン用の電池", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": {"c": 6, "r": 4}}, {"kind": "fn", "dept": "sav", "name": "扇風機", "title": "扇風機 夏前コンサル作戦", "aim": "手頃なDCモーターの扇風機で入り、静かさ・お手入れ・空気のきれいさで上位へ案内する。", "fix": "季節家電 壁面B（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "山善", "model": "RLX-CP031-H", "name": "USB Type-C給電・7枚羽根", "price": "", "point": "USB Type-C給電。風量は9段階で、フルリモコンが付く。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "siroca", "model": "SF-C223W", "name": "5枚羽根・8段階・真上送風", "price": "", "point": "リモコンで、左右・上下の首振りを細かく操作できる。真上にも送風できる。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "ツインバード", "model": "EF-J952W", "name": "9枚羽根・10段階・水洗い可", "price": "", "point": "工具なしで分解して、水洗いできる。真上にも送風できる。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "シャープ", "model": "PJ-U3DS-W", "name": "7枚羽根・プラズマクラスター", "price": "", "point": "プラズマクラスターを搭載。最小風量のとき16dB。真上にも送風できる。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "バルミューダ", "model": "EGF-1800-WK", "name": "14枚の二重羽根・日本製", "price": "", "point": "14枚の二重構造の羽根。最小13dB。首振りの範囲を設定できる。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "掃除が大変", "hearing": "羽根やカバーの掃除は、していますか？\n去年の夏、汚れが気になりましたか？", "talk": "ツインバードは、工具なしで分解して水洗いできる。実機で外し方を見せる。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "寝室で静かに使いたい", "hearing": "寝るときも使いますか？\n運転音は気になりますか？", "talk": "バルミューダは最小風量で13dB。実機で音を聞いてもらう。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "空気もきれいにしたい", "hearing": "ペットやにおいで、気になることはありますか？", "talk": "シャープは、プラズマクラスターを搭載している。"}, {"id": "e4", "from": "n2", "to": "n3", "label": "手入れを楽にしたい", "hearing": "ふだん、どのくらいお手入れしていますか？", "talk": "お手入れの手間は、分解と水洗いができるかで変わる。外して見せる。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "静かな方がいい", "hearing": "使う部屋はどこですか？", "talk": "シャープは、最小風量のとき16dB。バルミューダの13dBと、音を並べて比べる。"}], "notes": "・DCモーターの機種は、風量の細かさと静かさが違う。実機で風を当てて見せる。\n・価格はこのサンプルでは未入力（確認できなかったため）。実際の売価を入れる。\n・サーキュレーターとの違いを聞かれたら、用途を確認する。", "acc": "・延長コード\n・扇風機カバー（しまうとき用）\n・リモコン用の電池", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}, {"kind": "ht", "dept": "sav", "name": "ヒーター", "title": "ヒーター 冬前コンサル作戦", "aim": "人感センサーなどで入り、加湿・ナノイーXで上位へ。広さと使う場所を最初に聞く。", "fix": "季節家電 壁面C（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "コイズミ", "model": "KHF-12243/H", "name": "人感センサー・熱中症アラート", "price": "", "point": "高さを抑えたデザイン。人感センサーと、熱中症アラートの機能がある。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "QUADS", "model": "QS563BK", "name": "DCモーター・19〜46dB", "price": "", "point": "DCモーターで、運転音は19〜46dBの静音設計。約3.1kgで軽い。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "アイリスオーヤマ", "model": "KCHHM121-W", "name": "加湿と暖房が1台", "price": "", "point": "木造和室10畳・プレハブ洋室17畳向けの大風量。加湿と暖房を1台でできる。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "パナソニック", "model": "DS-FKX1206-H", "name": "加湿機能付き", "price": "", "point": "1250W（50Hz時）、加湿量は600mL/h（50Hz時）。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "パナソニック", "model": "DS-FWX1201-W", "name": "ナノイーX・Hot&Cool", "price": "", "point": "ナノイーXを搭載。暖房と送風を切り替えられるHot&Coolモデル。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "乾燥が気になる", "hearing": "部屋の乾燥で、のどや肌が気になりますか？", "talk": "アイリスオーヤマは、加湿と暖房を1台でできる。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "夏も使いたい", "hearing": "暖房のあと、しまう場所はありますか？", "talk": "パナソニックのHot&Coolは、暖房と送風を切り替えられる。ナノイーXも搭載。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "加湿もしたい", "hearing": "乾燥しやすい部屋で使いますか？", "talk": "パナソニックの加湿機能付きは、加湿量が600mL/h（50Hz時）。"}, {"id": "e4", "from": "n2", "to": "n3", "label": "広い部屋で使う", "hearing": "使う部屋は何畳ですか？", "talk": "アイリスオーヤマは、木造和室10畳・プレハブ洋室17畳向けの大風量。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "加湿の量を重視", "hearing": "今の部屋の湿度は気になりますか？", "talk": "加湿量は、パナソニックが600mL/h（50Hz時）。広さに合う量かを一緒に確認する。"}], "notes": "・使う部屋の広さと、ブレーカー（電気の容量）を最初に確認する。\n・価格はこのサンプルでは未入力（確認できなかったため）。実際の売価を入れる。\n・機種で電力が違うので、延長コードの使用を避けるよう案内する。", "acc": "・加湿用の給水カートリッジ（機種により）\n・タップ・電源コード\n・足元マット", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}, {"kind": "hu", "dept": "sav", "name": "加湿器", "title": "加湿器 乾燥シーズンコンサル作戦", "aim": "手頃な卓上で入り、部屋の広さに合わせて、スチーム式・ハイブリッド式へ案内する。", "fix": "季節家電 壁面C（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "リズム時計", "model": "MIST 350（9YYA29RH08）", "name": "超音波式・木造6畳", "price": "", "point": "4パーツで丸洗いできる。プールレス構造。加湿量は200〜350ml/h。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "ライフオンプロダクツ", "model": "LCAHF012", "name": "充電式スリム", "price": "", "point": "充電式。タンク0.15L。連続運転で30ml/h。水漏れ防止パッキン付き。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "スリーアップ", "model": "ST-T2370BK", "name": "スチーム式・木造10畳", "price": "", "point": "上部から給水できる。加湿量600ml/h。湿度の設定モード。チャイルドロック。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "ダイニチ", "model": "HD-LX1025-W", "name": "ハイブリッド式・木造16畳", "price": "", "point": "温風と気化のハイブリッド式。加湿量960ml/h。タンク7L。運転音13〜34dB。日本製。", "sc": 3, "sr": 1, "id": "n4"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "もっと広い部屋で使う", "hearing": "使う部屋は何畳ですか？", "talk": "木造の目安は、MIST 350が6畳、スチーム式が10畳。加湿量は、350ml/hから600ml/hへ。", "imp": true}, {"id": "e2", "from": "n3", "to": "n4", "label": "リビングで使いたい", "hearing": "リビングの広さは？ 夜も使いますか？", "talk": "ダイニチは、木造16畳の目安で加湿量960ml/h。運転音は13〜34dB。"}, {"id": "e3", "from": "n2", "to": "n1", "label": "卓上で、部屋全体も", "hearing": "机の上だけですか？ 部屋全体ですか？", "talk": "充電式は、連続運転で30ml/h。部屋全体なら、MIST 350の200〜350ml/hからが目安。"}, {"id": "e4", "from": "n1", "to": "n4", "label": "広い部屋で、静かに", "hearing": "寝室やリビングで、夜も使いますか？", "talk": "ダイニチは、運転音が13〜34dB。タンクが7Lで、給水の回数も減る。"}], "notes": "・加湿量と、部屋の広さ（木造・コンクリートの目安）をそろえて話す。\n・お手入れ（タンク・トレイ）の頻度を、最初に聞く。\n・価格はこのサンプルでは未入力（確認できなかったため）。実際の売価を入れる。", "acc": "・抗菌カートリッジ（機種により）\n・給水用の水差し\n・加湿器マット", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": {"c": 3, "r": 2}}, {"kind": "ap", "dept": "sav", "name": "空気清浄機", "title": "空気清浄機 花粉・ニオイ対策コンサル作戦", "aim": "ナノイーXの空気清浄機で入り、においや菌の気になる人は、次亜塩素酸の空間除菌脱臭機へ。", "fix": "季節家電 壁面D（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "パナソニック", "model": "F-PX55D-W", "name": "ナノイーX・新基準15畳", "price": 36630, "point": "ナノイーXを搭載。適用畳数は新基準で15畳（旧基準では25畳）。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "ダイキン", "model": "MC556A-W", "name": "ストリーマ・TAFUフィルター", "price": "", "point": "ストリーマ。TAFUフィルターは約10年交換が不要。約5.8kg。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "パナソニック", "model": "F-PX70C-W", "name": "ナノイーX・31畳（表示）", "price": 44550, "point": "ナノイーXを搭載。適用畳数は31畳（表示）。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "パナソニック", "model": "F-ML4000B", "name": "ジアイーノ・小型", "price": 76230, "point": "次亜塩素酸の空間除菌脱臭機。本体は従来より約1/3の小型。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "パナソニック", "model": "F-MV5000C-W", "name": "空間除菌脱臭機・加湿あり", "price": 99990, "point": "次亜塩素酸の空間除菌脱臭機。空気清浄は22畳。加湿機能もある。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "広い部屋で使いたい", "hearing": "使う部屋は何畳ですか？", "talk": "F-PX55Dは新基準15畳、F-PX70Cは31畳（表示）。新基準と旧基準が混ざるので、同じ基準でそろえて話す。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "加湿も一緒にしたい", "hearing": "冬は乾燥が気になりますか？", "talk": "F-MV5000C-Wは、空気清浄22畳のうえ、加湿機能もある。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "においや菌が気になる", "hearing": "ペットやトイレ、生ごみのにおいは気になりますか？", "talk": "F-ML4000Bは、次亜塩素酸の空間除菌脱臭機（ジアイーノ）。本体は、従来より約1/3の小型。"}, {"id": "e4", "from": "n2", "to": "n4", "label": "においを何とかしたい", "hearing": "気になるのは、どんなにおいですか？", "talk": "ダイキンはストリーマ。においや菌が中心なら、次亜塩素酸のジアイーノを案内する。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "菌・ニオイ対策も", "hearing": "お子さんや高齢の方と一緒に住んでいますか？", "talk": "ナノイーXの空気清浄機から、次亜塩素酸の空間除菌脱臭機へ。違いを実機で説明する。"}], "notes": "・適用畳数は、2026年4月以降の新基準と旧基準が混在している。比べるときは、同じ基準にそろえる。\n・価格が確認できなかった機種は、未入力にしている。実際の売価を入れる。\n・フィルターの交換時期と費用を、最初に伝える。", "acc": "・交換用フィルター\n・加湿フィルター（加湿機能付きの機種）\n・脱臭フィルター", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}, {"kind": "fr", "dept": "kaden", "name": "冷蔵庫", "title": "冷蔵庫 買い替えコンサル作戦", "aim": "手頃な容量で入り、お客様の悩みを聞いて、冷凍・野菜・静かさで上位へ。置き場所の寸法を最初に確認する。", "fix": "大型家電 冷蔵庫コーナー（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "AQUA", "model": "AQR-TZ42A(T)", "name": "420L・4ドア観音開き", "price": "", "point": "奥行635mmのうす型。冷凍室は146Lで、6ボックス。LED照明。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "パナソニック", "model": "NR-E41RY3-C", "name": "410L・5ドア右開き", "price": "", "point": "幅60cmの本体。冷凍室は79Lで、フルオープンの引き出し。霜つき抑制冷凍。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "日立", "model": "R-HWS47X", "name": "470L・5ドア右開き", "price": "", "point": "幅60cmで、冷凍室は140L。冷蔵室の全段が、まるごとチルド。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "三菱電機", "model": "MR-MZ49N-W", "name": "485L・6ドア観音開き", "price": "", "point": "できちゃうV冷凍+と、切れちゃう瞬冷凍A.I.。約15dBの静音設計。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "東芝", "model": "GR-A490XFS(TW)", "name": "487L・6ドア観音開き", "price": "", "point": "湿度約95%以上の野菜室。3段の冷凍室。Deliチルドは約7日保存。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "食品を長持ちさせたい", "hearing": "野菜やお肉は、どのくらい買い置きしますか？", "talk": "日立は、冷蔵室の全段がまるごとチルド。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "野菜をよく食べる", "hearing": "野菜は、どのくらいの日数ためておきますか？", "talk": "東芝は、野菜室の湿度が約95%以上。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "冷凍した食材を使いたい", "hearing": "冷凍した肉や魚は、よく使いますか？", "talk": "三菱は、できちゃうV冷凍+と、切れちゃう瞬冷凍A.I.。"}, {"id": "e4", "from": "n2", "to": "n3", "label": "幅60cmに収めたい", "hearing": "置き場所の幅は何cmですか？\n搬入経路は？", "talk": "パナソニックも日立も、幅60cmの本体。置き場所と搬入経路を、実際の寸法で確認する。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "静かな冷蔵庫がいい", "hearing": "キッチンとリビングは、つながっていますか？", "talk": "三菱は、約15dBの静音設計。"}], "notes": "・搬入経路（玄関・階段・ドア幅）を、必ず確認する。\n・価格は、このサンプルでは未入力（確認できなかったため）。実際の売価を入れる。\n・古い冷蔵庫の回収を、案内する。", "acc": "・給水タンク・浄水フィルター\n・冷蔵庫マット\n・設置・搬入のオプション", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}, {"kind": "wm", "dept": "kaden", "name": "洗濯機", "title": "洗濯乾燥機 買い替えコンサル作戦", "aim": "手頃な容量で入り、洗剤の自動投入・お手入れの楽さで上位へ。置き場所の寸法を最初に確認する。", "fix": "大型家電 洗濯機コーナー（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "東芝", "model": "TW-84GS5L", "name": "8kg/4kg・ウルトラファインバブル", "price": "", "point": "ウルトラファインバブル洗浄と、Ag+抗菌水。幅599mm。水冷除湿式の乾燥。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "AQUA", "model": "AQW-DMS10A(LW)", "name": "10kg/5kg・60cm角に設置可", "price": "", "point": "60cm角の防水パンに置ける。お湯洗いモードと、泡フルウォッシュ。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "ハイセンス", "model": "HWF-D120XL-W", "name": "12kg/6kg・ヒートポンプ乾燥", "price": "", "point": "幅59.8cm。ヒートポンプ乾燥。洗剤・柔軟剤の自動投入。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "シャープ", "model": "ES12X1", "name": "12kg/6kg・4つの自動お掃除", "price": "", "point": "4つの自動お掃除の機能。洗剤の自動投入。タオルケアコース。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "パナソニック", "model": "NA-SD10HBL-C", "name": "10kg/5kg・温水泡洗浄", "price": "", "point": "温水スゴ落ち泡洗浄。液体洗剤タンクが大きく、洗剤を自動で投入。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "洗剤を入れるのが面倒", "hearing": "洗剤の計量や入れ替えは、手間に感じますか？", "talk": "ハイセンスは、洗剤・柔軟剤の自動投入。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "汚れ・ニオイを落としたい", "hearing": "部活の服や、においが気になる洗濯物はありますか？", "talk": "パナソニックは、温水スゴ落ち泡洗浄。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "家族が多い", "hearing": "何人家族で、1日に何回洗いますか？", "talk": "シャープは、洗濯12kg・乾燥6kg。東芝は洗濯8kg・乾燥4kg。"}, {"id": "e4", "from": "n2", "to": "n3", "label": "防水パンが小さい", "hearing": "防水パンの大きさは何cmですか？", "talk": "AQUAは、60cm角の防水パンに置ける。ハイセンスは、幅59.8cm。置き場所を測ってから選ぶ。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "お手入れを楽にしたい", "hearing": "洗濯槽や、フィルターの掃除はしていますか？", "talk": "シャープは、4つの自動お掃除の機能がある。"}], "notes": "・設置場所（防水パンの大きさ・ドア幅・水栓の位置）を、最初に確認する。\n・価格は、このサンプルでは未入力（確認できなかったため）。実際の売価を入れる。\n・古い洗濯機の回収を、案内する。", "acc": "・給水ホース・排水ホース\n・洗濯機パン・かさ上げ台\n・洗剤・柔軟剤のお試しセット", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}, {"kind": "mw", "dept": "kaden", "name": "電子レンジ", "title": "電子レンジ・オーブンレンジ コンサル作戦", "aim": "あたため中心の手頃な機種で入り、料理をしたい人は、ビストロへ。庫内の広さと使い方を聞いて決める。", "fix": "キッチン家電コーナー（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "東芝", "model": "ER-S10A(W)", "name": "23L・単機能レンジ", "price": 34140, "point": "縦開き。フラット庫内。ヘルツフリー。あたため中心で手頃。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "Re·De（リデ）", "model": "MO02A-20WT", "name": "20L・赤外線センサー", "price": 58140, "point": "縦開き。赤外線センサーと、ソフトダンパーを搭載。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "パナソニック", "model": "NE-BS8D-W", "name": "30L・スチーム・2段調理", "price": 76230, "point": "スチームオーブンレンジの ビストロ。2段調理のタイプ。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "パナソニック", "model": "NE-BS9E-K", "name": "30L・ビストロ・2段調理", "price": 118800, "point": "スチームオーブンレンジの ビストロ。2段調理のタイプ。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "パナソニック", "model": "NE-UBS10E-K", "name": "30L・64眼スピードセンサー", "price": 158400, "point": "上段でグリル、下段でスープを同時に調理。オーブンは最高300℃。64眼スピードセンサー。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "料理もしたい", "hearing": "あたためのほかに、焼く・蒸す調理もしますか？", "talk": "ビストロは、スチームとオーブンで、調理もできる。2段調理にも対応。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "同時に作りたい", "hearing": "平日の夕食は、何品くらい作りますか？", "talk": "NE-UBS10E-Kは、上段でグリル、下段でスープを同時に調理できる。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "本格的に使いたい", "hearing": "オーブン料理や、お菓子作りはしますか？", "talk": "NE-BS9E-Kは、NE-BS8Dより価格が上のビストロ。仕様表で、違いを並べて見せる。"}, {"id": "e4", "from": "n2", "to": "n3", "label": "もっと本格的に", "hearing": "今の電子レンジで、困っていることはありますか？", "talk": "Re·Deは、赤外線センサーの20L。ビストロは30Lのスチームオーブン。庫内の広さと機能が違う。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "調理の幅を広げたい", "hearing": "作ってみたい料理は、ありますか？", "talk": "NE-BS8Dから、上位のNE-BS9E-Kへ。オーブン・スチームの使い方を、実機で見せる。"}], "notes": "・設置スペース（奥行き・上の空間）と、コンセントの位置を、最初に確認する。\n・価格は掲載時点の目安。実際の売価に直して使う。\n・庫内容量は、家族の人数と、よく作る料理で選ぶ。", "acc": "・オーブンレンジ台・ワゴン\n・耐熱容器・天板\n・お手入れ用クリーナー", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}, {"kind": "hd", "dept": "kaden", "name": "ドライヤー", "title": "ドライヤー コンサル作戦", "aim": "イオニティの手頃な機種で入り、髪のパサつき・ツヤを気にする人は、ナノケアへ。", "fix": "美容家電コーナー（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "パナソニック", "model": "EH-NE4K-W", "name": "イオニティ・大風量", "price": "", "point": "大風量1.6m³/分。外付けマイナスイオン。速乾ノズル。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "パナソニック", "model": "EH-NE5C-P", "name": "イオニティ・静音設計", "price": "", "point": "静音設計。TURBO時55dB、SET時49dB。ダブルの外付けマイナスイオン。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "パナソニック", "model": "EH-NA0K-K", "name": "ナノケア・高浸透ナノイー", "price": "", "point": "高浸透ナノイー。ナイトキャップノズルが付く。1.6m³/分。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "パナソニック", "model": "EH-NC80-T", "name": "ナノケア・パーソナルメニュー4種", "price": "", "point": "高浸透ナノイー（第2世代）。パーソナルメニュー4種。高回転モーター。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "パナソニック", "model": "EH-NC50-K", "name": "ナノケア・パーソナルメニュー3種", "price": "", "point": "高浸透ナノイー（第2世代）。パーソナルメニュー3種。高回転モーター。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "髪のパサつきが気になる", "hearing": "髪の乾燥や、広がりは気になりますか？", "talk": "ナノケアは、高浸透ナノイーを搭載。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "ツヤ・まとまりが欲しい", "hearing": "朝のスタイリングで、困っていることはありますか？", "talk": "ナノイー（第2世代）と、パーソナルメニュー3種。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "髪をしっかりケアしたい", "hearing": "毎日のドライヤーで、お手入れに時間をかけられますか？", "talk": "EH-NC80は、パーソナルメニューが4種。髪の状態に合わせて選べる。"}, {"id": "e4", "from": "n2", "to": "n3", "label": "音と、使い心地", "hearing": "夜に使うことは多いですか？ ご家族の睡眠は気になりますか？", "talk": "静音設計のイオニティと、ナイトキャップノズル付きのナノケアを、実機で並べて比べる。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "髪質に合わせたい", "hearing": "髪の長さや、くせはありますか？", "talk": "パーソナルメニューを、実機で切り替えて見せる。"}], "notes": "・メーカーが1社（パナソニック）のサンプル。実際の売り場では、他社の機種も並べて作る。\n・価格はこのサンプルでは未入力（確認できなかったため）。実際の売価を入れる。\n・髪の長さ・髪質を、最初に聞く。", "acc": "・ヘアブラシ・ヘアアイロン\n・ヘアオイル\n・ドライヤー用ホルダー", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}, {"kind": "rc", "dept": "kaden", "name": "炊飯器", "title": "炊飯器 コンサル作戦", "aim": "手頃な3合で入り、お米の味にこだわる人は、5.5合の圧力IHへ。人数と炊く量を最初に聞く。", "fix": "キッチン家電コーナー（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "象印", "model": "NS-NH05", "name": "3合・マイコン式", "price": "", "point": "コンパクト。保温は12時間。遠赤の黒まる小釜。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "タイガー", "model": "JPF-G055KL", "name": "3合・IH式", "price": "", "point": "冷凍ご飯のコース、調理コースがある。遠赤5層の土鍋蓄熱コート釜。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "タイガー", "model": "JPV-M100KG", "name": "5.5合・圧力IH", "price": "", "point": "約1.25気圧の圧力炊き。調理コースが付く。遠赤3層の土鍋コート釜。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "パナソニック", "model": "SR-X710D-H", "name": "5.5合・可変圧力IH", "price": "", "point": "ダイヤモンド竈釜。「Wおどり炊き」。銘柄炊きに対応。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "象印", "model": "NX-AB10-BZ", "name": "5.5合・圧力IH・鉄釜", "price": "", "point": "3DローテーションIH。くろがね仕込みの豪炎かまど釜。最大40時間の保温。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "ご飯をおいしく炊きたい", "hearing": "今の炊飯器で、ご飯の味に不満はありますか？", "talk": "圧力IHは、約1.25気圧で炊く。マイコン式との炊き上がりの違いを、説明する。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "お米の銘柄にこだわる", "hearing": "よく食べるお米は、決まっていますか？", "talk": "パナソニックは、銘柄炊きに対応。可変圧力IHと、ダイヤモンド竈釜。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "家族が増えた", "hearing": "何人分を、1日に何回炊きますか？", "talk": "3合から5.5合へ。炊く量を聞いてから、容量を決める。"}, {"id": "e4", "from": "n2", "to": "n3", "label": "おいしさを上げたい", "hearing": "ご飯のほかに、料理にも使いますか？", "talk": "タイガーは、冷凍ご飯のコースから、圧力IHの調理コースへ。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "長く保温したい", "hearing": "保温は、何時間くらいしますか？", "talk": "象印は、最大40時間の保温。パナソニックの炊き方と、保温を比べる。"}], "notes": "・お米の量（合数）と、家族の人数を、最初に聞く。\n・価格は、このサンプルでは未入力（確認できなかったため）。実際の売価を入れる。\n・内釜のお手入れの方法を、案内する。", "acc": "・お米・パックご飯のお試し\n・計量カップ・しゃもじ\n・お手入れ用スポンジ", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}, {"kind": "pc", "dept": "joho", "name": "パソコン（ノート）", "title": "ノートパソコン 買い替えコンサル作戦", "aim": "手頃な13.3型で入り、持ち歩き・長く使うを聞いて上位へ。使う場所と、重さ・画面の大きさを最初に聞く。", "fix": "パソコンコーナー（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "dynabook", "model": "W6SZMA5FAL", "name": "13.3型・Core 5・1,160g", "price": 169180, "point": "低価格の13.3型。メモリ16GB・512GB SSD。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "dynabook", "model": "W6MZMA5EAL", "name": "14型フルHD・Office付き", "price": 193380, "point": "14型のフルHD。メモリ16GB・512GB SSD。Office付き。重さは1,380g。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "dynabook", "model": "W6RAZA7CAJ", "name": "13.3型・Ryzen 7・853g", "price": 217800, "point": "853gの軽量モバイル。Ryzen 7。メモリ16GB・512GB SSD。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "dynabook", "model": "W6XPZA5CAE", "name": "14型・Core Ultra 5・958g", "price": 272800, "point": "セルフ交換バッテリー搭載。メモリ16GB・1TB SSD。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "dynabook", "model": "W6XPZA7BAH", "name": "14型・Core Ultra 7・32GB", "price": 320980, "point": "Core Ultra 7。メモリ32GB・1TB SSD。セルフ交換バッテリー搭載。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "持ち歩きたい", "hearing": "カバンに入れて、毎日持ち歩きますか？", "talk": "重さは、1,160gから853gへ。実機を持ち比べてもらう。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "仕事で重い作業もする", "hearing": "写真や動画の編集、たくさんのアプリを同時に使いますか？", "talk": "メモリは16GBから32GB。Core Ultra 7を搭載。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "長く使いたい", "hearing": "今のパソコンは、何年使いましたか？", "talk": "セルフ交換バッテリー搭載。ストレージは512GBから1TBへ。"}, {"id": "e4", "from": "n2", "to": "n3", "label": "もっと軽くしたい", "hearing": "持ち運ぶときに、重さで困っていますか？", "talk": "1,380gから853gへ。軽さは、実機を持って確かめる。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "保存するデータが多い", "hearing": "写真・動画・書類は、どのくらい保存しますか？", "talk": "512GBから、1TBのSSDへ。"}], "notes": "・用途（仕事・学習・動画）と、持ち運びの有無を、最初に聞く。\n・価格は掲載時点の最安値の目安。実際の売価に直して使う。\n・Officeの有無とデータの移行を、案内する。", "acc": "・パソコンバッグ・ケース\n・マウス・外付けSSD\n・セキュリティソフト", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}, {"kind": "ep", "dept": "tsushin", "name": "イヤホン（ワイヤレス）", "title": "ワイヤレスイヤホン コンサル作戦", "aim": "手頃な価格で入り、通勤・音質・ノイズキャンセリングで上位へ。使う場所とスマホの種類を最初に聞く。", "fix": "モバイルコーナー（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "ソニー", "model": "WF-C510", "name": "ノイキャンなし・11時間", "price": 7932, "point": "ノイズキャンセリングなし。再生11時間（ケース込み22時間）。IPX4。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "Anker", "model": "Soundcore Liberty 5（A3957N11）", "name": "ノイキャンあり・LDAC", "price": 11997, "point": "ノイズキャンセリングあり。LDAC対応。IP55。ケース込みで32時間。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "Nothing", "model": "Ear (3)", "name": "ノイキャンあり・感圧センサー", "price": 25801, "point": "ノイズキャンセリングあり。感圧センサー。ケースに指向性マイク。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "Apple", "model": "AirPods Pro 3", "name": "ノイキャンあり・IP57", "price": 35449, "point": "ノイズキャンセリングあり。IP57。感圧式。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "ソニー", "model": "WF-1000XM6", "name": "ノイキャンあり・24時間", "price": 37000, "point": "ノイズキャンセリングあり。再生8時間（ケース込み24時間）。マルチポイント対応。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "電車の音が気になる", "hearing": "通勤や通学で、使いますか？", "talk": "WF-C510はノイズキャンセリングなし。Ear (3)は、ノイズキャンセリングあり。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "毎日長く使いたい", "hearing": "1日に何時間、使いますか？", "talk": "WF-1000XM6は、再生8時間（ケース込み24時間）。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "iPhoneを使っている", "hearing": "お使いのスマホは、iPhoneですか？", "talk": "AirPods Pro 3は、IP57。マルチポイントは、Apple製品のみ。"}, {"id": "e4", "from": "n2", "to": "n5", "label": "音質にこだわりたい", "hearing": "ふだん聞く音楽は、どんなジャンルですか？", "talk": "Liberty 5はLDAC対応。WF-1000XM6と、実機で聞き比べる。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "防水も気にしたい", "hearing": "運動や雨の日にも使いますか？", "talk": "AirPods Pro 3は、IP57。"}], "notes": "・スマホ（iPhone・Android）の種類と、使う場所を、最初に聞く。\n・価格は、ページに載っていた最安値の目安（セール価格を含む）。実際の売価に直して使う。\n・耳の大きさに合うイヤーピースを、試してもらう。", "acc": "・イヤーピース・ケース\n・充電ケーブル\n・ワイヤレス充電器", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}, {"kind": "sp", "dept": "tsushin", "name": "スマートフォン", "title": "スマートフォン 買い替えコンサル作戦", "aim": "手頃な価格で入り、画面・カメラ・長く使うを聞いて上位へ。使い方と、いまの機種を最初に聞く。", "fix": "モバイルコーナー（入口から見て左→右）", "nodes": [{"tier": "STD", "maker": "モトローラ", "model": "moto g06", "name": "6.9インチ・4GB/128GB", "price": 18979, "point": "6.9インチのLCD・120Hz。5,200mAh。IPX4。おサイフケータイは非対応。", "sc": 1, "sr": 1, "id": "n1"}, {"tier": "STD", "maker": "シャープ", "model": "AQUOS sense9", "name": "6.1インチ有機EL・おサイフ", "price": 49228, "point": "6.1インチの有機EL。5,000mAh。IPX8。おサイフケータイ対応。", "sc": 1, "sr": 2, "id": "n2"}, {"tier": "MID", "maker": "Samsung", "model": "Galaxy A57 5G", "name": "6.7インチ有機EL・120Hz", "price": 79800, "point": "6.7インチの有機EL・120Hz。8GB/128GB。5,000mAh。IPX8。", "sc": 2, "sr": 1, "id": "n3"}, {"tier": "FLAG", "maker": "Google", "model": "Pixel 11", "name": "Tensor G6・12GB/256GB", "price": 123980, "point": "6.3インチの有機EL・120Hz。Tensor G6。12GB/256GB。IPX8。", "sc": 3, "sr": 1, "id": "n4"}, {"tier": "FLAG", "maker": "Apple", "model": "iPhone 17", "name": "A19・4800万画素", "price": 158980, "point": "6.3インチ。A19。4800万画素のメインカメラ。256GB・512GB。アクションボタン搭載。", "sc": 3, "sr": 2, "id": "n5"}], "edges": [{"id": "e1", "from": "n1", "to": "n3", "label": "画面を見やすくしたい", "hearing": "動画やSNSを、よく見ますか？", "talk": "Galaxy A57 5Gは、6.7インチの有機EL・120Hz。", "imp": true}, {"id": "e2", "from": "n3", "to": "n5", "label": "写真・動画をきれいに", "hearing": "写真や動画は、どんなときに撮りますか？", "talk": "iPhone 17は、4800万画素のメインカメラ。"}, {"id": "e3", "from": "n1", "to": "n4", "label": "長く使いたい", "hearing": "いまのスマホは、何年使いましたか？", "talk": "Pixel 11は、Tensor G6・12GB/256GB。"}, {"id": "e4", "from": "n2", "to": "n3", "label": "画面をもっとなめらかに", "hearing": "画面の動きで、気になることはありますか？", "talk": "Galaxy A57 5Gは、有機EL・120Hz。AQUOS sense9は、おサイフケータイ対応。"}, {"id": "e5", "from": "n3", "to": "n4", "label": "処理が速い方がいい", "hearing": "ゲームや、たくさんのアプリを使いますか？", "talk": "Pixel 11は、Tensor G6と、12GBのメモリ。"}], "notes": "・いま使っている機種と、おサイフケータイ・防水の要望を、最初に聞く。\n・価格は、ページに載っていた最安値の目安。実際の売価に直して使う。\n・データの移行と、契約の内容を、案内する。", "acc": "・ケース・保護フィルム\n・充電器・ケーブル\n・ワイヤレスイヤホン", "s4": "・設置まで含めて金額を伝える\n・下取り・リサイクル回収の有無を確認する\n・購入後の使い方レクチャーを案内する", "sg": null}];
+function sampleBy(id){
+  if(id==='tv')return samplePlan();
+  var s=SAMPLES.filter(function(x){return x.kind===id})[0];if(!s)return samplePlan();
+  var p={id:uid('p'),title:s.title,period:'12/12(土)・12/13(日)',store:'駅前店',author:'店長',aim:s.aim,view:'story',fix:s.fix,
+   nodes:s.nodes.map(function(n){return {id:n.id,tier:n.tier,maker:n.maker,model:n.model,name:n.name,price:n.price,point:n.point,photo:'',kind:s.kind,sc:n.sc,sr:n.sr}}),
+   edges:s.edges.map(function(e){var q={id:e.id,from:e.from,to:e.to,label:e.label,hearing:e.hearing,talk:e.talk};if(e.imp)q.imp=true;return q}),
+   notes:s.notes,dept:s.dept,acc:s.acc,s4:s.s4,mkind:s.kind,updated:0};
+  if(s.sg)p.sg={c:s.sg.c,r:s.sg.r};
+  return p}
+function sampleDialog(){
+  var order=[['sav',['tv','ac','fn','ht','hu','ap']],['kaden',['fr','wm','mw','hd','rc']],['joho',['pc']],['tsushin',['ep','sp']]],
+   names={tv:'テレビ',ac:'エアコン（横6列×縦4段）',fn:'扇風機',ht:'ヒーター',hu:'加湿器',ap:'空気清浄機',fr:'冷蔵庫',wm:'洗濯機',mw:'電子レンジ',hd:'ドライヤー',rc:'炊飯器',pc:'パソコン',ep:'イヤホン',sp:'スマートフォン'};
+  shRender('<h2 id="shtitle">サンプルを選ぶ</h2><p style="margin:4px 0 8px">実在する機種の型番・特徴・コンサルの流れを入れた、お手本です。価格は、確認できた最安値の目安だけ入れています（空欄は未確認）。</p>'+
+   order.map(function(g){var d=DEPTS.filter(function(x){return x.id===g[0]})[0];
+    return '<h3 style="margin:12px 0 6px;font-size:15px">'+esc(d?d.name:g[0])+'</h3><div class="smpg" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px">'+
+     g[1].map(function(k){return '<button class="btn" data-sm="'+k+'" style="display:flex;align-items:center;gap:8px;justify-content:flex-start;text-align:left">'+kindIc(k,26,'currentColor',1.6)+'<span>'+esc(names[k])+'</span></button>'}).join('')+'</div>'}).join('')+
+   '<div class="row" style="margin-top:12px"><button class="btn" id="shx">閉じる</button></div>');
+  $('#shx').onclick=shClose;
+  Array.prototype.forEach.call(document.querySelectorAll('[data-sm]'),function(b){b.onclick=function(){var id=b.dataset.sm;shClose();guardLeave(function(){loadPlan(sampleBy(id))})}})
+}
+function blankPlan(){return {id:uid('p'),view:'story',fix:'',title:'',period:'',store:'',author:'',aim:'',nodes:[],edges:[],notes:'',acc:'',s4:'',accT:'付帯品',s4T:'S4',updated:0}}
 
 /* ---------- layout and sheet ---------- */
 var mz=null;
-function nodeHtml(n,w,x,y,h){
+function nodeHtml(n,w,x,y,h,loc){
   var t=tier(n.tier),ms=String(n.model||'(型番)'),fs=Math.round((ms.length>9?18:ms.length>7?21:24)*dzSizes().t.model);
   var pos=x==null?'position:static;width:'+w+'px;':'left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;';
   var price=yen(n.price);
   return '<div class="nd" style="'+pos+'border-color:'+t.color+'">'+
+   (loc?'<div class="lcb" style="background:'+t.color+';color:'+t.text+'"><b>棚 '+esc(loc)+'</b><span>'+esc(t.name)+'</span></div>':'')+
    '<div class="nbd"><div class="nt1"><div class="tx"><div class="mk">'+esc(n.maker||'メーカー未入力')+'</div>'+
    '<div class="md" style="font-size:'+fs+'px">'+esc(ms)+'</div>'+
    '<div class="pr">'+(price||'価格未入力')+(price?'<small>税込</small>':'')+'</div></div>'+
-   (n.photo?'<div class="pho" style="background-image:url('+n.photo+')"></div>':'')+'</div>'+
+   (n.photo?'<div class="pho" style="background-image:url('+n.photo+')"></div>':(n.kind?'<div class="pho kic" style="color:'+t.color+'">'+kindIc(n.kind,56,'currentColor',1.4)+'</div>':''))+'</div>'+
    (n.name?'<div class="ft">'+esc(n.name)+'</div>':'')+
    (n.point?'<div class="pt2"><small>この機種で伝えること</small>'+esc(n.point)+'</div>':'')+'</div></div>';
 }
-function measureNode(nd,w){
+function measureNode(nd,w,loc){
   try{
     if(!mz){mz=document.createElement('div');mz.className='paper';mz.setAttribute('aria-hidden','true');
       mz.style.cssText='position:fixed;left:0;top:0;visibility:hidden;pointer-events:none;width:1123px;min-height:0;padding:0;z-index:-1;display:block';
       document.body.appendChild(mz)}
     mz.style.cssText='position:fixed;left:0;top:0;visibility:hidden;pointer-events:none;width:1123px;min-height:0;padding:0;z-index:-1;display:block;'+paperVars(st.cur);
-    mz.innerHTML=nodeHtml(nd,w,null,null,0);
+    mz.innerHTML=nodeHtml(nd,w,null,null,0,loc);
     return Math.ceil(mz.firstElementChild.getBoundingClientRect().height)+1;
   }catch(e){return 200}
 }
 function layout(p){
-  var cols=colsOf(p),n=cols.length||1,pad=14,inner=1059-2*pad;
+  var cols=colsOf(p),n=cols.length||1,pad=14,inner=1059-2*pad,LC=locOf(p);
   var nodeW=n===1?420:n===2?330:n===3?236:Math.max(84,Math.floor((inner-(n-1)*(n===4?110:n===5?100:90))/n)),G=n>1?(inner-n*nodeW)/(n-1):0,TOP=56,GAP=40,SY=24,map={},strips=[],blocks=[],bottom=TOP;
   cols.forEach(function(c,ci){
     var x=n===1?(1059-nodeW)/2:pad+ci*(nodeW+G),y=TOP;
@@ -374,13 +526,88 @@ function layout(p){
       var grp=p.nodes.filter(function(q){return q.tier===t.id});if(!grp.length)return;
       var y0=y;
       if(c.tiers.length>1){strips.push({x:x-8,y:y,w:nodeW+16,h:SY,t:t});y+=SY+8}
-      grp.forEach(function(nd){var h=measureNode(nd,nodeW);map[nd.id]={nd:nd,ci:ci,x:x,y:y,w:nodeW,h:h};y+=h+GAP});
+      grp.forEach(function(nd){var lc=LC(nd.id),h=measureNode(nd,nodeW,lc);map[nd.id]={nd:nd,ci:ci,x:x,y:y,w:nodeW,h:h,loc:lc};y+=h+GAP});
       if(c.tiers.length>1){y=y-GAP+10;blocks.push({x:x-8,y:y0,w:nodeW+16,h:y-y0,t:t});y+=GAP-6}});
     bottom=Math.max(bottom,y-GAP);
   });
   return {cols:cols,n:n,nodeW:nodeW,G:G,map:map,strips:strips,blocks:blocks,flowH:bottom+40};
 }
 
+
+/* ---------- 商品のイラスト（棚に並ぶ実物の見た目）。vw×vh は実物の大きさの比、rel は棚の高さに対する大きさ ---------- */
+var BD='#EEF1F5',SH='#C3CBD6',DK='#1F2937',MD='#4B5563';
+var LN='#6B7788',LT='#E6EBF2',WH='#FFFFFF',GL='#1B2433',SK='#4FA3F0';
+function S(w){return ' stroke="'+LN+'" stroke-width="'+(w||3)+'" stroke-linejoin="round" stroke-linecap="round"'}
+var KART={
+ /* テレビ：薄型・細いフチ・画面に風景・中央のスタンド */
+ tv:{vw:204,vh:142,rel:.95,f:function(a){return '<path d="M86 116H118L124 128H80z" fill="#8D99AB"'+S(2.5)+'/><rect x="48" y="127" width="108" height="9" rx="4.5" fill="#C9D1DC"'+S(2.5)+'/><rect x="4" y="3" width="196" height="116" rx="7" fill="'+GL+'"'+S(3)+'/><rect x="11" y="9" width="182" height="94" rx="2" fill="#2A3547"/><path d="M11 9H100L52 103H11z" fill="#fff" opacity=".12"/><path d="M118 9H150L102 103H70z" fill="#fff" opacity=".07"/><circle cx="102" cy="111" r="2.4" fill="#9AA4B2"/>'}},
+ ac:{vw:232,vh:128,rel:.72,f:function(a){return '<rect x="14" y="10" width="204" height="54" rx="17" fill="'+WH+'"'+S(3)+'/><path d="M30 22H202M30 29H202" stroke="'+LN+'" stroke-width="2.5" stroke-linecap="round" opacity=".5"/><rect x="26" y="40" width="34" height="11" rx="3" fill="'+GL+'"/><text x="43" y="49" text-anchor="middle" font-family="monospace" font-weight="700" font-size="10" fill="#E5E9F0">26</text><circle cx="196" cy="45" r="3.5" fill="#9AA4B2"/><path d="M24 60H208L200 78H32z" fill="#DDE3EC"'+S(2.8)+'/><path d="M30 60H202" stroke="'+GL+'" stroke-width="4" stroke-linecap="round"/><g fill="none" stroke="'+SK+'" stroke-width="4.5" stroke-linecap="round"><path d="M58 84c-7 8 7 14 0 22s7 12 3 18"/><path d="M116 84c-7 8 7 14 0 22s7 12 3 18"/><path d="M174 84c-7 8 7 14 0 22s7 12 3 18"/></g>'}},
+ fr:{vw:100,vh:200,rel:1,f:function(a){return '<rect x="6" y="3" width="88" height="190" rx="9" fill="#F4F6F9"'+S(3)+'/><path d="M50 3V122M6 122H94" stroke="'+LN+'" stroke-width="3"/><rect x="38" y="48" width="6" height="34" rx="3" fill="#8D99AB"/><rect x="56" y="48" width="6" height="34" rx="3" fill="#8D99AB"/><rect x="34" y="14" width="32" height="10" rx="3" fill="'+GL+'"/><circle cx="60" cy="19" r="2.4" fill="#9AA4B2"/><rect x="28" y="132" width="44" height="6" rx="3" fill="#8D99AB"/><path d="M6 158H94" stroke="'+LN+'" stroke-width="2.5" opacity=".6"/><rect x="28" y="168" width="44" height="6" rx="3" fill="#8D99AB"/><rect x="14" y="193" width="14" height="5" rx="2" fill="#8D99AB"/><rect x="72" y="193" width="14" height="5" rx="2" fill="#8D99AB"/>'}},
+ /* 洗濯機：ドラム式・大きな丸い窓・上に操作部 */
+ wm:{vw:112,vh:130,rel:.78,f:function(a){return '<rect x="4" y="3" width="104" height="124" rx="11" fill="#F4F6F9"'+S(3)+'/><path d="M4 32H108" stroke="'+LN+'" stroke-width="2.5"/><rect x="12" y="11" width="26" height="14" rx="3" fill="'+LT+'"'+S(2)+'/><rect x="46" y="12" width="28" height="12" rx="3" fill="'+GL+'"/><rect x="50" y="16" width="14" height="4" rx="1" fill="#E5E9F0"/><circle cx="93" cy="18" r="7" fill="'+WH+'"'+S(2.5)+'/><circle cx="56" cy="80" r="36" fill="#C9D1DC"'+S(3)+'/><circle cx="56" cy="80" r="29" fill="'+GL+'"/><circle cx="56" cy="80" r="24" fill="#5B6B80"/><path d="M34 84c7-7 13-7 22 0s15 7 22 0v6c-7 7-15 7-22 0s-15-7-22 0z" fill="#fff" opacity=".75"/><path d="M40 66a24 24 0 0 1 14-9" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/><rect x="95" y="70" width="6" height="20" rx="3" fill="#8D99AB"/>'}},
+ /* 電子レンジ：左に大きな窓（庫内に皿）・右に操作パネル */
+ mw:{vw:148,vh:96,rel:.52,f:function(a){return '<rect x="4" y="4" width="140" height="80" rx="9" fill="#F4F6F9"'+S(3)+'/><rect x="12" y="12" width="94" height="64" rx="5" fill="'+GL+'"'+S(2.5)+'/><ellipse cx="59" cy="62" rx="32" ry="6" fill="#E5E9F0"/><path d="M42 58h34l-3 -12a14 8 0 0 0-28 0z" fill="#E5E9F0"/><path d="M18 18H52L30 70H18z" fill="#fff" opacity=".1"/><path d="M112 12V76" stroke="'+LN+'" stroke-width="2.5"/><rect x="118" y="15" width="20" height="10" rx="2" fill="'+GL+'"/><rect x="121" y="18" width="9" height="4" rx="1" fill="#E5E9F0"/><g fill="#8D99AB"><rect x="118" y="31" width="9" height="6" rx="2"/><rect x="129" y="31" width="9" height="6" rx="2"/><rect x="118" y="40" width="9" height="6" rx="2"/><rect x="129" y="40" width="9" height="6" rx="2"/></g><circle cx="128" cy="62" r="9" fill="'+WH+'"'+S(2.5)+'/><path d="M128 55v5" stroke="'+LN+'" stroke-width="2.5" stroke-linecap="round"/><rect x="14" y="85" width="16" height="6" rx="2" fill="#8D99AB"/><rect x="118" y="85" width="16" height="6" rx="2" fill="#8D99AB"/>'}},
+ /* ドライヤー：先の細いノズル・太い筒・下に持ち手 */
+ hd:{vw:140,vh:112,rel:.82,f:function(a){return '<path d="M34 16L10 21V45L34 50z" fill="#4B5563"'+S(2.5)+'/><path d="M16 26V40M23 24V42M30 22V44" stroke="#9AA4B2" stroke-width="2" stroke-linecap="round"/><rect x="32" y="10" width="86" height="46" rx="23" fill="#E6EBF2"'+S(3)+'/><rect x="60" y="10" width="10" height="46" fill="#9AA4B2" opacity=".55"/><ellipse cx="116" cy="33" rx="7" ry="21" fill="#C9D1DC"'+S(2.5)+'/><path d="M112 20V46M117 18V48" stroke="'+LN+'" stroke-width="1.8" opacity=".7"/><rect x="78" y="50" width="26" height="58" rx="11" transform="rotate(12 91 50)" fill="'+GL+'"'+S(2.5)+'/><rect x="84" y="62" width="12" height="7" rx="3" transform="rotate(12 90 65)" fill="#9AA4B2"/>'}},
+ /* 炊飯器：丸いふた・上にスチーム口・前に表示と操作 */
+ rc:{vw:124,vh:108,rel:.5,f:function(a){return '<path d="M12 52C12 22 34 8 62 8s50 14 50 44z" fill="'+WH+'"'+S(3)+'/><rect x="50" y="3" width="24" height="9" rx="4.5" fill="#8D99AB"'+S(2)+'/><rect x="4" y="48" width="116" height="54" rx="16" fill="#F4F6F9"'+S(3)+'/><path d="M8 50H116" stroke="'+LN+'" stroke-width="2.5"/><rect x="30" y="58" width="64" height="22" rx="5" fill="'+GL+'"/><rect x="38" y="64" width="22" height="9" rx="2" fill="#E5E9F0"/><circle cx="74" cy="68.5" r="4" fill="#9AA4B2"/><circle cx="86" cy="68.5" r="4" fill="#9AA4B2"/><rect x="40" y="86" width="44" height="7" rx="3.5" fill="#C9D1DC"'+S(2)+'/><rect x="0" y="62" width="6" height="18" rx="3" fill="#8D99AB"/><rect x="118" y="62" width="6" height="18" rx="3" fill="#8D99AB"/>'}},
+ /* ノートパソコン：画面・キーボード面・手前の切り欠き */
+ pc:{vw:190,vh:120,rel:.66,f:function(a){return '<rect x="28" y="4" width="134" height="86" rx="7" fill="'+GL+'"'+S(3)+'/><rect x="35" y="11" width="120" height="72" rx="2" fill="#2A3547"/><path d="M35 11H98L62 83H35z" fill="#fff" opacity=".12"/><path d="M4 96H186L176 90H14z" fill="#DDE3EC"'+S(2.5)+'/><path d="M4 96H186V104Q186 112 178 112H12Q4 112 4 104z" fill="#C9D1DC"'+S(3)+'/><rect x="76" y="96" width="38" height="5" rx="2.5" fill="#8D99AB"/>'}},
+ /* ワイヤレスイヤホン：充電ケースと、耳に入れる2つの本体 */
+ ep:{vw:110,vh:100,rel:.55,f:function(a){return '<rect x="10" y="48" width="90" height="48" rx="22" fill="#F4F6F9"'+S(3)+'/><path d="M10 68H100" stroke="'+LN+'" stroke-width="2.5"/><circle cx="55" cy="82" r="4" fill="#9AA4B2"/><ellipse cx="28" cy="20" rx="13" ry="14" fill="'+WH+'"'+S(3)+'/><rect x="32" y="26" width="9" height="26" rx="4.5" fill="'+WH+'"'+S(3)+'/><circle cx="25" cy="18" r="4" fill="#C9D1DC"/><ellipse cx="82" cy="20" rx="13" ry="14" fill="'+WH+'"'+S(3)+'/><rect x="69" y="26" width="9" height="26" rx="4.5" fill="'+WH+'"'+S(3)+'/><circle cx="85" cy="18" r="4" fill="#C9D1DC"/>'}},
+ /* スマホ：縦長・画面にアプリの四角が並ぶ */
+ sp:{vw:72,vh:140,rel:.55,f:function(a){return '<rect x="4" y="3" width="64" height="134" rx="13" fill="'+GL+'"'+S(3)+'/><rect x="9" y="8" width="54" height="124" rx="9" fill="#2A3547"/><circle cx="36" cy="16" r="3.2" fill="'+GL+'"/><g><rect x="14" y="30" width="10" height="10" rx="3" fill="#C9D1DC"/><rect x="31" y="30" width="10" height="10" rx="3" fill="#C9D1DC"/><rect x="48" y="30" width="10" height="10" rx="3" fill="#C9D1DC"/><rect x="14" y="48" width="10" height="10" rx="3" fill="#C9D1DC"/><rect x="31" y="48" width="10" height="10" rx="3" fill="#C9D1DC"/><rect x="48" y="48" width="10" height="10" rx="3" fill="#C9D1DC"/><rect x="14" y="66" width="10" height="10" rx="3" fill="#C9D1DC"/><rect x="31" y="66" width="10" height="10" rx="3" fill="#C9D1DC"/><rect x="48" y="66" width="10" height="10" rx="3" fill="#C9D1DC"/></g><rect x="13" y="112" width="46" height="14" rx="7" fill="#fff" opacity=".55"/><rect x="28" y="124" width="16" height="3" rx="1.5" fill="#fff"/>'}},
+ /* 扇風機：円形の風防（輪と放射状の線）・羽根・支柱・丸い台 */
+ fn:{vw:112,vh:178,rel:1,f:function(a){return '<ellipse cx="56" cy="168" rx="38" ry="8" fill="#C9D1DC"'+S(2.5)+'/><rect x="50" y="98" width="12" height="68" rx="5" fill="#9AA4B2"'+S(2.5)+'/><circle cx="56" cy="52" r="47" fill="'+WH+'" fill-opacity=".6"'+S(3)+'/><g stroke="'+LN+'" stroke-width="1.8" opacity=".6" fill="none"><circle cx="56" cy="52" r="34"/><circle cx="56" cy="52" r="21"/><path d="M56 7V97M11 52H101M24 20L88 84M88 20L24 84"/></g><g fill="'+SK+'" opacity=".7"><ellipse cx="56" cy="31" rx="10" ry="19"/><ellipse cx="56" cy="31" rx="10" ry="19" transform="rotate(120 56 52)"/><ellipse cx="56" cy="31" rx="10" ry="19" transform="rotate(240 56 52)"/></g><circle cx="56" cy="52" r="9" fill="'+GL+'"'+S(2)+'/><circle cx="56" cy="52" r="3" fill="#9AA4B2"/>'}},
+ /* ヒーター：セラミックファンヒーター（前面の格子とオレンジの熱） */
+ ht:{vw:90,vh:132,rel:.85,f:function(a){return '<path d="M26 10c-5-5 5-7 0-12M45 10c-5-5 5-7 0-12M64 10c-5-5 5-7 0-12" fill="none" stroke="#F97316" stroke-width="3.5" stroke-linecap="round" opacity=".8" transform="translate(0 8)"/><rect x="6" y="16" width="78" height="112" rx="14" fill="#F4F6F9"'+S(3)+'/><rect x="16" y="28" width="58" height="62" rx="8" fill="#C9D1DC"'+S(2.5)+'/><g stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".9"><path d="M22 40H68M22 50H68M22 60H68M22 70H68M22 80H68"/></g><circle cx="26" cy="106" r="7" fill="'+WH+'"'+S(2.5)+'/><path d="M26 101v5" stroke="'+LN+'" stroke-width="2.5" stroke-linecap="round"/><rect x="42" y="102" width="30" height="8" rx="4" fill="#C9D1DC"'+S(2)+'/><circle cx="66" cy="106" r="2.2" fill="#C9D1DC"/>'}},
+ /* 加湿器：水タンク（青い水）・ふたから出る湯気 */
+ hu:{vw:100,vh:132,rel:.8,f:function(a){return '<path d="M30 20c8-8-8-12 0-20M50 20c8-8-8-12 0-20M70 20c8-8-8-12 0-20" fill="none" stroke="'+SK+'" stroke-width="3.5" stroke-linecap="round" opacity=".8" transform="translate(0 2)"/><rect x="34" y="24" width="32" height="14" rx="6" fill="#8D99AB"'+S(2.5)+'/><rect x="10" y="36" width="80" height="72" rx="24" fill="#DCEBFA"'+S(3)+'/><path d="M10 72c14-8 26 8 40 0s26-8 40 0V84a24 24 0 0 1-24 24H34a24 24 0 0 1-24-24z" fill="'+SK+'" opacity=".8"/><path d="M22 50a14 14 0 0 1 10-8" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/><rect x="14" y="106" width="72" height="20" rx="10" fill="#F4F6F9"'+S(3)+'/><circle cx="74" cy="116" r="3.2" fill="#9AA4B2"/><rect x="26" y="113" width="22" height="6" rx="3" fill="#C9D1DC"/>'}},
+ /* 空気清浄機：背の高い四角・上の吹出口・前面の格子・風の矢印 */
+ ap:{vw:116,vh:152,rel:1,f:function(a){return '<rect x="18" y="4" width="80" height="144" rx="13" fill="#F4F6F9"'+S(3)+'/><rect x="30" y="12" width="56" height="12" rx="6" fill="'+LT+'"'+S(2)+'/><path d="M38 18H78" stroke="'+LN+'" stroke-width="2.5" stroke-linecap="round"/><rect x="28" y="38" width="60" height="78" rx="8" fill="#DCE2EA"'+S(2.5)+'/><g stroke="#8D99AB" stroke-width="2.5" stroke-linecap="round"><path d="M34 50H82M34 60H82M34 70H82M34 80H82M34 90H82M34 100H82"/></g><circle cx="36" cy="132" r="4" fill="#9AA4B2"/><circle cx="50" cy="132" r="4" fill="#C9D1DC"/><rect x="64" y="127" width="22" height="10" rx="5" fill="'+GL+'"/><g fill="none" stroke="'+SK+'" stroke-width="3.5" stroke-linecap="round"><path d="M12 128c-6-6-6-16 0-22M5 134c-10-10-10-26 0-36"/><path d="M104 128c6-6 6-16 0-22M111 134c10-10 10-26 0-36"/></g>'}},
+ box:{vw:110,vh:96,rel:.6,f:function(a){return '<rect x="6" y="24" width="98" height="68" rx="3" fill="#D9B98C"'+S(2.5)+'/><path d="M6 24L22 6H88L104 24z" fill="#E7CDA3"'+S(2.5)+'/><rect x="40" y="24" width="30" height="14" fill="'+a+'" opacity=".9"/>'}}
+};
+function prodArt(kind,color,w,hMax){var k=KART[kind]||KART.box,sc=Math.min((w-10)/k.vw,hMax*k.rel/k.vh),W=Math.round(k.vw*sc),H=Math.round(k.vh*sc);
+  return '<svg class="pa" width="'+W+'" height="'+H+'" viewBox="0 0 '+k.vw+' '+k.vh+'" aria-hidden="true">'+k.f(color)+'</svg>'}
+var SAH=150,STH=98;
+function shelfNodeHtml(n,w,x,y,h,loc,rt){
+  var t=tier(n.tier),ms=String(n.model||'(型番)'),fs=Math.round((ms.length>12?15:ms.length>9?17:20)*dzSizes().t.model),price=yen(n.price);
+  var art=n.photo?'<div class="pph" style="background-image:url('+n.photo+')"></div>':prodArt(n.kind,t.color,w,SAH);
+  return '<div class="sn" style="left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px">'+
+   '<div class="sart" style="height:'+SAH+'px">'+art+'</div>'+
+   '<div class="stag" style="top:'+(SAH+14)+'px;border-color:'+t.color+'"><div class="stb" style="background:'+t.color+';color:'+t.text+'"><b>'+(loc?'棚 '+esc(loc):'')+'</b><span>'+esc(t.name)+'</span></div>'+
+   '<div class="stm"><small>'+esc(n.maker||'')+'</small><div class="smd" style="font-size:'+fs+'px">'+esc(ms)+'</div>'+(n.name?'<div class="sft">'+esc(n.name)+'</div>':'')+'</div>'+
+   '<div class="spr">'+(price||'価格未入力')+(price?'<small>税込</small>':'')+'</div></div>'+
+   (rt&&rt.inn.length?'<div class="sin">'+rt.inn.map(function(i){return '<i>'+i+'</i>'}).join('')+'<span>から案内</span></div>':'')+
+   (rt&&rt.out.length?'<div class="sgd" style="top:'+(SAH+14+88)+'px"><small>'+(w>=200?'お客様の反応 → 次の棚':'次の棚へ')+'</small>'+rt.out.slice(0,3).map(function(o){return '<div class="sg" style="border-color:'+o.col+'"><i style="background:'+o.col+';color:'+o.txt+'">'+o.n+'</i><span class="sgl">'+esc(o.label||'（きっかけ未入力）')+'</span><b style="background:'+o.col+';color:'+o.txt+'">→ '+o.tag+'</b></div>'}).join('')+(rt.out.length>3?'<small>ほか'+(rt.out.length-3)+'件は下の一覧で</small>':'')+'</div>':'')+'</div>'}
+function miniNodeHtml(n,w,x,y,h,loc,rt,o){
+  var t=tier(n.tier),AH=(o&&o.ah)||156,art=n.photo?'<div class="pph" style="background-image:url('+n.photo+')"></div>':prodArt(n.kind,t.color,w,AH),ms=String(n.model||n.name||'（型番）'),price=yen(n.price),scl=w<132?(w<108?.68:.8):1,mw=Math.round(w*.94/scl),av=Math.max(w<132?(w<108?130:106):96,mw)-23,mfs=17,pfs=19;
+  while(mfs>8&&54+ms.length*mfs*.62>av)mfs--;while(pfs>12&&String(price).length*pfs*.62>av)pfs--;
+  return '<div class="sn" data-pv="node:'+n.id+'" style="left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px">'+
+   '<div class="sart" style="height:'+AH+'px">'+art+'</div>'+
+   '<div class="mpl" style="top:'+Math.round(AH+PLH/2+2)+'px;border-color:'+t.color+';'+(w<132?'transform:translate(-50%,-50%) scale('+scl+');max-width:'+mw+'px;min-width:'+(w<108?'130':'106')+'px':'')+'">'+(n.maker?'<span class="mpk">'+esc(String(n.maker).slice(0,12))+'</span>':'')+'<div class="mpr"><span class="mpc" style="background:'+t.color+';color:'+t.text+'">'+esc(t.name)+'</span><b style="font-size:'+mfs+'px">'+esc(ms)+'</b></div>'+(price?'<em style="font-size:'+pfs+'px">'+esc(price)+'</em>':'')+'</div>'+
+   '</div>'}
+function shPts(p){var pos=shelfPos(p),l=p.nodes.filter(function(n){return n.point}).sort(function(a,b){var x=pos[a.id],y=pos[b.id];return x.c-y.c||x.r-y.r});
+  return l.length?'<div class="shtab" style="margin-top:12px"><h2 class="h2p" style="margin-bottom:6px">この機種で伝えること</h2>'+l.map(function(n){var u=tier(n.tier);return '<div class="shr2"><span class="sht" style="background:'+u.color+';color:'+u.text+'">棚 '+locTag(pos[n.id])+'</span><b>'+esc(n.model||n.name||'')+'</b><span>'+esc(n.point)+'</span></div>'}).join('')+'</div>':''}
+var PLH=62;/* 棚札（型番・価格）の高さ。商品の絵の下（棚の前面）に付ける */
+function miniAH(NR,sk){return Math.max(58,Math.min(150,Math.floor((350-(sk?56:0)-(NR-1)*26)/NR)-34-PLH))}
+function layoutShelf(p,wa,mini){
+  var pos=shelfPos(p),NC=1,NR=1,map={},rows=[];
+  p.nodes.forEach(function(n){var q=pos[n.id];NC=Math.max(NC,q.c);NR=Math.max(NR,q.r)});
+  var X0=60,inner=1059-X0-14,gap=NC===1?0:mini?(NC===2?210:NC===3?190:NC===4?160:NC===5?122:96):wa?(NC===2?170:NC===3?150:NC===4?112:NC===5?92:80):(NC===2?60:NC===3?34:NC===4?24:18),
+      nodeW=NC===1?(wa?420:340):Math.max(84,Math.floor((inner-(NC-1)*gap)/NC)),G=NC>1?(inner-NC*nodeW)/(NC-1):0,y0=(mini?38:44)+(mini&&p.edges.some(function(e){var a=pos[e.from],b=pos[e.to];return a&&b&&a.r===b.r&&Math.abs(a.c-b.c)>1})?56:0),GAPR=mini?26:(wa?50:36);
+  var rt={},byId={};p.nodes.forEach(function(n){rt[n.id]={out:[],inn:[]};byId[n.id]=n});
+  p.edges.forEach(function(e,i){var a=rt[e.from],b=rt[e.to];if(a&&b&&e.from!==e.to){var tn=byId[e.to],u=tier(tn.tier);a.out.push({n:i+1,label:e.label||'',tag:locTag(pos[e.to]),col:u.color,txt:u.text});b.inn.push(i+1)}});
+  var hasSk=y0>60;/* 同じ段で1つ飛ばす矢印があるか（全段で同じ高さにそろえる） */
+  for(var r=1;r<=NR;r++){
+    var mem=p.nodes.filter(function(n){return pos[n.id].r===r}),mx=0;mem.forEach(function(n){mx=Math.max(mx,Math.min(3,rt[n.id].out.length))});
+    var ah=mini?miniAH(NR,hasSk):SAH,hs=ah+14+(mini?6+PLH:84)+(mini?0:(mx?mx*22+22:0));
+    mem.forEach(function(n){var q=pos[n.id],x=NC===1?X0+(inner-nodeW)/2:X0+(q.c-1)*(nodeW+G);
+      map[n.id]={nd:n,ci:q.c-1,ri:r-1,x:x,y:y0+14,w:nodeW,h:hs,py:y0+14+Math.round((mini?ah:SAH)*.5),ah:ah,loc:locTag(q),rt:rt[n.id]}});
+    rows.push({r:r,y:y0,h:hs+14+12,nh:ah-12});
+    y0+=hs+14+12+GAPR}
+  return {shelf:true,mini:!!mini,fx:(deptOf(p)||{id:'none'}).id,NC:NC,NR:NR,n:NC,nodeW:nodeW,G:G,X0:X0,inner:inner,rows:rows,map:map,strips:[],blocks:[],cols:[],minX:X0,flowH:y0-GAPR+(mini?10:30)}
+}
 /* ---- 矢印の経路: 段の間の通路を縦に、機種の外側の通路を横に通す直角ルート。カードの裏には回りません ---- */
 function dedupePts(pts){var o=[];pts.forEach(function(q){var l=o[o.length-1];if(!l||Math.abs(l[0]-q[0])>.01||Math.abs(l[1]-q[1])>.01)o.push(q)});
   var r=[];o.forEach(function(q,i){var a=r[r.length-2],b=r[r.length-1];if(a&&b&&((Math.abs(a[0]-b[0])<.01&&Math.abs(b[0]-q[0])<.01)||(Math.abs(a[1]-b[1])<.01&&Math.abs(b[1]-q[1])<.01)))r[r.length-1]=q;else r.push(q)});return r}
@@ -397,7 +624,7 @@ function roundPath(pts,r){var d='M'+pts[0][0]+' '+pts[0][1];
       ・曲がりは少なく、近い矢印から先に引く
    3) 出発・到着の手前は必ずまっすぐ（番号バッジと矢じりの置き場）
    ==================================================================== */
-var RT={P:6,SA:18,SB:36,BEND:10,CROSS:30};
+var RT={P:6,SA:18,SB:36,SAV:10,SBV:26,BEND:10,CROSS:30};
 function MinHeap(){this.a=[]}
 MinHeap.prototype.push=function(k,v){var a=this.a,i=a.length;a.push([k,v]);while(i>0){var p=(i-1)>>1;if(a[p][0]<=a[i][0])break;var t=a[p];a[p]=a[i];a[i]=t;i=p}};
 MinHeap.prototype.pop=function(){var a=this.a,top=a[0],last=a.pop();if(a.length){a[0]=last;var i=0,n=a.length;for(;;){var l=2*i+1,r=l+1,m=i;if(l<n&&a[l][0]<a[m][0])m=l;if(r<n&&a[r][0]<a[m][0])m=r;if(m===i)break;var t=a[m];a[m]=a[i];a[i]=t;i=m}}return top};
@@ -410,17 +637,24 @@ function edgeGeoms(p,L){
   });
   /* --- 1) ポート --- */
   list.forEach(function(g){
-    if(g.dir===0){g.sa=g.sb=(n===1||g.a.ci<n-1)?'R':'L'}else{g.sa=g.dir>0?'R':'L';g.sb=g.dir>0?'L':'R'}
+    if(g.dir===0){
+      if(L.shelf&&Math.abs(g.b.ri-g.a.ri)===1){g.sa=g.b.ri>g.a.ri?'B':'T';g.sb=g.sa==='B'?'T':'B'}
+      else g.sa=g.sb=(n===1||g.a.ci<n-1)?'R':'L'
+    }else{g.sa=g.dir>0?'R':'L';g.sb=g.dir>0?'L':'R'}
   });
   var ports={};
-  function reg(g,w){var nd=w==='a'?g.a:g.b,side=w==='a'?g.sa:g.sb,oth=w==='a'?g.b:g.a;(ports[nd.nd.id+side]=ports[nd.nd.id+side]||[]).push({g:g,w:w,oy:oth.y+oth.h/2+g.i*.001,nd:nd})}
+  function reg(g,w){var nd=w==='a'?g.a:g.b,side=w==='a'?g.sa:g.sb,oth=w==='a'?g.b:g.a;var vert=(side==='B'||side==='T');(ports[nd.nd.id+side]=ports[nd.nd.id+side]||[]).push({g:g,w:w,oy:(vert?oth.x+oth.w/2:oth.y+oth.h/2)+g.i*.001,nd:nd,vert:vert})}
   list.forEach(function(g){reg(g,'a');reg(g,'b')});
   Object.keys(ports).forEach(function(k){
-    var arr=ports[k].sort(function(x,y){return x.oy-y.oy}),c=arr.length,h=arr[0].nd.h,sp=Math.min(24,Math.max(18,Math.floor((h-40)/Math.max(1,c-1)/P)*P));
-    arr.forEach(function(q,i){q.g['y'+q.w]=Math.round((q.nd.y+h/2+(i-(c-1)/2)*(c>1?sp:0))/P)*P})});
-  list.forEach(function(g){g.x1=g.sa==='R'?g.a.x+g.a.w:g.a.x;g.x2=g.sb==='R'?g.b.x+g.b.w:g.b.x;
-    g.dxa=g.sa==='R'?1:-1;g.dxb=g.sb==='R'?1:-1;
-    g.cs=[Math.round((g.x1+g.dxa*RT.SA)/P),Math.round(g.ya/P)];g.ce=[Math.round((g.x2+g.dxb*RT.SB)/P),Math.round(g.yb/P)]});
+    var arr=ports[k].sort(function(x,y){return x.oy-y.oy}),c=arr.length,nd0=arr[0].nd,vt=arr[0].vert,len=vt?nd0.w:nd0.h,sp=Math.min(24,Math.max(18,Math.floor((len-40)/Math.max(1,c-1)/P)*P)),mid=vt?nd0.x+nd0.w/2:(nd0.py!=null?nd0.py:nd0.y+nd0.h/2);
+    arr.forEach(function(q,i){q.g['p'+q.w]=Math.round((mid+(i-(c-1)/2)*(c>1?sp:0))/P)*P})});
+  function endPt(nd,side,slot,st){/* [x,y,向きx,向きy,まっすぐ部分の長さ] */
+    if(side==='R')return [nd.x+nd.w,slot,1,0,st[0]];if(side==='L')return [nd.x,slot,-1,0,st[0]];
+    if(side==='B')return [slot,nd.y+nd.h,0,1,st[1]];return [slot,nd.y,0,-1,st[1]]}
+  list.forEach(function(g){
+    g.sp=endPt(g.a,g.sa,g.pa,[RT.SA,RT.SAV]);g.ep=endPt(g.b,g.sb,g.pb,[RT.SB,RT.SBV]);
+    g.cs=[Math.round((g.sp[0]+g.sp[2]*g.sp[4])/P),Math.round((g.sp[1]+g.sp[3]*g.sp[4])/P)];
+    g.ce=[Math.round((g.ep[0]+g.ep[2]*g.ep[4])/P),Math.round((g.ep[1]+g.ep[3]*g.ep[4])/P)]});
   /* --- 格子 --- */
   var N=NC*NR,obs=new Uint8Array(N),bH=new Int16Array(N),bV=new Int16Array(N),uH=new Int16Array(N),uV=new Int16Array(N);
   function ix(cx,cy){return cy*NC+cx}
@@ -428,20 +662,24 @@ function edgeGeoms(p,L){
     for(var cy=Math.max(0,y0);cy<=Math.min(NR-1,y1);cy++)for(var cx=Math.max(0,x0);cx<=Math.min(NC-1,x1);cx++)obs[ix(cx,cy)]=1}
   Object.keys(L.map).forEach(function(k){var o=L.map[k];rectBlock(o.x,o.y,o.w,o.h,7)});
   L.strips.forEach(function(q){rectBlock(q.x,q.y,q.w,q.h,5)});
-  for(var cx=0;cx<NC;cx++){for(var cy=0;cy<NR;cy++){if(cx<1||cx>NC-2||cy*P<40||cy>NR-2)obs[ix(cx,cy)]=1}}
+  for(var cx=0;cx<NC;cx++){for(var cy=0;cy<NR;cy++){if(cx*P<(L.minX||6)||cx>NC-2||cy*P<(L.minY||40)||cy>NR-2)obs[ix(cx,cy)]=1}}
   function mark(arr,cx,cy,id){if(cx<0||cy<0||cx>=NC||cy>=NR)return;var k=ix(cx,cy);if(!arr[k])arr[k]=id}
   function markH(cx,cy,id){for(var d=-2;d<=2;d++)mark(bH,cx,cy+d,id);uH[ix(cx,cy)]=id}
   function markV(cx,cy,id){for(var d=-2;d<=2;d++)mark(bV,cx+d,cy,id);uV[ix(cx,cy)]=id}
   /* 出発・到着の手前（まっすぐ部分）は先に確保し、他の矢印を寄せつけない */
-  function reserve(g,pt,x0,dx,y,id){var c0=Math.round(x0/P),c1=pt[0],lo=Math.min(c0,c1),hi=Math.max(c0,c1);
-    for(var ex=1;ex<=3;ex++){var xx=c1+(c1>=c0?ex:-ex);for(var dd=-2;dd<=2;dd++)mark(bH,xx,pt[1]+dd,id)}
-    for(var cx=lo;cx<=hi;cx++){markH(cx,pt[1],id);for(var dy=-2;dy<=2;dy++)for(var ddx=-2;ddx<=2;ddx++)mark(bV,cx+ddx,pt[1]+dy,id)}}
-  list.forEach(function(g,k){g.id=k+1;reserve(g,g.cs,g.x1,g.dxa,g.ya,g.id);reserve(g,g.ce,g.x2,g.dxb,g.yb,g.id)});
+  function reserve(pt,ep,u,id){var c0x=Math.round(ep[0]/P),c0y=Math.round(ep[1]/P),c1x=pt[0],c1y=pt[1],cx,cy,e,d,d2;
+    if(u[1]===0){var lo=Math.min(c0x,c1x),hi=Math.max(c0x,c1x);
+      for(e=1;e<=3;e++){var xx=c1x+(c1x>=c0x?e:-e);for(d=-2;d<=2;d++)mark(bH,xx,c1y+d,id)}
+      for(cx=lo;cx<=hi;cx++){markH(cx,c1y,id);for(d=-2;d<=2;d++)for(d2=-2;d2<=2;d2++)mark(bV,cx+d2,c1y+d,id)}
+    }else{var lo2=Math.min(c0y,c1y),hi2=Math.max(c0y,c1y);
+      for(e=1;e<=3;e++){var yy=c1y+(c1y>=c0y?e:-e);for(d=-2;d<=2;d++)mark(bV,c1x+d,yy,id)}
+      for(cy=lo2;cy<=hi2;cy++){markV(c1x,cy,id);for(d=-2;d<=2;d++)for(d2=-2;d2<=2;d2++)mark(bH,c1x+d,cy+d2,id)}}}
+  list.forEach(function(g,k){g.id=k+1;reserve(g.cs,g.sp,[g.sp[2],g.sp[3]],g.id);reserve(g.ce,g.ep,[g.ep[2],g.ep[3]],g.id)});
   /* --- 2) A* --- */
   var DX=[1,-1,0,0],DY=[0,0,1,-1];
   function route(g,relax){
     var id=g.id,S=g.cs,T=g.ce,size=N*4,dist=new Float32Array(size).fill(1e9),prev=new Int32Array(size).fill(-1),hp=new MinHeap();
-    var d0=g.dxa>0?0:1,s0=ix(S[0],S[1])*4+d0;dist[s0]=0;hp.push(Math.abs(S[0]-T[0])+Math.abs(S[1]-T[1]),s0);
+    var d0=g.sp[2]===1?0:g.sp[2]===-1?1:g.sp[3]===1?2:3,s0=ix(S[0],S[1])*4+d0;dist[s0]=0;hp.push(Math.abs(S[0]-T[0])+Math.abs(S[1]-T[1]),s0);
     var goal=-1;
     while(hp.size()){
       var cur=hp.pop(),st=cur[1],c=st>>2,d=st&3,gd=dist[st];
@@ -479,18 +717,18 @@ function edgeGeoms(p,L){
     g.cells=cells;if(cells)commit(g,cells)});
   /* --- 3) 経路の点 --- */
   list.forEach(function(g){
-    var pts=[[g.x1,g.ya],[g.cs[0]*P,g.ya]];
+    var pts=[[g.sp[0],g.sp[1]],[g.cs[0]*P,g.cs[1]*P]];
     if(g.cells){g.cells.forEach(function(c){pts.push([(c%NC)*P,((c/NC)|0)*P])})}
-    else{pts.push([g.ce[0]*P,g.ya],[g.ce[0]*P,g.yb])}
-    pts.push([g.ce[0]*P,g.yb],[g.x2,g.yb]);
+    else{pts.push([g.ce[0]*P,g.cs[1]*P],[g.ce[0]*P,g.ce[1]*P])}
+    pts.push([g.ce[0]*P,g.ce[1]*P],[g.ep[0],g.ep[1]]);
     g.pts=dedupePts(pts);g.d=roundPath(g.pts,9);
     var m=g.pts.length,e=g.pts[m-1],f=g.pts[m-2];g.tip=[e[0],e[1],Math.sign(e[0]-f[0])||0,Math.sign(e[1]-f[1])||0];
-    g.bs=[g.x1+g.dxa*15,g.ya];g.be=[e[0]-g.tip[2]*34,e[1]-g.tip[3]*34];
     g.segs=[];for(var i=0;i<m-1;i++){var A=g.pts[i],B=g.pts[i+1];g.segs.push({x1:A[0],y1:A[1],x2:B[0],y2:B[1],g:g})}
   });
   return list;
 }
 function sheetFlow(p){
+  if(viewOf(p)==='shelf'&&p.nodes.length)return sheetShelf(p);
   if(!p.nodes.length)return '<div class="flow" style="height:160px"><div class="empty">作成画面で機種を追加すると、ここにコンサルの流れが出ます。</div></div>';
   var L=layout(p),G=edgeGeoms(p,L),h='';
   L.cols.forEach(function(t,ci){
@@ -501,14 +739,105 @@ function sheetFlow(p){
   });
   L.blocks.forEach(function(q){h+='<div class="tblk" style="left:'+q.x+'px;top:'+q.y+'px;width:'+q.w+'px;height:'+q.h+'px;background:'+q.t.tint+';border-color:'+q.t.color+'"></div>'});
   L.strips.forEach(function(q){h+='<div class="tstrip" style="left:'+q.x+'px;top:'+q.y+'px;width:'+q.w+'px;background:'+q.t.color+';color:'+q.t.text+'">'+esc(q.t.name)+(q.t.sub?'<small>'+esc(q.t.sub)+'</small>':'')+'</div>'});
-  var nodesH='';Object.keys(L.map).forEach(function(k){var o=L.map[k];nodesH+=nodeHtml(o.nd,o.w,o.x,o.y,o.h)});
-  var rects=Object.keys(L.map).map(function(k){var o=L.map[k];return {x:o.x-3,y:o.y-3,w:o.w+6,h:o.h+6}}).concat(L.strips.map(function(q){return {x:q.x,y:q.y,w:q.w,h:q.h}})),placed=[],Z=dzSizes(),FS=Z.t.label,PB=Z.pb,cw=13.5*FS,lh=17*FS,labH='';
+  return boardCommon(L,G,h);
+}
+function shelfLegend(p){
+  var used={};p.nodes.forEach(function(n){used[n.tier]=1});
+  return '<div class="shl">'+tierList(p).filter(function(t){return used[t.id]}).map(function(t){var u=tier(t.id);return '<span class="shk"><i style="background:'+u.color+'"></i><b>'+esc(u.name)+'</b>'+(u.sub?'<small>'+esc(u.sub)+'</small>':'')+'</span>'}).join('')+
+   '<span class="shn">棚を正面から見て 左から1・2・3番め／上から1・2・3段　商品の下の「案内」＝お客様の反応から、次にご案内する棚</span></div>'}
+/* 棚の絵用：矢印は「まっすぐ」だけ。曲がらない・うねらない */
+function miniArt(o){var k=KART[o.nd.kind]||KART.box,w=o.w,AH=o.ah||156,sc=Math.min((w-10)/k.vw,AH*k.rel/k.vh),W=o.nd.photo?w*0.9:Math.round(k.vw*sc),H=o.nd.photo?130:Math.round(k.vh*sc);
+  return {l:o.x+(o.w-W)/2,r:o.x+(o.w+W)/2,t:o.y+AH-H,b:o.y+AH,H:H,cx:o.x+o.w/2}}
+function miniBoard(p,L,h){
+  var M=L.map,nodes='',pills='',thick=L.NC>=5?8:10,E=[],outs={},ins={},lines=[],AR={};
+  Object.keys(M).forEach(function(k){var o=M[k];AR[k]=miniArt(o);nodes+=miniNodeHtml(o.nd,o.w,o.x,o.y,o.h,o.loc,o.rt,o)});
+  p.edges.forEach(function(e){var a=M[e.from],b=M[e.to];if(!a||!b||a===b)return;
+    var dc=b.ci-a.ci,g={e:e,a:a,b:b,dc:dc};
+    g.type=dc===0?'v':(Math.abs(dc)>1&&a.ri===b.ri?'skip':'h');
+    g.os=g.type==='v'?(b.ri>a.ri?'B':'T'):(dc>0?'R':'L');g.is=g.type==='v'?(b.ri>a.ri?'T':'B'):(dc>0?'L':'R');
+    E.push(g);(outs[a.nd.id+g.os]=outs[a.nd.id+g.os]||[]).push(g);(ins[b.nd.id+g.is]=ins[b.nd.id+g.is]||[]).push(g)});
+  function cyOf(o){return o.y+(o.ah||156)/2}
+  function assign(map,side,otherKey){
+    Object.keys(map).forEach(function(k){var arr=map[k].filter(function(g){return g.type!=='skip'}).sort(function(u,v){var ou=otherKey(u),ov=otherKey(v);return (ou.y-ov.y)||(ou.x-ov.x)}),n=arr.length;
+      arr.forEach(function(g,i){g[side]=(i+1)/(n+1)})})}
+  assign(outs,'of',function(g){return {x:g.b.x,y:cyOf(g.b)}});
+  assign(ins,'if',function(g){return {x:g.a.x,y:cyOf(g.a)}});
+  var lanesBy={};E.filter(function(g){return g.type==='skip'}).sort(function(u,v){return Math.abs(u.dc)-Math.abs(v.dc)}).forEach(function(g){
+    var key=g.a.ri,arr=lanesBy[key]=lanesBy[key]||[],lo=Math.min(g.a.ci,g.b.ci),hi=Math.max(g.a.ci,g.b.ci),l=0;
+    while(arr.some(function(q){return q.l===l&&q.lo<=hi&&lo<=q.hi}))l++;
+    arr.push({l:l,lo:lo,hi:hi});g.lane=l});
+  E.forEach(function(g){var a=g.a,b=g.b,A=AR[a.nd.id],B=AR[b.nd.id],pts,lab;
+    if(g.type==='v'){var dv=b.ri>a.ri?1:-1,x1=A.l+(A.r-A.l)*(0.2+0.6*g.of),x2=B.l+(B.r-B.l)*(0.2+0.6*g.if);
+      pts=dv>0?[[x1,A.b+PLH+6],[x2,B.t-6]]:[[x1,A.t-2],[x2,B.b+PLH+8]];lab={x:(pts[0][0]+pts[1][0])/2,y:(pts[0][1]+pts[1][1])/2}}
+    else if(g.type==='skip'){var dr=g.dc>0?1:-1,rowTop=Math.min.apply(null,Object.keys(M).filter(function(k){return M[k].ri===a.ri}).map(function(k){return AR[k].t})),ly=rowTop-38-g.lane*16,
+        x1=A.cx+dr*(A.r-A.l)*0.18+(g.lane%2?-6:6),x2=B.cx-dr*(B.r-B.l)*0.18+(g.lane%2?6:-6);
+      pts=[[x1,A.t-2],[x1,ly],[x2,ly],[x2,B.t-6]];lab={x:(x1+x2)/2+dr*((x2-x1)/2-Math.min(56,Math.abs(x2-x1)/2-10))*0,y:ly,skip:1}}
+    else{var dr2=g.dc>0?1:-1,x1h=dr2>0?A.r:A.l,x2h=dr2>0?B.l-6:B.r+6,y1=A.t+A.H*(0.25+0.5*g.of),y2=B.t+B.H*(0.25+0.5*g.if);
+      if(a.ri===b.ri&&Math.abs(y1-y2)<24){y2=y1}
+      pts=[[x1h,y1],[x2h,y2]];lab={x:(x1h+x2h)/2,y:(y1+y2)/2,room:Math.abs(x2h-x1h)-34}}
+    lines.push({e:g.e,pts:pts,lab:lab,gr:gradeOf(g.e,b.nd),col:GR[gradeOf(g.e,b.nd)].c})});
+  var svg='<svg width="1059" height="'+L.flowH+'" viewBox="0 0 1059 '+L.flowH+'">';
+  lines.forEach(function(q){var n=q.pts.length,P=q.pts[n-1],Q=q.pts[n-2],L0=Math.hypot(P[0]-Q[0],P[1]-Q[1])||1,ux=(P[0]-Q[0])/L0,uy=(P[1]-Q[1])/L0,hl=thick*2.6,hw=thick*1.6,bx=P[0]-ux*hl,by=P[1]-uy*hl;
+    q.body=q.pts.slice(0,n-1).concat([[bx,by]]);q.head=P[0]+','+P[1]+' '+(bx-uy*hw)+','+(by+ux*hw)+' '+(bx+uy*hw)+','+(by-ux*hw)});
+  function pl(pts){return pts.map(function(z){return z[0]+','+z[1]}).join(' ')}
+  lines.forEach(function(q){svg+='<polyline points="'+pl(q.body)+'" fill="none" stroke="#fff" stroke-width="'+(thick+7)+'" stroke-linejoin="round" stroke-linecap="round"/><polygon points="'+q.head+'" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>'});
+  lines.forEach(function(q){var S0=q.pts[0];svg+='<polyline points="'+pl(q.body)+'" fill="none" stroke="'+q.col+'" stroke-width="'+thick+'" stroke-linejoin="round"/><polygon points="'+q.head+'" fill="'+q.col+'"/>'+
+    '<circle cx="'+S0[0]+'" cy="'+S0[1]+'" r="'+(thick*0.95+2)+'" fill="'+q.col+'" stroke="#fff" stroke-width="3.5"/>'});
+  svg+='</svg>';
+  /* 札（コンサルトーク）の置き場所：線の上・すぐ脇の候補から、機種・他の札・他の矢印・枠外とぶつからない場所を選ぶ */
+  var AB=[];Object.keys(AR).forEach(function(k){var A=AR[k],o=M[k];AB.push({x:A.l-4,y:A.t-4,w:A.r-A.l+8,h:A.b-A.t+8});AB.push({x:o.x+o.w*0.03,y:A.b-2,w:o.w*0.94,h:PLH+6})});
+  function hitR(a,b,m){m=m||0;return a.x<b.x+b.w+m&&b.x<a.x+a.w+m&&a.y<b.y+b.h+m&&b.y<a.y+a.h+m}
+  lines.forEach(function(q){var P=q.pts,sm=[],tot=0,cum=[0];for(var i=0;i<P.length-1;i++){var dx=P[i+1][0]-P[i][0],dy=P[i+1][1]-P[i][1],ln=Math.hypot(dx,dy);sm.push({x:P[i][0],y:P[i][1],dx:dx,dy:dy,ln:ln,at:tot});tot+=ln}q.sm=sm;q.tot=tot;
+    q.dots=[];for(var d=0;d<=tot;d+=6){q.dots.push(ptAt(q,d))}});
+  function ptAt(q,d){var sm=q.sm,k=0;while(k<sm.length-1&&d>sm[k].at+sm[k].ln)k++;var g=sm[k],f=g.ln?Math.max(0,Math.min(1,(d-g.at)/g.ln)):0,ux=g.ln?g.dx/g.ln:1,uy=g.ln?g.dy/g.ln:0;return {x:g.x+g.dx*f,y:g.y+g.dy*f,ux:ux,uy:uy}}
+  var PL=[];lines.forEach(function(q){var lab=String(q.e.label||'');if(!lab)return;PL.push({q:q,lab:lab,len:lab.length,tw:lab.length*15+72,res:null})});
+  var placed=[],hi=thick*2.6+10,lo=thick*1.8+8,hOf=function(len,w){return Math.max(1,Math.ceil(len/Math.max(1,Math.floor((w-72)/15))))*20+8};
+  PL.slice().sort(function(u,v){return u.q.tot-v.q.tot}).forEach(function(it){var q=it.q,tw=it.tw,best=null,
+    ws=[Math.max(100,Math.min(tw,230)),Math.max(100,Math.min(tw,300)),Math.max(110,Math.ceil(it.len/2)*15+72)].filter(function(w,i,a){return a.indexOf(w)===i});
+    ws.forEach(function(w,wi){var hgt=hOf(it.len,w),o1=hgt/2+thick/2+9,offs=[0,o1,-o1,o1*2,-o1*2];
+      for(var d=lo;d<=q.tot-hi;d+=8){var c=ptAt(q,d);
+        offs.forEach(function(off,oi){var cx=c.x-c.uy*off,cy=c.y+c.ux*off,r={x:cx-w/2,y:cy-hgt/2,w:w,h:hgt},cost=Math.abs(d/q.tot-0.5)*30+(oi?(oi>2?90:45):0)+wi*20;
+          if(r.x<4||r.x+r.w>1055||r.y<30||r.y+r.h>L.flowH-2)cost+=10000;
+          if(cost<10000)for(var k=0;k<AB.length;k++)if(hitR(r,AB[k]))cost+=10000;
+          if(cost<10000)for(var k2=0;k2<placed.length;k2++)if(hitR(r,placed[k2],4))cost+=10000;
+          if(cost<10000)lines.forEach(function(o){if(o===q)return;var hit=0;for(var z=0;z<o.dots.length;z++){var dt=o.dots[z];if(dt.x>r.x-thick/2-2&&dt.x<r.x+r.w+thick/2+2&&dt.y>r.y-thick/2-2&&dt.y<r.y+r.h+thick/2+2){hit=1;break}}if(hit)cost+=350});
+          if(!best||cost<best.cost)best={cost:cost,r:r,w:w,hgt:hgt}})}});
+    if(!best||best.cost>=10000){var cm=ptAt(q,q.tot/2),w1=Math.max(100,Math.min(tw,230)),bb=best&&best.cost<99999?null:null;
+      [[w1,hOf(it.len,w1)],[Math.max(110,Math.ceil(it.len/2)*15+72),hOf(it.len,Math.max(110,Math.ceil(it.len/2)*15+72))]].forEach(function(wh,wi){
+        for(var dy=-240;dy<=240;dy+=10)for(var dx=-300;dx<=300;dx+=10){var r={x:cm.x+dx-wh[0]/2,y:cm.y+dy-wh[1]/2,w:wh[0],h:wh[1]},cost=Math.hypot(dx,dy)*0.6+wi*15;
+          if(r.x<4||r.x+r.w>1055||r.y<30||r.y+r.h>L.flowH-2)continue;
+          if(AB.some(function(a2){return hitR(r,a2)}))continue;
+          if(placed.some(function(a3){return hitR(r,a3,4)}))continue;
+          lines.forEach(function(o){if(o===q)return;for(var z=0;z<o.dots.length;z++){var dt=o.dots[z];if(dt.x>r.x-thick/2-2&&dt.x<r.x+r.w+thick/2+2&&dt.y>r.y-thick/2-2&&dt.y<r.y+r.h+thick/2+2){cost+=350;break}}});
+          if(!best||best.cost>=10000||cost<best.cost)best={cost:cost,r:r,w:wh[0],hgt:wh[1]}}})}
+    if(!best){var w0=Math.max(100,Math.min(tw,230)),h0=hOf(it.len,w0),c0=ptAt(q,q.tot/2);best={cost:99999,r:{x:c0.x-w0/2,y:c0.y-h0/2,w:w0,h:h0},w:w0,hgt:h0}}
+    placed.push(best.r);it.res=best});
+  PL.forEach(function(it){var q=it.q,B=it.res;
+    pills+='<div class="mlab" data-pv="edge:'+q.e.id+'" style="border-color:'+q.col+';left:'+Math.round(B.r.x)+'px;top:'+Math.round(B.r.y)+'px;width:'+Math.round(B.w)+'px;min-height:'+B.hgt+'px"><b class="mlg" style="background:'+q.col+'">'+GR[q.gr].n+'</b>'+esc(it.lab)+'</div>'});
+  return '<div class="flow'+(L.fx?' fx-'+L.fx:'')+'" style="height:'+L.flowH+'px">'+h+svg+nodes+pills+'</div>'}
+function sheetShelf(p,noPts,mini){
+  var L=layoutShelf(p,mini?true:!!p.sa,mini),G=(mini||p.sa)?edgeGeoms(p,L):[],h='',rn=SHROWN[L.NR]||[];
+  for(var c=0;c<L.NC;c++){
+    var x=L.NC===1?L.X0+(L.inner-L.nodeW)/2:L.X0+c*(L.nodeW+L.G);
+    h+='<div class="sby"'+(mini?' data-pv="shape"':'')+' style="left:'+(x-12)+'px;width:'+(L.nodeW+24)+'px;height:'+L.flowH+'px"></div>'+
+       (mini?'':'<div class="sax" data-pv="shape" style="left:'+x+'px;width:'+L.nodeW+'px">左から'+(c+1)+'</div>')}
+  L.rows.forEach(function(q,i){
+    h+='<div class="sbd" style="top:'+q.y+'px;height:'+q.h+'px;left:'+(L.X0-12)+'px;width:'+(1059-L.X0+8)+'px"></div>'+
+       '<div class="spl" style="top:'+(q.y+14+q.nh+4)+'px;left:'+(L.X0-12)+'px;width:'+(1059-L.X0+8)+'px"></div>'+
+       (mini?'':'<div class="srl" style="top:'+q.y+'px;height:'+(q.h-6)+'px"><b>'+(i+1)+'段</b>'+(rn[i]?'<small>'+rn[i]+'</small>':'')+'</div>')});
+  if(mini){var D=storyData(p);Object.keys(L.map).forEach(function(k){var o=L.map[k];o.step=D.no[k];o.role=!D.hasIn[k]?'スタート':(!o.rt.out.length?'ゴール':'')});
+    return miniBoard(p,L,h)}
+  var d=deptOf(p),FXN={sav:'壁に並べる棚',kaden:'床に置く展示',joho:'テーブル展示',tsushin:'カウンター・ケース'};
+  return '<div class="shsign"><span class="shi">'+(d?deptIc(d,34,'#fff',1.7):'')+'</span><span class="sht1">'+esc(p.fix||((d?d.name:'')+'買い場'))+'</span><span class="sht2">買い場を正面から見た図'+(d&&FXN[d.id]?'（'+FXN[d.id]+'）':'')+'</span></div>'+shelfLegend(p)+boardCommon(L,G,h)+(noPts?'':shPts(p))+'<div class="shfoot">▲ お客様はここ（棚の正面）から見ます。実際の買い場に立って、左から A・B・C… と見比べてください。</div>'}
+function boardCommon(L,G,h){
+  var nodesH='';Object.keys(L.map).forEach(function(k){var o=L.map[k];nodesH+=(L.mini?miniNodeHtml:(L.shelf?shelfNodeHtml:nodeHtml))(o.nd,o.w,o.x,o.y,o.h,o.loc,o.rt,o)});
+  var rects=Object.keys(L.map).map(function(k){var o=L.map[k];return {x:o.x-3,y:o.y-3,w:o.w+6,h:o.h+6}}).concat(L.strips.map(function(q){return {x:q.x,y:q.y,w:q.w,h:q.h}})),placed=[],Z=dzSizes(),FS=Z.t.label,PB=Z.pb,cw=(L.mini?22:13.5)*FS,lh=(L.mini?22:17)*FS,labH='';
   var allSegs=[];G.forEach(function(g){g.segs.forEach(function(sg){allSegs.push(sg)})});
   function hitR(a,b){return a.x<b.x+b.w&&b.x<a.x+a.w&&a.y<b.y+b.h&&b.y<a.y+a.h}
   function segHit(r,sg){var x0=Math.min(sg.x1,sg.x2),x1=Math.max(sg.x1,sg.x2),y0=Math.min(sg.y1,sg.y2),y1=Math.max(sg.y1,sg.y2);return x0<r.x+r.w&&r.x<x1+1&&y0<r.y+r.h&&r.y<y1+1}
   /* 一言は矢印の線の途中に埋め込む（——①きっかけ——＞）。入る長さの直線がなければ、線のすぐ脇に置く */
   G.forEach(function(g){
-    var lab=String(g.e.label||''),c=tier(g.b.nd.tier).color,len=lab.length;
+    var lab=String(g.e.label||''),c=L.mini?'#2F62C9':tier(g.b.nd.tier).color,len=lab.length;
     var tot=0;g.segs.forEach(function(sg){tot+=Math.abs(sg.x2-sg.x1)+Math.abs(sg.y2-sg.y1)});
     var lp=+g.e.lp||0,want=lp===1?.25:(lp===3?.75:.5),best=null,w=0,hh=0;
     var iw=Math.round(PB+4+len*cw+(len?4:0)+11),ih=Math.max(PB+6,Math.round(lh)+4);
@@ -555,7 +884,7 @@ function sheetFlow(p){
         if(!best){dims(w0);best={x:Math.max(0,Math.min(1059-w,m[0]-w/2)),y:m[1]-hh/2,w:w,h:hh}}}
     }
     g.lab=best;placed.push({x:best.x,y:best.y,w:best.w,h:best.h});
-    labH+='<div class="pill'+(best.cut?' inl':'')+'" style="left:'+best.x+'px;top:'+best.y+'px;border-color:'+c+'99;'+(best.cut?'height:'+best.h+'px;':'width:'+best.w+'px;min-height:'+best.h+'px;')+'"><i style="background:'+c+';color:'+tier(g.b.nd.tier).text+'">'+(g.i+1)+'</i>'+esc(lab)+'</div>';
+    labH+='<div class="pill'+(best.cut?' inl':'')+'" style="left:'+best.x+'px;top:'+best.y+'px;border-color:'+c+'99;'+(best.cut?'height:'+best.h+'px;':'width:'+best.w+'px;min-height:'+best.h+'px;')+'">'+(L.mini?'':'<i style="background:'+c+';color:'+tier(g.b.nd.tier).text+'">'+(g.i+1)+'</i>')+esc(lab)+'</div>';
   });
   /* 矢印を描く。一言を埋め込む部分だけ線を切る */
   function parts(g){
@@ -564,25 +893,26 @@ function sheetFlow(p){
     var P0=cut.hz?[s0,A[1]]:[A[0],s0],P1=cut.hz?[s1,A[1]]:[A[0],s1];
     return [g.pts.slice(0,cut.si+1).concat([P0]),[P1].concat(g.pts.slice(cut.si+1))]}
   var svg='<svg width="1059" height="'+L.flowH+'" viewBox="0 0 1059 '+L.flowH+'">',PD=G.map(function(g){return parts(g).map(function(q){return roundPath(dedupePts(q),9)})});
-  PD.forEach(function(ds){ds.forEach(function(d){svg+='<path d="'+d+'" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="butt"/>'})});
-  G.forEach(function(g,gi){
-    var c=tier(g.b.nd.tier).color,t=g.tip,ux=t[2],uy=t[3],bx=t[0]-19*ux,by=t[1]-19*uy,nx=-uy*9.5,ny=ux*9.5;
-    PD[gi].forEach(function(d){svg+='<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="butt"/>'});
+  function ew(g){return L.mini?(L.NC>=5?[16,9,1.5]:L.NC===4?[20,11,1.7]:[24,14,2]):[9.5,4.5,1]}
+  PD.forEach(function(ds,gi){var W=ew(G[gi]);ds.forEach(function(d){svg+='<path d="'+d+'" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="'+W[0]+'" stroke-linejoin="round" stroke-linecap="butt"/>'})});
+  G.map(function(g,gi){return gi}).sort(function(a,b){return (G[a].e.imp?1:0)-(G[b].e.imp?1:0)}).forEach(function(gi){var g=G[gi];
+    var W=ew(g),c=L.mini?'#2F62C9':tier(g.b.nd.tier).color,t=g.tip,ux=t[2],uy=t[3],K=W[2],bx=t[0]-19*K*ux,by=t[1]-19*K*uy,nx=-uy*9.5*K,ny=ux*9.5*K;
+    PD[gi].forEach(function(d){svg+='<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+W[1]+'" stroke-linejoin="round" stroke-linecap="butt"/>'});
     svg+='<polygon points="'+t[0]+','+t[1]+' '+(bx+nx)+','+(by+ny)+' '+(bx-nx)+','+(by-ny)+'" fill="'+c+'"/>';
   });
   svg+='</svg>';
-  return '<div class="flow" style="height:'+L.flowH+'px">'+h+svg+nodesH+labH+'</div>';
+  return '<div class="flow'+(L.fx?' fx-'+L.fx:'')+'" style="height:'+L.flowH+'px">'+h+svg+nodesH+labH+'</div>';
 }
 function talkCards(p){
-  var cm=tierColIdx(p),byId={},cards=[];p.nodes.forEach(function(n){byId[n.id]=n});
+  var cm=tierColIdx(p),byId={},cards=[],LC=locOf(p),lcs=function(id){var t=LC(id);return t?'<span class="lcc">棚 '+t+'</span>':''};p.nodes.forEach(function(n){byId[n.id]=n});
   p.edges.forEach(function(e,i){
     var a=byId[e.from],b=byId[e.to];if(!a||!b||a===b)return;
     var ta=tier(a.tier),tb=tier(b.tier),skip=Math.abs(cm[b.tier]-cm[a.tier])>1;
     var step=stepOf(a.tier,b.tier,p);
     var hear=String(e.hearing||'').split('\n').map(function(x){return x.trim()}).filter(Boolean);
     cards.push('<div class="tc"><div class="tch"><span class="no" style="background:'+tb.color+';color:'+tb.text+'">'+(i+1)+'</span>'+
-      '<span class="tg" style="background:'+ta.color+';color:'+ta.text+'">'+esc(ta.name)+'</span>'+esc(a.model||a.name||'(未入力)')+'<span>→</span>'+
-      '<span class="tg" style="background:'+tb.color+';color:'+tb.text+'">'+esc(tb.name)+'</span>'+esc(b.model||b.name||'(未入力)')+'</div>'+
+      '<span class="tg" style="background:'+ta.color+';color:'+ta.text+'">'+esc(ta.name)+'</span>'+esc(a.model||a.name||'(未入力)')+lcs(a.id)+'<span>→</span>'+
+      '<span class="tg" style="background:'+tb.color+';color:'+tb.text+'">'+esc(tb.name)+'</span>'+esc(b.model||b.name||'(未入力)')+lcs(b.id)+'</div>'+
       ((e.label||skip)?'<div class="tch">'+(e.label?'<span class="lb">'+esc(e.label)+'</span>':'')+(skip?'<span class="sk">途中の段を飛ばす</span>':'')+'</div>':'')+
       (hear.length?'<div class="hq"><div class="hl">'+(step?'ステップアップのヒアリング（'+esc(ta.name)+'→'+esc(tb.name)+'）':'ヒアリング')+'</div>'+hear.map(function(x,k){return '<div class="hrow"><i>Q'+(k+1)+'</i><span>'+esc(x)+'</span></div>'}).join('')+'</div>':'')+
       (e.talk?'<div><div class="hl">コンサルのしかた</div><div class="tk">'+esc(e.talk)+'</div></div>':'')+'</div>');
@@ -615,15 +945,96 @@ function flowPages(p){
     return '<div class="'+paperCls(p)+'" style="'+paperVars(p)+'">'+deptMark(p)+deptBand(p,'コンサルトーク（続き）')+'<div class="ph"><div><div class="pk">'+esc(p.title||'')+'</div><h2 class="pt" style="font-size:24px">コンサルトーク（続き'+(pages.length>1?' '+(pi+1)+'/'+pages.length:'')+'）</h2></div></div><div class="tgrid">'+list.join('')+'</div></div>';
   });
 }
-function pagesHtml(p){return [pageOne(p)].concat(flowPages(p))}
+function pageShelf(p){
+  var pos=shelfPos(p),list=p.nodes.slice().sort(function(a,b){var x=pos[a.id],y=pos[b.id];return x.c-y.c||x.r-y.r});
+  var tab='<div class="shtab"><h2 class="h2p" style="margin-bottom:8px">棚番チェック表 <small style="font-size:12px;font-weight:500;color:#5A6577">買い場の棚と見比べて、置き場所を確認します。</small></h2>'+
+   list.map(function(n){var u=tier(n.tier);return '<div class="shr"><span class="sht" style="background:'+u.color+';color:'+u.text+'">棚 '+locTag(pos[n.id])+'</span><span class="shic" style="color:'+u.color+'">'+kindIc(n.kind,22,'currentColor',1.7)+'</span><span class="shg" style="border-color:'+u.color+'">'+esc(u.name)+'</span><span class="shm">'+esc((n.maker?n.maker+' ':'')+(n.model||n.name||'（未入力）'))+'</span><span class="shp">'+esc(yen(n.price))+'</span>'+(n.point?'<span class="shpt">'+esc(n.point)+'</span>':'')+'</div>'}).join('')+'</div>';
+  return '<div class="'+paperCls(p)+'" style="'+paperVars(p)+'">'+deptMark(p)+deptBand(p,'買い場の棚割り')+'<div class="ph"><div><div class="pk">'+(deptOf(p)?'':'買い場の棚割り')+'</div><h2 class="pt" style="font-size:26px">'+esc(p.title||'（タイトル未入力）')+'</h2></div></div>'+
+   (p.nodes.length?sheetShelf(p,true)+tab:'<div class="flow" style="height:160px"><div class="empty">機種を追加すると、買い場の棚割りが出ます。</div></div>')+
+   '<div class="pf">戦略メーカー Ver.'+VERSION+'　出力日 '+new Date().toLocaleDateString('ja-JP')+'</div></div>'}
+
+/* ====================================================================
+   道案内（ストーリー表示）: 子どもでも読める「ステップ1・2・3…」
+   各ステップ = 1つの棚（機種）。その前で「きく」→「はなす」→「つぎの棚へ」
+   ==================================================================== */
+function storyData(p){
+  var pos=shelfPos(p),cm=tierColIdx(p),nodes=p.nodes.slice().sort(function(a,b){return ((cm[a.tier]||0)-(cm[b.tier]||0))||(pos[a.id].r-pos[b.id].r)||(pos[a.id].c-pos[b.id].c)}),no={},byId={},hasIn={};
+  nodes.forEach(function(n,i){no[n.id]=i+1;byId[n.id]=n});
+  p.edges.forEach(function(e){if(byId[e.from]&&byId[e.to]&&e.from!==e.to)hasIn[e.to]=1});
+  return {pos:pos,nodes:nodes,no:no,byId:byId,hasIn:hasIn}
+}
+function tiersUsed(p){var seen={},o=[],byId={};p.nodes.forEach(function(n){byId[n.id]=n});p.edges.forEach(function(e){var t=byId[e.to];if(t){var g=gradeOf(e,t);if(!seen[g]){seen[g]=1;o.push(g)}}});return o.sort().map(function(g){return {name:GR[g].n,color:GR[g].c}})}
+function storyMap(p,D){
+  var hasImp=p.edges.some(function(e){return e.imp});
+  return '<div class="smw">'+
+   '<div class="smleg"><span class="lgt">コンサルの流れ</span>'+tiersUsed(p).map(function(t){return '<span class="lg3"><i style="background:'+t.color+'"></i>'+esc(t.name)+'</span>'}).join('')+'<span class="lgn">矢印の札＝お客様のお悩み</span></div>'+
+   sheetShelf(p,true,true)+'</div>'}
+function storyChapter(p,D,n){
+  var u=tier(n.tier),k=D.no[n.id],tag=locTag(D.pos[n.id]),outs=[];
+  p.edges.forEach(function(e,i){if(e.from===n.id&&D.byId[e.to]&&e.to!==n.id)outs.push({e:e,i:i})});
+  var role=!D.hasIn[n.id]?'スタート':(!outs.length?'ゴール':'');
+  var price=yen(n.price);
+  var left='<div class="cl"><div class="cpa">'+(n.photo?'<div class="pph" style="background-image:url('+n.photo+');height:120px"></div>':prodArt(n.kind,u.color,190,120))+'<div class="cpb"></div></div>'+
+    '<div class="ctag" style="border-color:'+u.color+'"><div class="ctb" style="background:'+u.color+';color:'+u.text+'"><b>棚 '+tag+'</b><span>'+esc(u.name)+'</span></div><div class="ctm"><small>'+esc(n.maker||'')+'</small><div class="cmd">'+esc(n.model||'(型番)')+'</div>'+(n.name?'<div class="cft">'+esc(n.name)+'</div>':'')+'</div><div class="cpr">'+(price||'価格未入力')+(price?'<small>税込</small>':'')+'</div></div></div>';
+  var right='';
+  if(n.point)right+='<div class="cpt"><span class="clb y">この機種で話すこと</span>'+esc(n.point)+'</div>';
+  if(outs.length){
+    right+='<div class="cbh">お客様の言葉を、きいてみよう<small> 棚の絵の矢印の札と同じ言葉です</small></div>'+outs.map(function(o){
+      var e=o.e,t=D.byId[e.to],ut=tier(t.tier),hear=String(e.hearing||'').split('\n').map(function(x){return x.trim()}).filter(Boolean);
+      return '<div class="cbr" style="border-color:'+ut.color+'">'+
+        '<div class="cbt"><span class="cbn" style="background:#2F62C9;color:#fff">➜</span><span class="cbk"><small>お客様が</small>「'+esc(e.label||'（きっかけ未入力）')+'」<small>と言ったら</small></span>'+
+        '<span class="cbd" style="border-color:'+ut.color+'"><span class="cbfr"><small>ここ</small><b>棚 '+tag+'</b></span><span class="cbar">➜</span><span class="cbm">'+(t.photo?'':prodArt(t.kind,ut.color,52,36))+'</span><span class="cbg"><small>つぎの棚へ</small><b style="background:'+ut.color+';color:'+ut.text+'">棚 '+locTag(D.pos[t.id])+'</b></span><span class="cbq">'+esc(t.model||t.name||'')+'<small>ステップ'+D.no[t.id]+'へ</small></span></span></div>'+
+        (hear.length?'<div class="cbl"><span class="clb b">きく</span><div>'+hear.map(function(x,j){return '<div class="cq"><i>Q'+(j+1)+'</i>'+esc(x)+'</div>'}).join('')+'</div></div>':'')+
+        (e.talk?'<div class="cbl"><span class="clb g">はなす</span><div class="cta">'+esc(e.talk)+'</div></div>':'')+'</div>'}).join('')
+  }else{
+    right+='<div class="cgoal"><span class="clb r">ゴール</span>ここまで来たら、お客様に決めてもらいます。付帯品とS4のご案内も、わすれずに。</div>'}
+  return '<div class="ch" style="border-color:'+u.color+'"><div class="chh" style="background:'+u.color+';color:'+u.text+'"><span class="chn">ステップ '+k+'</span>'+(role?'<span class="chr">'+role+'</span>':'')+'<span class="cht">'+esc(n.model||n.name||'（機種未入力）')+' の前で</span><span class="chs">棚 '+tag+'</span></div><div class="chb">'+left+'<div class="cr">'+right+'</div></div></div>'}
+function pageStoryList(p){
+  var D=storyData(p),chs=[],pages=[],first=0,per=3,i;
+  var d=new Date().toLocaleDateString('ja-JP');
+  var nb=(p.aim?1:0)+(p.notes?1:0),band=(p.aim?'<div class="aim" data-pv="aim"><small>今週の狙い</small>'+esc(p.aim)+'</div>':'')+(p.notes?'<div class="aim" data-pv="notes" style="border-left-color:#E0A100"><small>注意点・共有事項</small>'+esc(p.notes)+'</div>':'');
+  var foot=(function(){var a=fbox(p.accT||'付帯品',p.acc),b=fbox(p.s4T||'S4',p.s4),n=(a?1:0)+(b?1:0);return n?'<div class="foot2'+(n===1?' one':'')+'" data-pv="notes">'+a+b+'</div>':''})();
+  var groups=[chs.slice(0,first)];for(i=first;i<chs.length;i+=per)groups.push(chs.slice(i,i+per));
+  return groups.map(function(g,gi){
+    var head=gi===0?('<div class="ph" data-pv="title"><div><div class="pk">'+(deptOf(p)?'':'週間コンサル作戦表')+'</div><h2 class="pt">'+esc(p.title||'（タイトル未入力）')+'</h2></div><div class="pm"><div><small>対象日</small><span>'+esc(p.period||'-')+'</span></div><div><small>店舗</small><span>'+esc(p.store||'-')+'</span></div><div><small>作成者</small><span>'+esc(p.author||'-')+'</span></div></div></div>'+(nb?'<div class="band'+(nb===1?' one':'')+'">'+band+'</div>':'')+(p.fix?'<div class="shfix" data-pv="shape"><small>買い場</small>'+esc(p.fix)+'</div>':'')+(p.nodes.length?storyMap(p,D):''))
+      :('<div class="ph"><div><div class="pk">'+esc(p.title||'')+'</div><h2 class="pt" style="font-size:24px">道案内（続き）</h2></div></div>');
+    var last=gi===groups.length-1;
+    return '<div class="'+paperCls(p)+' ls" style="'+paperVars(p)+'">'+deptMark(p)+deptBand(p,gi===0?'週間コンサル作戦表':'道案内（続き）')+head+(p.nodes.length?'':'<div class="flow" style="height:160px"><div class="empty">作成画面で機種を追加すると、ここに棚の絵が出ます。</div></div>')+(last?foot:'')+'<div class="pf">戦略メーカー Ver.'+VERSION+'　出力日 '+d+'</div></div>'})
+}
+function pageList(p){
+  var v=viewOf(p),out=[];
+  if(v==='story'||v==='both'){pageStoryList(p).forEach(function(h,i){out.push({h:h,t:i===0?'道案内（どの順番で、なにを話すか）':'道案内（続き）'})});
+    if(v==='both')out.push({h:pageShelf(p),t:'買い場の棚割り・棚番チェック表'});return out}
+  out.push({h:pageOne(p),t:v==='shelf'?'買い場の棚割り・コンサルトーク':'コンサルフロー・コンサルトーク'});
+  flowPages(p).forEach(function(h){out.push({h:h,t:'コンサルトーク（続き）'})});return out}
+function pagesHtml(p){return pageList(p).map(function(x){return x.h})}
+function pvTool(){var p=st.cur,v=viewOf(p);
+  if(v==='story'){$('#pvtool').innerHTML='';return}
+  $('#pvtool').innerHTML='<span class="mt">見せ方</span><div class="seg" role="group">'+(v==='shelf'||v==='both'?[['story','道案内（おすすめ）'],['shelf','棚割り'],['both','道案内＋棚割り']]:[]).map(function(o){return '<button class="btn" data-act="view" data-v="'+o[0]+'" aria-pressed="'+(v===o[0])+'">'+o[1]+'</button>'}).join('')+'</div>'+((v==='shelf'||v==='both')?'<button class="btn" data-act="sarrow" aria-pressed="'+(!!p.sa)+'">矢印も重ねる</button>':'')}
 
 /* ---------- preview ---------- */
 var raf=0;
 function schedulePreview(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;renderPreview()})}
+function pvHighlight(){
+  var box=$('#pvbox');if(!box)return;[].forEach.call(box.querySelectorAll('.pvhl'),function(x){x.classList.remove('pvhl')});
+  if(st.mode!=='easy')return;var S=easySteps()[st.step||0],k=S&&S.k,sel=[];
+  if(k==='title')sel=['[data-pv="title"]'];else if(k==='aim')sel=['[data-pv="aim"]'];else if(k==='notes')sel=['[data-pv="notes"]'];
+  else if(k==='shape')sel=['.smw .flow'];else if((k==='fill'||k==='items')&&st.ezSel)sel=['[data-pv="node:'+st.ezSel+'"]'];
+  else if(k==='flow')sel=st.ezEdge?['[data-pv="edge:'+st.ezEdge+'"]']:['[data-pv^="edge:"]'];
+  sel.forEach(function(q){[].forEach.call(box.querySelectorAll(q),function(x){x.classList.add('pvhl')})})}
+function pvJump(v){
+  if(st.mode!=='easy')return;var A=easySteps(),key=v.split(':')[0],arg=v.split(':')[1],map={title:'title',aim:'aim',notes:'notes',shape:'shape',node:'items',edge:'flow'},idx=-1;
+  A.forEach(function(x,i){if(x.k===map[key])idx=i});if(idx<0)return;
+  st.step=idx;if(key==='node')st.ezSel=arg;if(key==='edge')st.ezEdge=arg;
+  st.pane='edit';var pn=$('#panes');if(pn)pn.dataset.pane='edit';[].forEach.call(document.querySelectorAll('.tabs .btn'),function(x){x.setAttribute('aria-selected',x.dataset.p==='edit')});
+  renderEditor();
+  var el=key==='edge'?document.getElementById('ez-e-'+arg):(key==='node'?document.getElementById('ez-m-'+arg):null);
+  if(el&&el.scrollIntoView)try{el.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}else{var ed=$('#ed');if(ed)ed.scrollTop=0}}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#pvbox [data-pv]');if(!t)return;e.preventDefault();pvJump(t.getAttribute('data-pv'))});
 function renderPreview(){
-  var box=$('#pvbox'),pages=pagesHtml(st.cur);
-  box.innerHTML=pages.map(function(h,i){return '<div><p class="pgl" data-base="'+(i===0?'1ページ目 コンサルフロー・コンサルトーク':(i+1)+'ページ目 コンサルトーク（続き）')+'">'+(i===0?'1ページ目 コンサルフロー・コンサルトーク':(i+1)+'ページ目 コンサルトーク（続き）')+'</p><div class="pgwrap">'+h+'</div></div>'}).join('');
-  fit();
+  var box=$('#pvbox'),pages=pageList(st.cur);pvTool();
+  box.innerHTML=pages.map(function(x,i){var tt=(i+1)+'ページ目 '+x.t;return '<div><p class="pgl" data-base="'+tt+'">'+tt+'</p><div class="pgwrap">'+x.h+'</div></div>'}).join('');
+  fit();pvHighlight();
 }
 function fit(){
   var box=$('#pvbox');if(!box)return;
@@ -639,6 +1050,7 @@ if(window.ResizeObserver){new ResizeObserver(function(){fit()}).observe($('#pvbo
 window.addEventListener('resize',fit);
 
 /* ---------- author pane ---------- */
+function shSel(n,f){var N=f==='sc'?8:5;return '<select data-nid="'+n.id+'" data-f="'+f+'"><option value="">えらぶ</option>'+Array.apply(null,Array(N)).map(function(_,k){return '<option value="'+(k+1)+'"'+(n[f]===k+1?' selected':'')+'>'+(f==='sc'?SHL.charAt(k)+'（左から'+(k+1)+'本目）':(k+1)+'段目')+'</option>'}).join('')+'</select>'}
 function nodeCard(n){
   var t=tier(n.tier),pv=n.photo?'<div class="thumb" style="background-image:url('+n.photo+')"></div>':'<div class="thumb">写真なし</div>';
   return '<div class="item"><div class="ihead"><select data-nid="'+n.id+'" data-f="tier" style="background:'+t.color+';color:'+t.text+';font-weight:700">'+tierList().map(function(x){return '<option value="'+x.id+'"'+(x.id===n.tier?' selected':'')+'>'+esc(x.n)+'</option>'}).join('')+'</select><span class="hint">'+esc(t.sub)+'</span><span class="sp"></span>'+
@@ -647,6 +1059,7 @@ function nodeCard(n){
    '<label>型番<input data-nid="'+n.id+'" data-f="model" value="'+esc(n.model)+'"></label>'+
    '<label>価格（税込・円）<input type="number" inputmode="numeric" data-nid="'+n.id+'" data-f="price" value="'+esc(n.price)+'"></label>'+
    '<label>特徴<input data-nid="'+n.id+'" data-f="name" value="'+esc(n.name)+'"></label>'+
+   kindPick(n)+
    '<label class="wide">この機種で伝えること<textarea rows="2" data-nid="'+n.id+'" data-f="point">'+esc(n.point)+'</textarea></label>'+
    '<div class="wide phrow">'+pv+'<div class="pcol"><label class="btn sm fb">写真を選ぶ<input type="file" accept="image/*" data-photo="'+n.id+'"></label>'+
    (n.photo?'<button class="btn sm" data-act="pdel" data-id="'+n.id+'">写真を外す</button>':'')+'<span class="hint">JPEG・PNG。自動で小さくします。</span></div></div></div></div>';
@@ -675,10 +1088,11 @@ function edgeCard(e,i){
    '<button class="btn sm" data-act="eup" data-id="'+e.id+'" aria-label="上へ">↑</button><button class="btn sm" data-act="edown" data-id="'+e.id+'" aria-label="下へ">↓</button><button class="btn sm" data-act="edel" data-id="'+e.id+'" aria-label="削除">削除</button></div>'+
    edgeSum(e)+'<div class="form"><label>どの機種から（出発）<select data-eid="'+e.id+'" data-f="from">'+opt(e.from)+'</select></label>'+
    '<label>どの機種へ（行き先）<select data-eid="'+e.id+'" data-f="to">'+opt(e.to)+'</select></label>'+
-   '<label class="wide">きっかけ（矢印に出る一言・24文字まで）<input maxlength="24" data-eid="'+e.id+'" data-f="label" value="'+esc(e.label)+'"></label>'+
-   '<label class="wide">一言の表示位置<select data-eid="'+e.id+'" data-f="lp">'+[['0','おまかせ（見やすい場所）'],['1','出発の機種の近く'],['2','矢印の中ほど'],['3','到着の機種の近く']].map(function(o){return '<option value="'+o[0]+'"'+(String(e.lp||0)===o[0]?' selected':'')+'>'+o[1]+'</option>'}).join('')+'</select></label>'+
+   '<label class="wide">お客様のお悩み（矢印に出る一言・24文字まで）<input maxlength="24" data-eid="'+e.id+'" data-f="label" value="'+esc(e.label)+'"></label>'+
+   '<label class="wide">一言の表示位置<select data-eid="'+e.id+'" data-f="lp">'+[['0','えらぶ'],['1','出発の機種の近く'],['2','矢印の中ほど'],['3','到着の機種の近く']].map(function(o){return '<option value="'+o[0]+'"'+(String(e.lp||0)===o[0]?' selected':'')+'>'+o[1]+'</option>'}).join('')+'</select></label>'+
    '<label class="wide">'+(step?'ステップアップのヒアリングトーク（'+esc(tnOf(a.tier).name)+'→'+esc(tnOf(b.tier).name)+'）':'ヒアリングトーク')+'<span class="hint">お客様に聞くこと。1行に1つ書きます。</span><textarea rows="3" data-eid="'+e.id+'" data-f="hearing" placeholder="例）ふだん動画は何で見ますか？">'+esc(e.hearing)+'</textarea></label>'+
-   '<label class="wide">コンサルのしかた<textarea rows="3" data-eid="'+e.id+'" data-f="talk">'+esc(e.talk)+'</textarea></label></div></div>';
+   '<label class="wide">コンサルのしかた<textarea rows="3" data-eid="'+e.id+'" data-f="talk">'+esc(e.talk)+'</textarea></label></div>'+
+   '</div>';
 }
 
 /* ===== かんたん版（順番に進める入力） ===== */
@@ -688,79 +1102,129 @@ function modeBar(){
    '<button class="btn" data-act="mode" data-v="full" aria-pressed="'+(st.mode!=='easy')+'">くわしい版</button></div></div>'}
 var EZ_TIER_TXT={STD:'お客様が最初に立ち止まる、入口の機種です。',MID:'少し上のモデルへ、話を進めるための機種です。',FLAG:'最後におすすめしたい、ゴールの機種です。'};
 function ezNode(n){
-  var D=function(f,v){return 'data-nid="'+n.id+'" data-f="'+f+'" value="'+esc(v)+'"'};
-  return '<div class="item"><div class="form">'+
+  var D=function(f,v){return 'data-nid="'+n.id+'" data-f="'+f+'" value="'+esc(v)+'"'},u=tier(n.tier);
+  return '<div class="item ezn" style="border-left:6px solid '+u.color+'"><div class="form">'+kindPick(n)+
+   '<label>型番（箱やプレートに書いてある文字）<input placeholder="例）AQ-43S1" '+D('model',n.model)+'></label>'+
+   '<label>価格（税込・円）<input type="number" inputmode="numeric" placeholder="例）54800" '+D('price',n.price)+'></label></div>'+
+   '<details class="ezmore"><summary>くわしく書く（なくても大丈夫です）</summary><div class="form">'+
    '<label>メーカー<input list="makers" placeholder="例）シャープ" '+D('maker',n.maker)+'></label>'+
-   '<label>型番<input placeholder="例）AQ-43S1" '+D('model',n.model)+'></label>'+
-   '<label>価格（税込・円）<input type="number" inputmode="numeric" placeholder="例）54800" '+D('price',n.price)+'></label>'+
    '<label>特徴（ひとこと）<input placeholder="例）43型 4K 標準" '+D('name',n.name)+'></label>'+
-   '<label>この機種で伝えること<textarea rows="2" placeholder="例）まず大画面の価格で足を止める。" data-nid="'+n.id+'" data-f="point">'+esc(n.point)+'</textarea></label></div>'+
-   '<div><button class="btn" data-act="ndel" data-id="'+n.id+'">この機種を消す</button></div></div>'}
+   '<label>この機種で伝えること<textarea rows="2" placeholder="例）まず大画面の価格で足を止める。" data-nid="'+n.id+'" data-f="point">'+esc(n.point)+'</textarea></label></div></details>'+
+   '<div><button class="btn sm" data-act="ndel" data-id="'+n.id+'">この機種を消す</button></div></div>'}
 function nodeById(id){return st.cur.nodes.filter(function(n){return n.id===id})[0]}
 function edgeSum(e){
   var a=nodeById(e.from),b=nodeById(e.to);if(!a||!b)return '';
   var chip=function(n){var u=tier(n.tier);return '<span class="ch" style="--c:'+u.color+';--t:'+u.text+'">'+esc(u.name)+' <small>'+esc(n.model||n.name||'（未入力）')+'</small></span>'};
   return '<div class="efl">'+chip(a)+'<span class="ar">➜</span>'+chip(b)+(a===b?'<span class="wn">出発と行き先が同じです</span>':'')+'</div>'}
 function ezPick(e,f){
-  var p=st.cur;
-  return '<div class="epick" role="group">'+p.nodes.map(function(n){var u=tier(n.tier),on=e[f]===n.id;
-    return '<button type="button" class="epk" data-act="epick" data-id="'+e.id+'" data-f="'+f+'" data-v="'+n.id+'" aria-pressed="'+on+'" style="--c:'+u.color+';--t:'+u.text+'"><span class="tg">'+esc(u.name)+'</span><span>'+esc((n.maker?n.maker+' ':'')+(n.model||n.name||'（型番未入力）'))+'</span><span class="ck">✓ えらびました</span></button>'}).join('')+'</div>'}
+  var p=st.cur,cur=p.nodes.filter(function(n){return n.id===e[f]})[0],u=cur?tier(cur.tier):null,lab=function(n){return (n.maker?n.maker+'　':'')+(n.model||n.name||'（型番未入力）')};
+  var groups=tierList().map(function(t){var ns=p.nodes.filter(function(n){return n.tier===t.id});return ns.length?'<optgroup label="▼ '+esc(tier(t.id).name)+'">'+ns.map(function(n){return '<option value="'+n.id+'"'+(e[f]===n.id?' selected':'')+'>'+esc(lab(n))+'</option>'}).join('')+'</optgroup>':''}).join('');
+  return '<div class="ezselw"><select class="ezsel" data-eid="'+e.id+'" data-f="'+f+'" aria-label="'+(f==='from'?'どの機種から':'どの機種へ')+'" style="'+(u?'border-color:'+u.color+';background:'+u.color+'1F':'border-color:#B45309')+'">'+(e[f]?'':'<option value="" selected>▼ ここをタップして、えらんでください</option>')+groups+'</select><span class="ezarr" aria-hidden="true">▼</span>'+(u?'<span class="eztag" style="background:'+u.color+';color:'+u.text+'">'+esc(u.name)+'</span>':'')+'</div>'}
 function ezEdge(e,i){
-  return '<div class="item"><b style="font-size:16px">進め方 '+(i+1)+'</b>'+edgeSum(e)+
+  return '<div class="item'+(st.ezEdge===e.id?' ezflash':'')+'" id="ez-e-'+e.id+'"><b style="font-size:17px">流れ '+(i+1)+'</b>'+edgeSum(e)+
    '<div class="ezq"><i>1</i>どの機種から？<span class="hint" style="font-weight:500">（いま説明している機種）</span></div>'+ezPick(e,'from')+
-   '<div class="ezarrow">お客様が、こう言ったら<b>▼</b></div>'+
-   '<div class="form"><label>きっかけ（お客様の言葉・24文字まで）<input maxlength="24" placeholder="例）ゲームをする" data-eid="'+e.id+'" data-f="label" value="'+esc(e.label)+'"></label></div>'+
-   '<div class="ezarrow">次は、この機種をすすめる<b>▼</b></div>'+
-   '<div class="ezq"><i>2</i>どの機種へ？<span class="hint" style="font-weight:500">（次におすすめする機種）</span></div>'+ezPick(e,'to')+
-   '<div class="form">'+
-   '<label>お客様にたずねること<textarea rows="2" placeholder="例）ふだん動画は何で見ますか？" data-eid="'+e.id+'" data-f="hearing">'+esc(e.hearing)+'</textarea></label>'+
-   '<label>すすめ方<textarea rows="2" placeholder="例）画質の違いを実機で比べてもらう。" data-eid="'+e.id+'" data-f="talk">'+esc(e.talk)+'</textarea></label></div>'+
-   '<div><button class="btn" data-act="edel" data-id="'+e.id+'">この進め方を消す</button></div></div>'}
+   '<div class="ezq"><i>2</i>コンサルトーク</div>'+
+   '<div class="form"><label class="ezbig">お客様のお悩み（矢印に出ます・24文字まで）<input maxlength="24" placeholder="例）ゲームをする" data-eid="'+e.id+'" data-f="label" value="'+esc(e.label)+'"></label></div>'+
+   '<div class="ezq"><i>3</i>どの機種へ？<span class="hint" style="font-weight:500">（次におすすめする機種）</span></div>'+ezPick(e,'to')+
+   '<div class="ezq"><i>4</i>この流れは、どの級？</div>'+lvPick(e)+
+   '<div><button class="btn sm" data-act="edel" data-id="'+e.id+'">この流れを消す</button></div></div>'}
+var GR={1:{n:'初級',c:'#2E9B57'},2:{n:'中級',c:'#2F62C9'},3:{n:'上級',c:'#D62839'}};
+function gradeOf(e,toNode){var v=+e.lv;if(v>=1&&v<=3)return v;var L=tierList(),n=L.length,i=0;L.forEach(function(t,k){if(t.id===toNode.tier)i=k});return n<=1?1:Math.min(3,1+Math.floor(i*3/n))}
+function lvPick(e){var cur=(+e.lv>=1&&+e.lv<=3)?+e.lv:0;if(!cur){var tn=(st.cur.nodes||[]).filter(function(n){return n.id===e.to})[0];if(tn)cur=gradeOf(e,tn)}
+  return '<div class="lvp"><span class="lvl">このコンサルの流れは</span>'+
+   [1,2,3].map(function(g){return '<button class="btn sm lvb" data-act="elv" data-id="'+e.id+'" data-v="'+g+'" aria-pressed="'+(cur===g)+'"><i style="background:'+GR[g].c+'"></i>'+GR[g].n+'！</button>'}).join('')+'</div>'}
 function ezEdgeOld(e,i){
   var p=st.cur,opt=function(sel){return p.nodes.map(function(n){return '<option value="'+n.id+'"'+(n.id===sel?' selected':'')+'>'+esc(nlabel(n))+'</option>'}).join('')};
   return '<div class="item"><b>進め方 '+(i+1)+'</b><div class="form">'+
    '<label>どの機種から<select data-eid="'+e.id+'" data-f="from">'+opt(e.from)+'</select></label>'+
    '<label>どの機種へ<select data-eid="'+e.id+'" data-f="to">'+opt(e.to)+'</select></label>'+
-   '<label>きっかけ（お客様の言葉・24文字まで）<input maxlength="24" placeholder="例）ゲームをする" data-eid="'+e.id+'" data-f="label" value="'+esc(e.label)+'"></label>'+
+   '<label>お客様のお悩み（矢印に出る一言・24文字まで）<input maxlength="24" placeholder="例）ゲームをする" data-eid="'+e.id+'" data-f="label" value="'+esc(e.label)+'"></label>'+
    '<label>お客様にたずねること<textarea rows="2" placeholder="例）ふだん動画は何で見ますか？" data-eid="'+e.id+'" data-f="hearing">'+esc(e.hearing)+'</textarea></label>'+
    '<label>すすめ方<textarea rows="2" placeholder="例）画質の違いを実機で比べてもらう。" data-eid="'+e.id+'" data-f="talk">'+esc(e.talk)+'</textarea></label></div>'+
-   '<div><button class="btn" data-act="edel" data-id="'+e.id+'">この進め方を消す</button></div></div>'}
+   lvPick(e)+'<div><button class="btn" data-act="edel" data-id="'+e.id+'">この進め方を消す</button></div></div>'}
+function ezTierPick(n){return '<div class="ezq" style="margin-top:6px"><i>★</i>この機種は、どの段？</div><div class="lvp">'+tierList().map(function(t){var u=tier(t.id);return '<button class="btn sm lvb" data-act="ntier" data-id="'+n.id+'" data-v="'+esc(t.id)+'" aria-pressed="'+(n.tier===t.id)+'"><i style="background:'+u.color+'"></i>'+esc(u.name)+'</button>'}).join('')+'</div>'}
+function ezGrid(p,mode){
+  var S=shelfSize(p),pos=S.pos,sel=st.ezSel&&nodeById2(st.ezSel)?st.ezSel:null,h='';
+  h+='<div class="ezgrid" style="min-width:'+Math.max(0,34+S.c*66)+'px;grid-template-columns:34px repeat('+S.c+',minmax(0,1fr))"><span></span>'+Array.apply(null,Array(S.c)).map(function(_,k){return '<div class="ezgh">左から'+(k+1)+'</div>'}).join('');
+  for(var r=1;r<=S.r;r++){h+='<div class="ezgr">'+r+'段</div>';
+    for(var c=1;c<=S.c;c++){var at=p.nodes.filter(function(n){return pos[n.id].c===c&&pos[n.id].r===r})[0];
+      if(at){var u=tier(at.tier);h+='<button class="ezc on'+(sel===at.id?' sel':'')+'" '+(mode==='fill'?'data-act="csel" data-id="'+at.id+'"':'tabindex="-1" disabled')+' style="--c:'+u.color+'"><span class="eza">'+(at.photo?'':kindIc(at.kind||'tv',34,'currentColor',1.6))+'</span><b>'+esc(at.model||'（型番）')+'</b><small>'+esc(u.name)+'</small></button>'}
+      else h+='<button class="ezc'+(mode==='fill'&&st.cell&&st.cell.c===c&&st.cell.r===r?' sel':'')+'" '+(mode==='fill'?'data-act="cell" data-c="'+c+'" data-r="'+r+'"':'tabindex="-1" disabled')+'><span class="ezplus">'+(mode==='fill'?'＋':'')+'</span><small>'+locTag({c:c,r:r})+'</small></button>'}}
+  return h+'</div>'}
+function ezShapeBtns(p){var S=shelfSize(p);
+  function row(k,cur,lab,num){var bs='min-width:50px;min-height:50px;font-size:20px;font-weight:800';return '<div class="ezq"><i>'+num+'</i>'+lab+'</div><div class="lvp" style="align-items:center;gap:8px"><button class="btn sm" data-act="esz" data-k="'+k+'" data-d="-1" style="'+bs+'">－</button><b style="min-width:64px;text-align:center;font-size:30px">'+cur+'</b><button class="btn sm" data-act="esz" data-k="'+k+'" data-d="1" style="'+bs+'">＋</button></div>'}
+  return row('c',S.c,'横に、何台ならびますか？',1)+row('r',S.r,'何段ですか？',2)}
+function poolKind(m){return '<div class="wide"><span class="hint">商品の種類（タップで選ぶ）</span><div class="kpick">'+kindsFor().map(function(k){return '<button class="btn" data-act="pkind" data-id="'+m.id+'" data-v="'+k.id+'" aria-pressed="'+(m.kind===k.id)+'">'+kindIc(k.id,30,'currentColor',1.6)+'<span>'+k.n+'</span></button>'}).join('')+'</div></div>'}
+function ezMach(m,placed,i){var kk=placed?'nid':'pid',D=function(f,v){return 'data-'+kk+'="'+m.id+'" data-f="'+f+'" value="'+esc(v)+'"'},u=placed?tier(m.tier):null,loc=placed?shelfSize(st.cur).pos[m.id]:null;
+  var kinds='<div class="wide"><span class="hint">商品の種類（タップで選ぶ）</span><div class="kpick">'+kindsFor().map(function(k){return '<button class="btn" data-act="'+(placed?'nkind':'pkind')+'" data-id="'+m.id+'" data-v="'+k.id+'" aria-pressed="'+(m.kind===k.id)+'">'+kindIc(k.id,30,'currentColor',1.6)+'<span>'+k.n+'</span></button>'}).join('')+'</div></div>';
+  var tp='<div class="ezq" style="margin-top:6px"><i>★</i>この機種のクラス</div><div class="lvp">'+tierList().map(function(t){var x=tier(t.id);return '<button class="btn sm lvb" data-act="'+(placed?'ntier':'ptier')+'" data-id="'+m.id+'" data-v="'+esc(t.id)+'" aria-pressed="'+(m.tier===t.id)+'"><i style="background:'+x.color+'"></i>'+esc(x.name)+'</button>'}).join('')+'</div>';
+  return '<div class="item ezn'+(st.ezSel===m.id?' ezflash':'')+'" id="ez-m-'+m.id+'"'+(placed?' style="border-left:6px solid '+u.color+'"':'')+'><b style="font-size:17px">機種 '+(i+1)+(placed?'<span class="hint" style="font-weight:600;margin-left:8px">棚に置いた：'+locTag(loc)+'</span>':'')+'</b><div class="form">'+
+   '<label>メーカー<input list="makers" placeholder="例）シャープ" '+D('maker',m.maker)+'></label>'+
+   '<label>型番（箱やプレートに書いてある文字）<input placeholder="例）AQ-43S1" '+D('model',m.model)+'></label>'+
+   '<label>価格（税込・円）<input type="number" inputmode="numeric" placeholder="例）54800" '+D('price',m.price)+'></label></div>'+tp+
+   '<div><button class="btn sm" data-act="'+(placed?'ndel':'pdel')+'" data-id="'+m.id+'">この機種を消す</button></div></div>'}
+function ezPool(m,i){var D=function(f,v){return 'data-pid="'+m.id+'" data-f="'+f+'" value="'+esc(v)+'"'};
+  return '<div class="item ezn"><b style="font-size:17px">機種 '+(i+1)+'</b><div class="form">'+
+   '<label>型番（箱やプレートに書いてある文字）<input placeholder="例）AQ-43S1" '+D('model',m.model)+'></label>'+
+   '<label>価格（税込・円）<input type="number" inputmode="numeric" placeholder="例）54800" '+D('price',m.price)+'></label></div>'+
+   '<div class="ezq" style="margin-top:6px"><i>★</i>この機種のクラス<span class="hint" style="font-weight:500">（'+esc(tierList().map(function(t){return tier(t.id).name}).join('・'))+'）</span></div><div class="lvp">'+tierList().map(function(t){var u=tier(t.id);return '<button class="btn sm lvb" data-act="ptier" data-id="'+m.id+'" data-v="'+esc(t.id)+'" aria-pressed="'+(m.tier===t.id)+'"><i style="background:'+u.color+'"></i>'+esc(u.name)+'</button>'}).join('')+'</div>'+
+   '<details class="ezmore"><summary>くわしく書く・商品の種類を変える（なくても大丈夫です）</summary><div class="form">'+poolKind(m)+
+   '<label>メーカー<input list="makers" placeholder="例）シャープ" '+D('maker',m.maker)+'></label>'+
+   '<label>特徴（ひとこと）<input placeholder="例）43型 4K 標準" '+D('name',m.name)+'></label>'+
+   '<label>この機種で伝えること<textarea rows="2" data-pid="'+m.id+'" data-f="point">'+esc(m.point)+'</textarea></label></div></details>'+
+   '<div><button class="btn sm" data-act="pdel" data-id="'+m.id+'">この機種を消す</button></div></div>'}
+function ezBtnStyle(){return 'font-size:18px;font-weight:800;padding:14px 22px;min-height:54px'}
 function easySteps(){
   var p=st.cur,A=[];
-  A.push({t:'部門をえらぶ',done:function(){return !!p.dept},body:function(){return '<p class="ezlead">どの部門の作戦表ですか？ えらぶと、シートの色が部門の色になります。</p>'+deptPick()+'<p class="ezeg">わからないときは「標準」のままで大丈夫です。</p>'}});
-  A.push({t:'タイトルと日にち',done:function(){return !!(p.title&&p.period)},body:function(){return '<p class="ezlead">作戦表の名前と、いつの作戦かを書きます。</p><div class="form">'+
-    '<label>タイトル<input placeholder="例）43型 週末コンサル作戦" data-k="title" value="'+esc(p.title)+'"></label>'+
-    '<label>対象日<input placeholder="例）11/21(土)・11/22(日)" data-k="period" value="'+esc(p.period)+'"></label>'+
-    '<label>店舗<input placeholder="例）駅前店" data-k="store" value="'+esc(p.store)+'"></label>'+
-    '<label>作成者<input placeholder="例）店長" data-k="author" value="'+esc(p.author)+'"></label></div>'}});
-  A.push({t:'今週の狙い',done:function(){return !!p.aim},body:function(){return '<p class="ezlead">今週、いちばん大事にしたいことを、ひとことで書きましょう。</p>'+
-    '<label style="font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:5px">今週の狙い<textarea rows="4" placeholder="例）安さで入り、使い方で上げる。ゲーム・映画の相談はFLAGへ。" data-k="aim">'+esc(p.aim)+'</textarea></label>'}});
-  tierList(p).forEach(function(t){
-    var u=tier(t.id);
-    A.push({t:u.name+'の機種',done:function(){return p.nodes.some(function(n){return n.tier===t.id&&(n.model||n.name||n.maker)})},body:function(){
-      var ns=p.nodes.filter(function(n){return n.tier===t.id});
-      return '<span class="ezsec" style="background:'+u.color+';color:'+u.text+'">'+esc(u.name)+(u.sub?'　'+esc(u.sub):'')+'</span>'+
-       '<p class="ezlead">'+(EZ_TIER_TXT[t.id]||'この段に置く機種を入れましょう。')+'</p>'+
-       (ns.length?ns.map(ezNode).join(''):'<p class="ezeg">まだ機種が入っていません。下のボタンを押してください。</p>')+
-       '<div><button class="btn pri" data-act="nadd" data-t="'+t.id+'" style="font-size:17px;font-weight:700;padding:12px 20px;min-height:50px">＋ '+esc(u.name)+'の機種を入れる</button></div>'+
-       '<p class="ezeg">使わない段は、空のまま「つぎへ」で大丈夫です。</p>'}})});
-  A.push({t:'進め方（矢印）',done:function(){return p.edges.length>0},body:function(){
-    return '<p class="ezlead">お客様の反応に合わせて、「どの機種から、どの機種へ」進めるかを決めます。ここで書いたものが、シートの矢印になります。</p>'+
-     '<p class="ezeg">例）「ゲームをする」と言われたら → STDの機種から、FLAGの機種へ</p>'+
-     (p.nodes.length<2?'<p class="ezeg" style="border-left-color:#B45309">先に、機種を2つ以上入れてください（前のステップに戻れます）。</p>':
-      (p.edges.length?p.edges.map(ezEdge).join(''):'<p class="ezeg">まだ進め方がありません。下のボタンを押してください。</p>'))+
-     '<div><button class="btn pri" data-act="eadd"'+(p.nodes.length<2?' disabled':'')+' style="font-size:17px;font-weight:700;padding:12px 20px;min-height:50px">＋ 進め方を入れる</button></div>'}});
-  A.push({t:'注意点',done:function(){return !!p.notes},body:function(){return '<p class="ezlead">スタッフみんなに伝えたい注意点があれば書きます。なければ空のままで大丈夫です。</p>'+
-    '<label style="font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:5px">注意点・共有事項<textarea rows="5" placeholder="例）FLAGの値引きは店長承認。延長保証5年を必ず一言添える。" data-k="notes">'+esc(p.notes)+'</textarea></label>'}});
-  A.push({t:'付帯品とS4',done:function(){return !!(p.acc||p.s4)},body:function(){return '<p class="ezlead">コンサルのときに、あわせて力を入れることを書きます。<b>1行に1つ</b>ずつ書いてください。</p>'+
-    '<label style="font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:5px">'+esc(p.accT||'付帯品')+'<textarea rows="4" placeholder="例）HDMIケーブル\nテレビ台" data-k="acc">'+esc(p.acc)+'</textarea></label>'+
-    '<label style="font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:5px">'+esc(p.s4T||'S4')+'<textarea rows="4" placeholder="例）延長保証\n配送設置" data-k="s4">'+esc(p.s4)+'</textarea></label>'}});
-  A.push({t:'できあがり',fin:true,done:function(){return false},body:function(){
-    var rows=[[!!p.title,'タイトル'],[!!p.aim,'今週の狙い'],[p.nodes.length>0,'機種（'+p.nodes.length+'件）'],[p.edges.length>0,'進め方・矢印（'+p.edges.length+'本）']];
-    return '<p class="ezlead">おつかれさまでした！ 内容を確認して、<b>まず保存</b>してから、共有や出力をしましょう。</p><div class="ezsum">'+
+  A.push({k:'dept',t:'どの部門ですか？',done:function(){return !!p.dept},body:function(){return '<p class="ezlead">えらぶと、シートの色と、えらべる商品が部門に合わせて変わります。</p>'+deptPick()+'<p class="ezeg">わからないときは「標準」のままで大丈夫です。</p>'}});
+  A.push({k:'title',t:'作戦の名前と日にち',done:function(){return !!(p.title&&p.period)},body:function(){return '<p class="ezlead">作戦表の名前と、いつの作戦かを書きます。</p><div class="form">'+
+    '<label>作戦の名前<input placeholder="例）43型 週末コンサル作戦" data-k="title" value="'+esc(p.title)+'"></label>'+
+    '<label>いつ？<input placeholder="例）11/21(土)・11/22(日)" data-k="period" value="'+esc(p.period)+'"></label></div>'+
+    '<details class="ezmore"><summary>お店と作った人も書く（なくても大丈夫です）</summary><div class="form">'+
+    '<label>お店<input placeholder="例）駅前店" data-k="store" value="'+esc(p.store)+'"></label>'+
+    '<label>作った人<input placeholder="例）店長" data-k="author" value="'+esc(p.author)+'"></label></div></details>'}});
+  A.push({k:'aim',t:'今週のねらいは？',done:function(){return !!p.aim},body:function(){return '<p class="ezlead">今週、いちばん大事にしたいことを、ひとことで書きましょう。</p>'+
+    '<label class="ezbig" style="font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:5px">今週のねらい<textarea rows="4" placeholder="例）安さで入り、使い方で上げる。ゲーム・映画の相談は上級へ。" data-k="aim">'+esc(p.aim)+'</textarea></label>'}});
+  A.push({k:'items',t:'どんな機種がある？',done:function(){return p.nodes.length>0||(p.pool||[]).length>0},body:function(){
+    var pl=p.pool||[];
+    return '<p class="ezlead">今週の作戦で使う機種を、ぜんぶ書き出します。<b>棚のことは、あとで</b>考えます。</p>'+
+     '<div class="ezq"><i>1</i>何の商品ですか？<span class="hint" style="font-weight:500">（選ぶと、ぜんぶの機種に付きます）</span></div>'+
+     '<div class="kpick">'+kindsFor().map(function(k){return '<button class="btn" data-act="dkind" data-v="'+k.id+'" aria-pressed="'+(p.mkind===k.id)+'">'+kindIc(k.id,30,'currentColor',1.6)+'<span>'+k.n+'</span></button>'}).join('')+'</div>'+
+     '<div class="ezq"><i>2</i>機種を書き出しましょう</div>'+
+     p.nodes.map(function(n,i){return ezMach(n,true,i)}).join('')+
+     pl.map(function(m,i){return ezMach(m,false,p.nodes.length+i)}).join('')+
+     (pl.length||p.nodes.length?'':'<p class="ezeg">まだ機種がありません。下のボタンを押してください。</p>')+
+     '<div><button class="btn pri" data-act="padd" style="'+ezBtnStyle()+'">＋ 機種を足す</button></div>'+
+     '<p class="ezeg">絵・型番・価格だけで大丈夫です。足りない機種は、あとからも足せます。</p>'}});
+  A.push({k:'shape',t:'棚の形を決めよう',done:function(){return !!(p.sg&&p.sg.c&&p.sg.r)||hasShelf(p)},body:function(){
+    return '<p class="ezlead">お店の棚を思い出しましょう。棚を<b>正面から見て</b>、横に何台、何段ありますか？（数に上限はありません）</p>'+
+     ezShapeBtns(p)+'<div class="ezgwrap" style="overflow-x:auto">'+ezGrid(p,'shape')+'</div>'+
+     '<p class="ezeg">左から1番め・2番め…、上から1段め・2段め…です。あとで変えられます。</p>'+
+     '<div class="form"><label>棚の名前（看板に出ます）<input placeholder="例）テレビ買い場 壁面A" data-k="fix" value="'+esc(p.fix||'')+'"></label></div>'}});
+  A.push({k:'fill',t:'棚に機種を入れよう',done:function(){return p.nodes.length>0},body:function(){
+    var pl=p.pool||[],sel=st.ezSel&&nodeById2(st.ezSel)?nodeById2(st.ezSel):null,h='';
+    if(st.cell&&!pl.length)h='<div class="ezselhd">棚 '+locTag(st.cell)+'</div><p class="ezeg" style="border-left-color:#B45309">置ける機種がありません。</p><div><button class="btn pri" data-act="padd" style="'+ezBtnStyle()+'">＋ 機種を足す</button></div>';
+    else if(st.cell)h='<div class="ezselhd">棚 '+locTag(st.cell)+' に置く機種は？</div><div class="epick">'+pl.map(function(m){return '<button type="button" class="epk" data-act="place" data-id="'+m.id+'" style="--c:#2F62C9;--t:#fff"><span class="tg">'+esc(m.tier?tier(m.tier).name:(m.kind?(kindOf(m.kind)||{n:''}).n:''))+'</span><span>'+esc((m.maker?m.maker+' ':'')+(m.model||'（型番未入力）')+(m.price!==''&&m.price!=null?'　'+m.price+'円':''))+'</span><span class="ck">ここに置く</span></button>'}).join('')+'</div>';
+    else if(sel)h='<div class="ezselhd">いま選んでいる機種（棚 '+locTag(shelfSize(p).pos[sel.id])+'）</div><div class="item ezn"><b style="font-size:17px">'+esc(sel.model||'（型番未入力）')+'</b><span class="hint">　'+esc(tier(sel.tier).name)+(sel.price!==''?'　'+sel.price+'円':'')+'</span><p class="ezeg">型番・価格・クラスを直すときは、「どんな機種がある？」にもどって直します。</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm" data-act="goedit" data-id="'+sel.id+'">「どんな機種がある？」で直す</button><button class="btn sm" data-act="unplace" data-id="'+sel.id+'">棚から外す（機種は残す）</button></div></div>';
+    else h='<p class="ezeg">上の棚の「＋」をタップして、置く機種をえらびます。</p>';
+    return '<p class="ezlead">棚の<b>「＋」の場所をタップ</b>して、そこに置く機種をえらびます。まだ置いていない機種：<b>'+pl.length+'台</b></p>'+
+     '<div class="ezgwrap" style="overflow-x:auto">'+ezGrid(p,'fill')+'</div>'+h}});
+  A.push({k:'flow',t:'流れをつなごう',done:function(){return p.edges.length>0},body:function(){
+    return '<p class="ezlead">「お客様がこう言ったら、この機種からあの機種へ」を1つずつ決めます。ここで決めたものが、シートの<b>矢印</b>になります。</p>'+
+     '<p class="ezeg">例）「ゲームをする」と言われたら → 入口の機種から、上級の機種へ</p>'+
+     (p.nodes.length<2?'<p class="ezeg" style="border-left-color:#B45309">先に、機種を2つ以上入れてください（「もどる」で戻れます）。</p>':
+      (p.edges.length?p.edges.map(ezEdge).join(''):'<p class="ezeg">まだ流れがありません。下のボタンを押してください。</p>'))+
+     '<div><button class="btn pri" data-act="eadd"'+(p.nodes.length<2?' disabled':'')+' style="'+ezBtnStyle()+'">＋ 流れをつなぐ</button></div>'}});
+  A.push({k:'notes',t:'つたえたいこと',done:function(){return !!(p.notes||p.acc||p.s4)},body:function(){return '<p class="ezlead">みんなに伝えたいことがあれば書きます。<b>ぜんぶ、なくても大丈夫</b>です。</p>'+
+    '<label class="ezbig" style="font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:5px">注意すること<textarea rows="3" placeholder="例）上級の値引きは店長に確認。" data-k="notes">'+esc(p.notes)+'</textarea></label>'+
+    '<label class="ezbig" style="font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:5px">'+esc(p.accT||'付帯品')+'（1行に1つ）<textarea rows="3" placeholder="例）HDMIケーブル\nテレビ台" data-k="acc">'+esc(p.acc)+'</textarea></label>'+
+    '<label class="ezbig" style="font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:5px">'+esc(p.s4T||'S4')+'（1行に1つ）<textarea rows="3" placeholder="例）延長保証\n配送設置" data-k="s4">'+esc(p.s4)+'</textarea></label>'}});
+  A.push({k:'fin',t:'できあがり',fin:true,done:function(){return false},body:function(){
+    var rows=[[!!p.title,'作戦の名前'],[!!p.aim,'今週のねらい'],[p.nodes.length>0,'棚に置いた機種（'+p.nodes.length+'台）'+((p.pool||[]).length?'・まだ置いていない'+p.pool.length+'台':'')],[p.edges.length>0,'流れ・矢印（'+p.edges.length+'本）']];
+    return '<p class="ezlead">おつかれさまでした！ <b>まず「保存する」</b>を押してから、見る・共有・出力をしましょう。</p><div class="ezsum">'+
      rows.map(function(r){return '<div class="r"><span class="'+(r[0]?'ok':'ng')+'">'+(r[0]?'✓':'！')+'</span><span>'+r[1]+(r[0]?'':'：まだ入っていません')+'</span></div>'}).join('')+'</div>'+
-     '<p class="ezeg">右（スマホは上の「プレビュー」）に、できあがりの見た目が出ています。</p>'+
-     '<div class="ezfin"><button class="btn pri" data-act="save">保存する</button><button class="btn pri" data-act="share" style="background:var(--ink);border-color:var(--ink);color:var(--bg)">共有する</button><button class="btn" data-act="pane" data-p="view">プレビューで見る</button><button class="btn" data-act="pdf">PDFを出力</button><button class="btn" data-act="img">画像を出力</button></div>'+
+     '<div class="ezfin"><button class="btn pri" data-act="save" style="'+ezBtnStyle()+'">① 保存する</button><button class="btn" data-act="pane" data-p="view" style="'+ezBtnStyle()+'">② できあがりを見る</button><button class="btn" data-act="share" style="'+ezBtnStyle()+'">③ みんなに共有する</button></div>'+
+     '<details class="ezmore"><summary>PDF・画像にする</summary><div class="ezfin"><button class="btn" data-act="pdf">PDFを出力</button><button class="btn" data-act="img">画像を出力</button></div></details>'+
      '<p class="ezeg">もっと細かく直したいときは、上の「くわしい版」に切り替えると、文字の大きさや色、写真なども設定できます。</p>'}});
   return A;
 }
@@ -773,7 +1237,8 @@ function renderEasy(){
    '<div class="eztrack" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pct+'" aria-label="進み具合"><div class="ezfill" style="width:'+pct+'%"></div></div>'+
    '<div class="ezdots">'+A.map(function(s2,k){var d=!s2.fin&&s2.done();return '<button class="ezdot'+(d?' done':'')+'" data-act="estep" data-v="'+k+'"'+(k===i?' aria-current="step"':'')+' aria-label="'+(k+1)+' '+esc(s2.t)+(d?'（入力済み）':'')+'">'+(d?'✓':(k+1))+'</button>'}).join('')+'</div></div>'+
    '<section class="card">'+S.body()+'</section>'+
-   '<div class="eznav"><button class="btn" data-act="estep" data-v="prev"'+(i===0?' disabled':'')+'>← もどる</button>'+(S.fin?'':'<button class="btn pri" data-act="estep" data-v="next">つぎへ →</button>')+'</div></div>';
+   '<div class="eznav"><button class="btn" data-act="estep" data-v="prev"'+(i===0?' disabled':'')+' style="min-height:52px;font-size:16px">← もどる</button>'+(S.fin?'':'<button class="btn pri" data-act="estep" data-v="next" style="min-height:52px;font-size:17px;font-weight:800">つぎは「'+esc(A[i+1].t)+'」 →</button>')+'</div></div>';
+  pvHighlight();
 }
 function renderEditor(){
   if(st.mode==='easy'){renderEasy();return}
@@ -786,10 +1251,12 @@ function renderFull(){
    '<label class="wide">タイトル<input '+d('title',p.title)+'></label>'+
    '<label>対象日<input '+d('period',p.period)+'></label><label>店舗<input '+d('store',p.store)+'></label>'+
    '<label class="wide">作成者<input '+d('author',p.author)+'></label>'+
+   '<label class="wide">買い場の名前（看板に出ます）<input placeholder="例）テレビ買い場 壁面A（入口から見て左→右）" '+d('fix',p.fix||'')+'></label>'+
    '<label class="wide">今週の狙い<textarea rows="2" data-k="aim">'+esc(p.aim)+'</textarea></label></div></section>'+
   '<section class="card"><h2>機種（'+tierList().map(function(t){return esc(t.n)}).join(' / ')+'）</h2><p class="hint">段は必要なものだけ使えます。途中の段を飛ばして、入口から本命へ直接つなぐこともできます。</p>'+tierNamesCard()+
    (p.nodes.length?p.nodes.map(nodeCard).join(''):'<p class="hint">まだ機種がありません。下のボタンで追加してください。</p>')+
    '<div class="row">'+tierList().map(function(t){var u=tier(t.id);return '<button class="btn" data-act="nadd" data-t="'+t.id+'" style="background:'+u.color+';color:'+u.text+';border-color:'+u.color+'">＋ '+esc(u.name)+'を追加</button>'}).join('')+'</div></section>'+
+  '<section class="card"><h2>買い場の棚割り（タップして配置）</h2><p class="hint">実際の買い場と同じ並びにします。機種をタップ → 置きたい場所をタップ。</p>'+shelfPicker(p)+'</section>'+
   '<section class="card"><h2>コンサルの流れ</h2><p class="hint">矢印1本が、お客様の反応から次の機種へ進む1つの流れです。</p>'+
    (p.edges.length?p.edges.map(edgeCard).join(''):'<p class="hint">機種を2つ以上追加すると、流れをつなげます。</p>')+
    '<div class="row"><button class="btn" data-act="eadd"'+(p.nodes.length<2?' disabled':'')+'>＋ 流れを追加</button></div></section>'+
@@ -797,7 +1264,7 @@ function renderFull(){
   '<section class="card"><h2>付帯品（コンサルトーク下部・左）</h2><div class="form"><label class="wide">見出し<input '+d('accT',p.accT||'付帯品')+'></label><label class="wide">注力すること（1行に1項目）<textarea rows="4" data-k="acc">'+esc(p.acc)+'</textarea></label></div></section>'+
   '<section class="card"><h2>S4（コンサルトーク下部・右）</h2><div class="form"><label class="wide">見出し<input '+d('s4T',p.s4T||'S4')+'></label><label class="wide">注力すること（1行に1項目）<textarea rows="4" data-k="s4">'+esc(p.s4)+'</textarea></label></div></section>'+designCard();
 }
-var PRESETS=[['標準',{STD:'#E0A100',MID:'#2F6FDB',FLAG:'#D62839'}],['落ち着いた色',{STD:'#B68A2E',MID:'#3C6E8F',FLAG:'#A8473F'}],['白黒印刷向け',{STD:'#8A9099',MID:'#565C66',FLAG:'#1B2230'}]];
+var PRESETS=[['標準',{STD:'#2E9B57',MID:'#2F6FDB',FLAG:'#D62839'}],['落ち着いた色',{STD:'#4F8A63',MID:'#3C6E8F',FLAG:'#A8473F'}],['白黒印刷向け',{STD:'#8A9099',MID:'#565C66',FLAG:'#1B2230'}]];
 var TROWS=[['maker','メーカー'],['model','型番'],['price','価格'],['feat','特徴'],['point','この機種で伝えること'],['label','矢印のきっかけ・流れの見出し'],['hear','ヒアリング'],['talk','コンサルのしかた'],['head','タイトル・狙い・注意点']];
 function tRows(D){
   var SZ=[['s','小'],['m','中'],['l','大']];
@@ -946,13 +1413,14 @@ function cleanPlan(o){
     var r={id:id,n:(typeof t.n==='string'&&t.n.trim())?t.n.trim().slice(0,10):'段'+(i+1),s:typeof t.s==='string'?t.s.slice(0,20):'',o:(typeof t.o==='number'&&isFinite(t.o))?Math.max(1,Math.min(MAXT,Math.round(t.o))):i+1};
     if(/^#[0-9a-fA-F]{6}$/.test(t.color||''))r.color=t.color;tiers.push(r)});if(!tiers.length)tiers=null}
   var tids=(tiers||TIERS).map(function(t){return t.id});
-  (Array.isArray(o.nodes)?o.nodes:[]).slice(0,40).forEach(function(n,i){
+  (Array.isArray(o.nodes)?o.nodes:[]).slice(0,120).forEach(function(n,i){
     if(!n||typeof n!=='object')return;var id='n'+(i+1);if(typeof n.id==='string')ids[n.id]=id;
     var pr=(typeof n.price==='number'&&isFinite(n.price)&&n.price>=0&&n.price<1e8)?Math.round(n.price):'';
-    nodes.push({id:id,tier:tids.indexOf(n.tier)>=0?n.tier:tids[0],maker:S(n.maker,60),model:S(n.model,60),name:S(n.name,80),price:pr,point:S(n.point,400),photo:''})});
+    var nn={id:id,tier:tids.indexOf(n.tier)>=0?n.tier:tids[0],maker:S(n.maker,60),model:S(n.model,60),name:S(n.name,80),price:pr,point:S(n.point,400),photo:''};
+    if(kindOf(n.kind))nn.kind=n.kind;if(typeof n.sc==='number'&&n.sc>=1&&n.sc<=30)nn.sc=Math.round(n.sc);if(typeof n.sr==='number'&&n.sr>=1&&n.sr<=20)nn.sr=Math.round(n.sr);nodes.push(nn)});
   (Array.isArray(o.edges)?o.edges:[]).slice(0,80).forEach(function(g,i){
     if(!g||typeof g!=='object'||!ids[g.from]||!ids[g.to])return;
-    edges.push({id:'e'+(edges.length+1),from:ids[g.from],to:ids[g.to],label:S(g.label,40),lp:([1,2,3].indexOf(+g.lp)>=0?+g.lp:0),hearing:S(g.hearing,600),talk:S(g.talk,800)})});
+    edges.push({id:'e'+(edges.length+1),from:ids[g.from],to:ids[g.to],label:S(g.label,40),lp:([1,2,3].indexOf(+g.lp)>=0?+g.lp:0),imp:g.imp===true,lv:S(g.lv,20),hearing:S(g.hearing,600),talk:S(g.talk,800)})});
   var d=(o.design&&typeof o.design==='object')?o.design:{},nd={},sml=function(v){return v==='s'||v==='m'||v==='l'};
   if(d.t&&typeof d.t==='object'){nd.t={};TKEYS.forEach(function(k){if(sml(d.t[k]))nd.t[k]=d.t[k]})}
   if(sml(d.num))nd.num=d.num;if(sml(d.photo))nd.photo=d.photo;
@@ -963,7 +1431,14 @@ function cleanPlan(o){
   if(d.c&&typeof d.c==='object'){nd.c={};['STD','MID','FLAG'].forEach(function(k){if(/^#[0-9a-fA-F]{6}$/.test(d.c[k]||''))nd.c[k]=d.c[k]})}
   var tn={};TIERS.forEach(function(t){var x=o.tn&&o.tn[t.id];if(x&&typeof x==='object'){var r={};if(typeof x.n==='string'&&x.n.trim())r.n=x.n.slice(0,10);if(typeof x.s==='string')r.s=x.s.slice(0,20);if(Object.keys(r).length)tn[t.id]=r}});
   var out={id:uid('p'),title:S(o.title,80),period:S(o.period,60),store:S(o.store,60),author:S(o.author,40),aim:S(o.aim,400),nodes:nodes,edges:edges,
-    notes:S(o.notes,1500),acc:S(o.acc,1000),s4:S(o.s4,1000),accT:S(o.accT,20)||'付帯品',s4T:S(o.s4T,20)||'S4',updated:0};
+    fix:S(o.fix,60),notes:S(o.notes,1500),acc:S(o.acc,1000),s4:S(o.s4,1000),accT:S(o.accT,20)||'付帯品',s4T:S(o.s4T,20)||'S4',updated:0};
+  if(o.sg&&typeof o.sg==='object'&&+o.sg.c>=1&&+o.sg.c<=30&&+o.sg.r>=1&&+o.sg.r<=20)out.sg={c:Math.round(+o.sg.c),r:Math.round(+o.sg.r)};
+  if(Array.isArray(o.pool)){out.pool=[];o.pool.slice(0,120).forEach(function(n,i){if(!n||typeof n!=='object')return;
+    var pr=(typeof n.price==='number'&&isFinite(n.price)&&n.price>=0&&n.price<1e8)?Math.round(n.price):'';
+    var m={id:'m'+(i+1),maker:S(n.maker,60),model:S(n.model,60),name:S(n.name,80),price:pr,point:S(n.point,400),photo:''};if(kindOf(n.kind))m.kind=n.kind;if(tids.indexOf(n.tier)>=0)m.tier=n.tier;out.pool.push(m)});if(!out.pool.length)delete out.pool}
+  if(kindOf(o.mkind))out.mkind=o.mkind;
+  if(o.sa===true)out.sa=true;
+  if(o.view==='shelf'||o.view==='both'||o.view==='story')out.view=o.view;
   if(Object.keys(nd).length)out.design=nd;
   if(tiers)out.tiers=tiers;else if(Object.keys(tn).length)out.tn=tn;
   if(DEPTS.some(function(d){return d.id===o.dept}))out.dept=o.dept;
@@ -981,7 +1456,7 @@ async function shareOpen(info,pw){
   var j=JSON.parse(new TextDecoder().decode(u));if(!j||j.v!==1)throw new Error('ver');return cleanPlan(j.p)}
 function shClose(){$('#shov').hidden=true;$('#shbox').innerHTML=''}
 function shRender(h){$('#shbox').innerHTML=h;$('#shov').hidden=false;var f=$('#shbox').querySelector('input,textarea,button');if(f)f.focus()}
-var VERSION='2.7',CHANGELOG=[["2.7", "2026年11月", "横画面での配置", ["横画面（幅1000px以上）では、プレビューを左、入力項目を右に表示するよう変更", "縦画面・スマホは従来どおり（「作成」「プレビュー」のタブ切り替え）"]], ["2.6", "2026年11月", "分かりやすさと安全性の改善", ["「どの機種から、どの機種へ」を、タップして選ぶ大きなボタン式に変更（かんたん版）。①出発 → きっかけ → ②行き先の順で、矢印の向きが分かる", "「STD 機種名 ➜ MID 機種名」の色付きの要約を、各進め方の上に表示（くわしい版にも表示）。出発と行き先が同じときは注意を表示", "保存していない変更があるままページを閉じる・移動するとき、確認のポップアップを表示", "「新規」「サンプル」「保存した作戦表の切り替え」の前にも、保存の確認画面を表示（保存して移る／保存しないで移る／やめる）", "かんたん版の最後に「共有する」ボタンを追加（公開版はリンク共有、Claude版はPDF・画像出力と共有メニューの案内）"]], ["2.5", "2026年11月", "かんたん版の入力（順番に進める）", ["作成画面に「かんたん版」と「くわしい版」の切り替えを追加（かんたん版が初期、選んだ方は次回も保持）", "かんたん版：1画面に1つずつ、順番に入力する形式（部門→タイトル→今週の狙い→各段の機種→進め方（矢印）→注意点→付帯品とS4→できあがり）", "進み具合を示す進捗バーと、ステップ番号（入力済みはチェック印、押すと移動）を表示", "文字・入力欄を大きくし、書き方の例（例）…）をやさしい言葉で表示", "最後の画面で入力漏れを確認し、保存・プレビュー・PDF・画像出力へ進める", "くわしい版は従来どおり（文字サイズ・色・写真・段の編集など）"]], ["2.4", "2026年11月", "コメント表示の改良", ["きっかけコメントを矢印の線の途中に埋め込む表示に変更（━━ ① 配信を見る ━━▶）", "コメントを、さりげない細い四角枠で囲む（色は行き先の段の色）", "直線が短くて入らないときは、線のすぐ脇に置く", "矢印ごとに「一言の表示位置」（おまかせ／出発の近く／中ほど／到着の近く）を選べる", "更新履歴の表示と、シート下部へのバージョン表記を追加"]], ["2.3", "2026年11月", "自動レイアウトの刷新（矢印）", ["矢印の経路を、機種を避けて直角に進む経路探索方式に全面刷新", "他の矢印と18px以上離して引き、平行して重ならないようにした", "曲がりが少ない経路を選び、近い矢印から先に引く", "矢印を実線のみに統一し、線を太く・矢じりを大きくした", "機種どうしの縦の間隔を広げ、矢印の通り道を確保"]], ["2.2", "2026年11月", "同じ順番の段を縦に並べる", ["「順番」が同じ段は、同じ列に縦に並ぶ", "同じ列の段は、共通の見出しにまとめず、段ごとに色付きの見出しと枠で表示", "ステップアップのヒアリングの判定を、順番の数字ベースに変更"]], ["2.1", "2026年11月", "段の順番を数字で選べるように", ["各段に「順番」（1〜6）を設定でき、1が一番左になる", "矢印が重なって見えなくなる問題の修正（縦線を通路ごとに割り当て）", "同じ段を結ぶ矢印、段を飛ばす矢印の通り道を整理"]], ["2.0", "2026年11月", "部門テーマとコンサル先の追加", ["部門（季節AV／家電／情報／通信）を選ぶと、背景色とデザインがその部門のシートに切り替わる", "コンサル先の段を追加できる（初期は STD / MID / FLAG、最大6つ）", "段の名前・補足・色を編集でき、不要な段は削除できる", "書き出すファイル名の先頭に部門名を付ける"]], ["1.2", "2026年11月", "リンクで共有", ["作戦表をリンクにして共有する機能（サーバー保存なし、リンク内にデータを格納）", "合言葉（8文字以上）による暗号化に対応（任意）", "受け取り側に確認画面を表示し、不正なデータは読み込まない安全対策", "写真はリンクに含めない"]], ["1.1", "2026年11月", "画像出力と高解像度出力", ["PDFに加えて、PNG画像で出力できるようにした", "解像度（標準／高／最高）を選べ、拡大しても文字がつぶれにくい", "端末ごとの上限に合わせて、解像度を自動で調整", "README（PDF／Markdown）と、図入りの使い方ガイドを作成"]], ["1.0", "2026年11月", "初版公開（GitHub Pages）", ["作戦のフロー図（STD／MID／FLAG の3段、矢印、段を飛ばす流れ）", "機種カード（メーカー＝型番／価格／特徴／伝えること／写真）", "コンサルトーク（ヒアリングとコンサルのしかた）を1ページ目に掲載", "今週の狙い・注意点を大きな文字で表示し、タイトルを最大の文字に", "コンサルトーク下に「付帯品（左）」「S4（右）」の箇条書き枠を追加", "A4／A3、横／縦、文字サイズの詳細設定、保存、PDF出力", "サイト名を「戦略メーカー」、公開URLを sennryakumaker に変更", "※ 色の再設計は取りやめ、以前の配色に戻して公開"]]];
+var VERSION='7.5',CHANGELOG=[["7.5", "2026年12月", "作成画面を、明るい／暗いで切り替えられるように（はじめはデバイスに合わせる）", ["画面の上のボタン「◐ 自動／☀ 明るい／☾ 暗い」を押すと、作成画面の明るさを切り替えられる。押すたびに 自動 → 明るい → 暗い の順に変わる", "はじめは「自動」で、スマホやパソコンの設定（ライト／ダーク）にそのまま合わせる。選んだ設定は、この端末のブラウザに覚えておく", "出力する作戦表（用紙・PDF・画像）は、印刷しても同じ見た目になるよう、いつも明るい色のまま", "検証：自動・明るい・暗いの3つで、かんたん版・くわしい版の作成画面を表示して確認。エラー0件"]], ["7.4", "2026年12月", "「おまかせ」の選択肢をなくした", ["「この機種のクラス」と「この流れは、どの級？」から、「おまかせ」のボタンをなくした。級は、行き先の機種のクラスから自動で決まった級が、はじめから選ばれた状態で出る", "棚の場所（列・段）と、矢印の札の位置の選び欄は、「おまかせ」の表示を「えらぶ」に変えた", "検証：画面を開いて「おまかせ」の文字が残っていないこと、エラー0件、用紙の大きさが変わらないことを確認"]], ["7.3", "2026年12月", "エアコンのサンプルを、右から左へのコンサルに直した", ["エアコンのサンプルの向きを、右から左に直した。右の列が標準（STD）、左へ進むほど上位（MID→FLAG）。縦は変わらず、6畳・8畳・10畳・14畳の4段", "矢印も、右から左へ向かう流れになった。「買い場」の説明と「今週の狙い」の文も、右から左・左の列へ案内、に書き直した", "ほかの商品のサンプルは、これまでどおり左から右", "検証：エアコンのサンプルを読み込み、エラー0件、札のはみ出し0件を確認"]], ["7.2", "2026年12月", "商品ごとのサンプルを追加（エアコンは横6列×縦4段で、左から右へコンサル）", ["「サンプル」ボタンから、商品ごとのお手本を選べるようにした：季節AV（テレビ・エアコン・扇風機・ヒーター・加湿器・空気清浄機など）／家電（冷蔵庫・洗濯機・電子レンジ・ドライヤー・炊飯器）／情報（パソコン）／通信（イヤホン・スマホ）の13種類", "エアコンは、横6列×縦4段。左から右へ、標準から上位のグレードへ。縦は部屋の広さ（6畳・8畳・10畳・14畳）で、お客様のお悩みから右の列へ案内する流れにした", "機種は、実際に売られている型番を使った。特徴・トークは、メーカーや販売店の公開ページで確認できた内容だけにした", "価格は、確認できたものだけ入れた（最安値の目安）。確認できなかったものは空欄。実際の売価に直して使う", "検証：14種類をすべて読み込み、エラー0件、札のはみ出し0件を確認。エアコン（4段）は用紙が縦に長くなる"]], ["7.1", "2026年12月", "メーカー名を札の中に入れて統一感を出し、型番のはみ出しを直した", ["メーカー名を、札の上のふちの「浮いたタブ」から、札の中（型番の上の小さな一行）に移した。札の暗い面・文字の並びと同じ作りになり、全体にまとまって見える", "長い型番（例：KJ-43X83L）が札の右にはみ出す不具合を直した。札の幅に合わせて、型番・価格の文字の大きさを自動で調整する（1〜12列で、はみ出し0件を確認）", "札の高さを少し増やした分、棚の絵の高さを調整し、用紙の高さ（2段で約 1123×864）は変わらないようにした", "検証：実在型番のサンプルで見た目を確認。矢印・札の重なり検証（密な配置400パターン）は0件"]], ["7.0", "2026年12月", "棚札に、メーカー名をさりげなく表示", ["棚の絵の札（クラス・型番・価格）の上のふちに、メーカー名を小さなタブで付けた（例：ハイセンス／パナソニック／TVS REGZA）。札の大きさは変えていないので、矢印や札の配置は今までどおり", "メーカーを入れていない機種には、タブは出ない。長いメーカー名は10文字までで省略する", "検証：実在型番のサンプルで見た目を確認。矢印・札の重なり検証（密な配置400パターン）は0件、棚の高さも変わらず"]], ["6.9", "2026年12月", "サンプルの作戦表を、実在する型番・特徴・コンサルの流れのお手本にした", ["サンプルの機種を、実際に売られている43V型の4Kテレビ5機種にした：ハイセンス 43E50S／TVS REGZA 43M550M／パナソニック TV-43W80B／ソニー KJ-43X83L／パナソニック TV-43W90B", "特徴（機種の「特徴」「この機種で伝えること」）は、メーカー公式ページなどで確認できた内容だけを使った。例：43E50S＝Wチューナー、W80B＝Fire TV・Dolby Atmos、X83L＝Google TV・Dolby Vision・ALLM・PS5向け機能、W90B＝高輝度液晶・Fire TV、M550M＝直下型バックライト・レグザエンジンZR", "コンサルの流れ（組み立て）も、お手本になるように作り直した：配信を見る→Fire TVのMIDへ／録画も使う→MIDへ／ゲームする→FLAGへ／映画が好き→FLAGへ／明るい部屋→高輝度のFLAGへ。お客様のお悩み、ヒアリング、トークを、機種の特徴につなげて書いた", "注意点にも「録画はHDDを別に用意する機種が多い」を入れた。価格は価格.comの最安値の目安なので、実際の売価に直して使う"]], ["6.8", "2026年12月", "商品イラストの色を減らして、シンプルに", ["イラストの色を、灰色と白を基本にした。色を使うのは、風・水・熱など「その商品らしい動き」の青（と一部の橙）だけにした", "テレビ・パソコンの画面は、風景や波の絵をやめて、黒い画面に光の反射だけにした（電源の切れたテレビのように、すぐ分かる形）", "スマホはアプリの虹色をやめて、灰色の四角にした。エアコンは壁の色と雪の印をやめ、冷たい風だけにした。ドライヤー・電子レンジ・洗濯機・炊飯器なども、赤・緑・黄色の部分を灰色にした", "検証：14種類を並べて見た目を確認。矢印・札の重なり検証は0件、棚の高さも変わらず"]], ["6.7", "2026年12月", "テレビ・エアコンのイラストを、もっと分かりやすく", ["テレビ：風景の額縁のように見えていたので、売り場のデモ映像のような画面（青い波と「4K」の表示）にした。フチの下に電源ランプ、中央に台をはっきり描いた", "エアコン：棚の上に浮いて見えていたので、壁（ベージュ）に取り付けた形にした。温度表示「26」、開いた風向板、下へ流れる冷たい風と雪の印を追加し、絵も大きくした", "検証：棚に並べた見た目、矢印・札の重なり検証（密な配置100パターン）は0件、棚の高さも変わらず"]], ["6.6", "2026年12月", "全商品のイラストを、業界の標準的な形に描き直した", ["原因：絵の輪郭線の色がうまく効いておらず、白い商品がぼんやり溶けて見えていた。輪郭を濃いグレーの太い線にして、形がはっきり見えるようにした", "テレビ（薄型・風景を映した画面・中央スタンド）、エアコン（壁掛けの白い横長・風向板・風）、冷蔵庫（観音開き＋下の引き出し）、洗濯機（ドラム式・大きな丸い窓）、電子レンジ（左に窓と皿・右に操作ボタン）を描き直した", "ドライヤー（ノズル・筒・持ち手）、炊飯器（丸いふた・前の表示）、パソコン（ノート型・画面に風景）、イヤホン（充電ケース＋左右の本体）、スマホ（画面にアプリの四角）を描き直した", "扇風機（丸い風防・羽根）、ヒーター（オレンジの熱と格子）、加湿器（青い水タンクと湯気）、空気清浄機（縦長・格子・風の矢印）も、同じ作り方にそろえた", "ドライヤーとイヤホンは小さく見えていたので、少し大きく表示するようにした", "検証：14種類を並べて見た目を確認。矢印・札の重なり検証（密な配置100パターン）は0件、棚の高さ（2段で約 1123×864）も変わらず"]], ["6.5", "2026年12月", "季節AVの商品に、扇風機・ヒーター・加湿器・空気清浄機を追加", ["季節AV部門で選べる商品の種類に、「扇風機」「ヒーター」「加湿器」「空気清浄機」を追加した（これまでは「テレビ」「エアコン」）", "それぞれ、棚の絵・アイコンを新しく描いた。かんたん版の「何の商品ですか？」や、くわしい版の商品の種類にも出る"]], ["6.4", "2026年12月", "STDの色を緑に／機種を置いたあとでも棚を1段に減らせるように", ["STD（入口）の色を、黄色から緑に変えた（札・矢印の出発の丸・色見本など）。MID は青、FLAG は赤のまま。色は「くわしい版」のデザイン設定で変えられる", "かんたん版の「棚の形を決めよう」で、段や列を「－」で減らしたとき、減らした場所にいた機種を空いている場所へ自動で寄せるようにした（矢印のつながりはそのまま）。これまでは、機種がいると段を減らせず、1段にできなかった", "例：2段の棚を「－」で1段にすると、すべての機種が1段に並ぶ（横が足りなければ列も増える）"]], ["6.3", "2026年12月", "型番・価格の札を商品の絵の下に付けて、どんな商品か一目で分かるように", ["原因：型番と価格の札が商品の絵の真ん中に重なり、冷蔵庫・洗濯機・電子レンジ・ドライヤーなどは、ほとんど隠れて何の商品か分からなかった", "改善：札を絵の下（棚の前面、お店の棚札と同じ位置）に移し、絵の全体が見えるようにした。札は「クラス＋型番」を1行、価格を2行目にして小さくまとめた。棚の上の絵は 絵＋札 で1つのまとまりに見える", "矢印・コンサルトークの札は、棚札を避けるようにした（上下をつなぐ矢印は札の下から出る）", "検証：6種類の商品を並べた見本・横5台の棚で、全商品の形が見えることを確認。矢印の札の重なりは、ばらばらな配置の300パターンで0件（矢印が棚札の角に触れるのは、機種を何列も飛ばす斜めの矢印などの特殊な配置だけ）", "棚の絵の高さを、札の分だけ使うので、絵は少し小さくなった（2段で約 1123×864）"]], ["6.2", "2026年12月", "コンサルトークの札が重ならないように、置き場所の決め方を作り直した", ["原因：札を「矢印の真ん中」に決め打ちで置いていたため、矢印が近いと札どうしや機種に重なっていた。幅のせまい札の高さの見積もりも足りなかった", "改善：矢印の上と、そのすぐ脇の候補を調べ、機種・ほかの札・ほかの矢印・枠外にぶつからない場所を選ぶようにした。入らないときは、札をおりたたんで（2行に）近くの空きへ置く", "検証：機種の数・棚の形・矢印の数をばらばらにした500パターン（密な配置を含む）で、札どうし・札と機種・枠外へのはみ出しがすべて0件。以前は同じ検証で150件中141件に重なりがあった"]], ["6.1", "2026年12月", "機種のプルダウンを見やすく", ["プルダウンを大きく・太字にして、右に大きな「▼」を付けた。えらんだ機種のクラス色の枠・背景と、左にクラス名の札を表示（文字が切れないよう、価格は一覧に出さない）", "えらぶ一覧は、クラス（STD・MID・FLAG）ごとにまとめた。まだ選んでいないときは、橙色の枠で「ここをタップして、えらんでください」と表示"]], ["6.0", "2026年12月", "「どの機種から／どの機種へ」をプルダウンに", ["「流れをつなごう」で、「どの機種から？」「どの機種へ？」を、ボタンの羅列からプルダウン（えらぶ欄）に変えた。クラス・メーカー・型番・価格が1行で見える"]], ["5.9", "2026年12月", "プレビューの棚の絵から「1段」「左から1」の見出しを外した", ["道案内（棚の絵）のプレビューから、列の見出し「左から1・2・3」と、段の見出し「1段・2段」を外した。棚の絵と矢印だけで見せる", "棚の列をタップすると、「棚の形を決めよう」に飛ぶ（これまでの見出しと同じ動き）"]], ["5.8", "2026年12月", "どこにも表示されない「くわしく書く」を、かんたん版の流れから削除", ["「流れをつなごう」の「くわしく書く」（お客様にたずねること・すすめ方）を削除した。いまの道案内の絵には表示されない項目だったため", "「お店と作った人も書く」は、シートの上に表示されるので残した"]], ["5.7", "2026年12月", "「流れ図」の見せ方を廃止（プレビューは道案内に統一）", ["プレビューの見せ方から「流れ図」をなくした。これまで流れ図で保存していた作戦表も、道案内（棚の絵と矢印）で開く", "見せ方の切り替えボタンは、「棚割り」「道案内＋棚割り」で保存した作戦表だけに表示"]], ["5.6", "2026年12月", "「流れをつなごう」の質問2を「コンサルトーク」に", ["流れ（矢印）の質問2「お客様は、なんと言いましたか？」を「コンサルトーク」に変えた"]], ["5.5", "2026年12月", "機種の入力を「メーカー・型番・価格・クラス」だけにした", ["「どんな機種がある？」では、メーカー・型番・価格・クラス（STD・MID・FLAG など）を、最初から全部見える形で入力するようにした。「くわしく書く」は廃止", "商品の種類は、ステップの最初の「何の商品ですか？」でまとめて選ぶ（選びなおすと、すべての機種に付く）", "特徴・「この機種で伝えること」は、かんたん版からは外した（くわしい版で入力できる）"]], ["5.4", "2026年12月", "かんたん版：各ステップでやることを1つに統一（機種の直しは「どんな機種がある？」へ）", ["機種の型番・価格・クラス・種類を直せるのは、「どんな機種がある？」だけにした。棚に置いた機種も、そこに並び「棚に置いた：左2・1段」と表示される", "「棚に機種を入れよう」は、置く・外すだけにした（直したいときは「どんな機種がある？で直す」ボタンで戻る）", "プレビューの機種をタップすると、「どんな機種がある？」のその機種に飛ぶ（光る枠も同じステップで出る）"]], ["5.3", "2026年12月", "「この機種のクラス」に言い方を変更／棚に置くステップの段の選択をなくした", ["「どんな機種がある？」の「この機種は、どの段？」を「この機種のクラス」に変えた（STD・MID・FLAG などから選ぶ）", "「棚に機種を入れよう」にあった「この機種は、どの段？」の選択をなくした（クラスは機種を書き出すときに決める）"]], ["5.2", "2026年12月", "機種を書き出すときに、段（STD・MID・FLAG）も選べるように", ["「どんな機種がある？」で、機種ごとに「どの段？」（STD・MID・FLAG など）を選べるようにした。選ばないときは「おまかせ」で、棚に置いた列から自動で決まる", "棚に置くときの機種の一覧にも、選んだ段の名前を表示。選んだ段は、棚から外しても残る", "保存・共有リンクにも、機種ごとの段を含める"]], ["5.1", "2026年12月", "商品の種類を先に選べるように／棚の数の「5ずつ」ボタンをやめた", ["「どんな機種がある？」の最初に「何の商品ですか？」を選べるようにした（テレビなど）。選ぶと、足す機種ぜんぶにその種類が付く。機種ごとの種類は「くわしく書く」から変えられる", "棚の横・段の数のボタンを「－」「＋」だけにした（5ずつのボタンは廃止）。上限なしは変わらない", "保存・共有リンクに、選んだ商品の種類も含める"]], ["5.0", "2026年12月", "かんたん版の順番を作り替え：機種 → 棚の形（上限なし）→ 棚に置く → 流れ", ["新しいステップ「どんな機種がある？」：まず使う機種をぜんぶ書き出す（種類・型番・価格）。棚のことはあとで考える", "「棚の形を決めよう」：横と段の数を ＋／－（5ずつも）で決める。8列・5段までの上限をなくした（最大 30列・20段）", "「棚に機種を入れよう」：棚の「＋」をタップ → 書き出した機種からえらんで置く。置いた機種は「棚から外す」で戻せる。置いていない機種の台数も表示", "そのあとに「流れをつなごう」（矢印）。ステップは全部で9個", "保存・共有リンクに、まだ棚に置いていない機種も含める（機種は最大120台）"]], ["4.9", "2026年12月", "かんたん版をプレビューとリンク（絵をタップして直す）", ["かんたん版で、プレビューの絵をタップすると、その部分を直す画面にとぶようにした（題名・狙い・注意点・棚・機種・矢印のお悩み札）", "いま直しているところを、プレビュー上でオレンジの枠でひからせるようにした（ステップごと、選んだ機種・矢印ごと）", "矢印の札をタップすると「流れ」の設定へ、機種をタップするとその機種の入力へすぐ移る。画面がせまいときは自動で入力画面に切りかわる", "プレビュー上でさわれる場所は、マウスを乗せると点線で目印が出る"]], ["4.8", "2026年12月", "プレビューを横画面（A4横）に統一／棚の場所を小学生向けの言葉に", ["道案内（棚の絵）のページを、横長のA4に収まるようにした。見出し・狙い・付帯品を小さくまとめ、棚の絵の高さは段の数に合わせて自動で調整する（2段で約 1123×846）", "PDF・画像の用紙の向きの初期値を「横」にした（「縦」「自動」も選べる）", "「A-1」のような記号をやめて、「左から1」「左1・1段」のように書くようにした。棚の絵の列の見出しも「左から1」「左から2」…", "機種の札から棚番を外し、級（STD など）だけにした（場所は列の見出しと段で分かる）"]], ["4.7", "2026年12月", "かんたん版：先に棚の形を決めてから、機種を入れる順番に", ["新しいステップ「棚の形を決めよう」：横に何台（1〜6）、何段（1〜4）かを数字のボタンで選ぶ。棚の絵がその場で変わる。1段だけの棚もここで選べる", "新しいステップ「棚に機種を入れよう」：棚の絵の「＋」の場所をタップすると、その場所に機種が入る。絵・型番・価格を入れるだけ", "機種の段（入口・ステップアップ・ゴール）は、場所の列から自動で決まる。変えたいときは、ボタンで選びなおせる", "これまでの「機種を入れよう」と「棚にならべよう」は、この2つのステップに置き換えた（ステップは8個のまま）"]], ["4.6", "2026年12月", "かんたん版を、小学生でも迷わない流れに見直し", ["ステップを11個から8個に整理し、見出しも質問の形にした（どの部門ですか？／作戦の名前と日にち／今週のねらいは？／機種を入れよう／棚にならべよう／流れをつなごう／つたえたいこと／できあがり）", "3つに分かれていた「機種」を1つにまとめた。入口・ステップアップ・ゴールの段ごとに色つきで並び、「＋」を押すだけで入れられる", "機種の入力は「絵・型番・価格」だけにした。メーカー・特徴・伝えることは「くわしく書く」に入れた（書かなくても大丈夫）", "流れ（矢印）は 1 どの機種から？ 2 お客様はなんと言った？ 3 どの機種へ？ 4 どの級？ の4つの質問に答える形にした。ヒアリングやすすめ方は「くわしく書く」へ", "注意点・付帯品・S4を1つのステップにまとめた（ぜんぶ、なくても大丈夫）", "「つぎへ」のボタンに、次のステップの名前を表示。できあがりは「① 保存する → ② 見る → ③ 共有する」の順に大きなボタンで案内"]], ["4.5", "2026年12月", "「このコンサルの流れは上級！」を矢印に表示", ["進め方（矢印）ごとに「このコンサルの流れは 初級！／中級！／上級！」を選べるようにした（おまかせもあり）", "矢印の札に「初級」「中級」「上級」の印を付け、矢印の色も級で変わる（初級＝緑、中級＝青、上級＝赤）。棚の絵の上に色の見本も表示", "「おまかせ」のときは、行き先の段の順番から自動で決める（いちばん手前の段＝初級、いちばん奥の段＝上級）", "前の版の「矢印の色（級）」のボタンは、この新しい選び方に置き換えた"]], ["4.4", "2026年12月", "矢印の色（級）を自分で指定できるように", ["進め方（矢印）ごとに「矢印の色（級）」を選べるようにした。段の名前（STD・MID・FLAG など）のボタンから選ぶと、その級の色になる", "「おまかせ」を選ぶと、これまでどおり行き先の機種の級の色になる", "棚の絵の上の色の見本は、いま使っている級だけを表示"]], ["4.3", "2026年12月", "矢印を「行き先のレベル」で色分け", ["矢印・出発の丸・札の枠を、行き先の段の色にした（STD＝金、MID＝青、FLAG＝赤）。どのレベルへ案内する矢印かが、色だけで分かる", "棚の絵の上に、色の見本（矢印の色＝行き先のレベル）を表示", "段の名前や色を変えたときは、矢印の色もそれに合わせて変わる"]], ["4.2", "2026年12月", "矢印が「どの機種から出ているか」を一目で分かるように", ["矢印の出発点に、青い丸（出発点）を付けた。丸が機種にくっついているので、どの機種から出た矢印かが分かる", "矢印を、機種のイラストの縁にぴったりつないだ（これまでは少し離れていた）", "1つ飛ばす矢印は、出発の機種の上から出て、行き先の機種の上へ下りる「橋」の形にした。出発も行き先もはっきり分かる", "機種が小さいとき、価格の札がイラストの上に重なるようにして、矢印の通り道とぶつからないようにした"]], ["4.1", "2026年12月", "矢印が交差せず、一目で流れが分かるように整理", ["矢印の出口・入口を、機種の側面に等間隔で割り当てた。行き先の高さ順に並べるので、となりの棚へ向かう矢印は交差しない", "1つ飛ばす矢印は、機種の上のすき間を通る専用の通り道にした。機種の背後を通らず、他の矢印とも重ならない", "矢印の札を小さく、細い線にして、札が矢印を隠さないようにした。スタート・ゴールの印は、矢印と重なるのでやめた"]], ["4.0", "2026年12月", "矢印をまっすぐにして、小学生でも分かる棚の絵に", ["棚の絵の矢印を、曲がらない「まっすぐ」だけにした。となりの棚へは横まっすぐ、上下の段へはななめや縦のまっすぐ。クネクネ曲がる矢印はなくなった", "お客様のお悩みの札を、矢印の途中（飛ばす矢印は行き先の手前）に置いた。同じ棚から出る矢印は、少しずらして重ならないようにした", "棚が1段で機種が5台以上並ぶときは、矢印の札が重なることがある（今後の改善点）"]], ["3.9", "2026年12月", "「これ！」の印をやめ、棚1段だけの作戦表に対応", ["矢印の先の「これ！」の印をやめた（矢印と札だけで見せる）", "棚割りの設定で、段を1段まで減らせるようにした。「▭ 1段だけにする」ボタンで、すべての機種を1段に横並びにできる", "1段に機種が多いとき（5台など）は、矢印を細くし、価格の札を小さくして見やすくした"]], ["3.8", "2026年12月", "棚の絵と矢印だけの1ページにまとめた", ["下のコメント（ステップ説明）をやめて、棚の絵と矢印だけのシンプルな1ページにした。今週の狙い・注意点・付帯品・S4は従来どおり", "矢印の札は「お客様のお悩み」。矢印の先の機種に「これ！」の印が付き、「このお悩みには、これ！」と一目で分かる", "ステップ番号をやめた（スタート・ゴールの印は残した）。入力欄の名前も「お客様のお悩み」に変更"]], ["3.7", "2026年12月", "番号と矢印の種類をへらして、すっきりさせた", ["矢印は1種類（青い太い矢印）に統一。「いちばん大切」の赤い矢印と、そのボタンはやめた", "矢印の番号をやめた。番号は棚の絵のステップ番号（1・2・3…）だけ。矢印の札は「お客様のひとこと」だけを表示", "下のステップの各案内に「ここ（棚A-1）➜ つぎの棚（B-1）」を大きく表示し、どこからどこへ案内するかをコメントでも分かるようにした"]], ["3.6", "2026年12月", "矢印をさらに目立たせ、番号で下のトーク例とつなぐ", ["矢印をさらに太くし、きっかけの札を大きくした。札には番号を付け、いちばん大切な案内は赤、そのほかは青", "下のステップの「トーク例」の番号が、棚の絵の矢印の番号と同じになった。矢印を見て、同じ番号のトーク例（きく・はなす）を読めばよい", "棚が1段だけの作戦表でも見やすいように、機種の間隔を広げて札が重ならないようにした"]], ["3.5", "2026年12月", "棚の絵に型番・価格を内蔵し、案内の流れを矢印で強調", ["1ページ目の棚の絵で、型番・価格・STD/MID/FLAG・棚番を商品のイラストの中に表示（別の棚札は廃止）。商品のイラストを大きくした", "すべての案内を太い矢印にして、きっかけの一言も矢印に添えた。いちばん大切な案内は赤、そのほかは青で、矢印の色だけで見分けられる", "「このお客様はこの順番で、この棚へ」が棚の絵だけで分かるように整理（ステップ番号・スタート・ゴール付き）"]], ["3.4", "2026年12月", "いちばん大切な案内を、棚の絵の太い矢印で見せる", ["進め方ごとに「★ いちばん大切な案内にする」ボタンを追加。ONにすると、1ページ目の棚の絵で赤い太い矢印と「★きっかけ」の札になる", "棚の絵に、すべての案内を矢印でつなげて表示（大切なもの以外は細いグレーの矢印）。コメントを読まなくても、どこからどこへ案内するかが見える", "下のステップの説明にも「★ いちばん大切な案内」の目印を表示。見本の作戦表では「配信を見る」を設定済み"]], ["3.3", "2026年12月", "棚の絵＋ステップを1ページ目にまとめる", ["1ページ目の「買い場の地図」を大きな棚の絵にした。商品のイラスト、大きなステップ番号、棚札、「つぎは ③ ④ へ」を表示。スタート・ゴールも棚の上に表示", "棚の絵の番号と、下の「ステップ」の番号が同じなので、見比べながら読める", "プレビューの見せ方ボタンを「道案内」と「流れ図」の2つに整理（棚割り表示の作戦表は従来どおり開く）"]], ["3.2", "2026年12月", "小学生でも読める「道案内」表示", ["プレビューに「道案内」を追加し、新しい作戦表の初期表示にした。「ステップ1・2・3…」の順に、1つの棚（機種）ごとに読める", "各ステップ：その棚の商品イラストと棚札／この機種で話すこと／お客様が「○○」と言ったら → きく（質問）→ はなす → つぎの棚へ（棚番・機種・ステップ番号）", "最初のページに「買い場の地図」を表示。棚を正面から見た形で、各棚に商品イラスト・棚番・ステップ番号を出す", "スタート（入口の棚）とゴール（決めてもらう棚）を、ステップの見出しに表示", "見せ方は「道案内（おすすめ）／棚割り／流れ図／道案内＋棚割り」から選べる。これまでの作戦表は従来の表示のまま開く"]], ["3.1", "2026年12月", "線をたどらなくても分かる「案内表示」", ["棚割りの各商品の下に「お客様の反応 → 次の棚」の案内を表示（例：①配信を見る → B-1）。矢印の線をたどらなくても、その場で次にご案内する棚が分かる", "案内される側の商品には「①④から案内」を表示し、どこから来るお客様かも分かる", "矢印は初期では出さず、プレビュー上の「矢印も重ねる」ボタンで必要なときだけ重ねられる（商品が大きく見やすくなる）", "「矢印も重ねる」の設定は保存・共有リンクにも含まれる"]], ["3.0", "2026年12月", "棚に商品が並んで見える買い場表示", ["買い場の棚割りを、実物の商品が棚に並んでいるような見た目に変更。テレビならテレビ、冷蔵庫なら冷蔵庫のイラストが棚板の上に立ち、一目で「どの商品がどこにあるか」が分かる", "商品のイラストは10種類（テレビ・エアコン・冷蔵庫・洗濯機・電子レンジ・ドライヤー・炊飯器・パソコン・イヤホン・スマートフォン）。実物の大きさの比に合わせて描く。写真を入れた機種は写真を表示", "棚の前面に、お店と同じ「棚札」（棚番・段の名前・メーカー・型番・特徴・税込価格）を表示", "「この機種で伝えること」は棚の下に一覧で表示（棚番つき）。矢印は商品の中央に向かうようにした"]], ["2.9", "2026年12月", "棚割りをタップで配置／商品のイラストと買い場の見た目", ["棚割りの指定を、ボタンをタップして置く方式に変更。① 動かしたい機種をタップ → ② 置きたい場所をタップ（入れ替えもできる）。列・段もボタンでふやす／へらす", "「売場」の表記を「買い場」に統一", "機種ごとに「商品の種類」をタップで選べる。部門ごとに、季節AV＝テレビ・エアコン／家電＝冷蔵庫・洗濯機・電子レンジ・ドライヤー・炊飯器／情報＝パソコン／通信＝イヤホン・スマートフォン", "写真がない機種カードに、商品の種類のイラストを表示。棚割りの選択画面にも表示", "棚割りに「買い場の看板」を表示（部門の色・マーク）。部門ごとに、壁の棚（季節AV）・床置きの展示台（家電）・テーブル（情報）・カウンターのケース（通信）の見た目に切り替わる", "棚の下に「お客様はここ（棚の正面）から見ます」の帯を追加し、実際の買い場に立って見比べやすくした"]], ["2.8", "2026年12月", "買い場の棚割り表示（実際の買い場と見比べられる完成画面）", ["完成画面に「買い場の棚割り」表示を追加。棚を正面から見た形（左から A・B・C…／上から 1・2・3段）に機種を並べ、実際の商品の配置と見比べられる", "各機種カードの上に「棚 A-1」のような棚番を表示。コンサルトークの機種名の横にも同じ棚番が出て、図・棚・トークがつながる", "プレビューの上に「見せ方」を追加：買い場の棚割り／流れ図／両方（2ページ）。両方を選ぶと、2ページ目に「棚番チェック表」が付く", "機種ごとに「買い場の列」「買い場の段」を選べる（くわしい版）。未入力なら STD→MID→FLAG の順に自動で並べる（おまかせ）", "かんたん版に「買い場の場所」ステップを追加。買い場の名前と、機種ごとの列・段を選ぶと、できあがりの棚割りが小さく確認できる", "上下の段の機種どうしは、矢印を上下につなぐ。矢印の経路探索は縦向きの出入口にも対応（重なりなしの方針は同じ）", "新しい作戦表の初期表示は「買い場の棚割り」。これまでの作戦表は従来の「流れ図」のまま開く", "共有リンク・保存に、棚の位置と買い場の名前も含める"]], ["2.7", "2026年11月", "横画面での配置", ["横画面（幅1000px以上）では、プレビューを左、入力項目を右に表示するよう変更", "縦画面・スマホは従来どおり（「作成」「プレビュー」のタブ切り替え）"]], ["2.6", "2026年11月", "分かりやすさと安全性の改善", ["「どの機種から、どの機種へ」を、タップして選ぶ大きなボタン式に変更（かんたん版）。①出発 → きっかけ → ②行き先の順で、矢印の向きが分かる", "「STD 機種名 ➜ MID 機種名」の色付きの要約を、各進め方の上に表示（くわしい版にも表示）。出発と行き先が同じときは注意を表示", "保存していない変更があるままページを閉じる・移動するとき、確認のポップアップを表示", "「新規」「サンプル」「保存した作戦表の切り替え」の前にも、保存の確認画面を表示（保存して移る／保存しないで移る／やめる）", "かんたん版の最後に「共有する」ボタンを追加（公開版はリンク共有、Claude版はPDF・画像出力と共有メニューの案内）"]], ["2.5", "2026年11月", "かんたん版の入力（順番に進める）", ["作成画面に「かんたん版」と「くわしい版」の切り替えを追加（かんたん版が初期、選んだ方は次回も保持）", "かんたん版：1画面に1つずつ、順番に入力する形式（部門→タイトル→今週の狙い→各段の機種→進め方（矢印）→注意点→付帯品とS4→できあがり）", "進み具合を示す進捗バーと、ステップ番号（入力済みはチェック印、押すと移動）を表示", "文字・入力欄を大きくし、書き方の例（例）…）をやさしい言葉で表示", "最後の画面で入力漏れを確認し、保存・プレビュー・PDF・画像出力へ進める", "くわしい版は従来どおり（文字サイズ・色・写真・段の編集など）"]], ["2.4", "2026年11月", "コメント表示の改良", ["きっかけコメントを矢印の線の途中に埋め込む表示に変更（━━ ① 配信を見る ━━▶）", "コメントを、さりげない細い四角枠で囲む（色は行き先の段の色）", "直線が短くて入らないときは、線のすぐ脇に置く", "矢印ごとに「一言の表示位置」（おまかせ／出発の近く／中ほど／到着の近く）を選べる", "更新履歴の表示と、シート下部へのバージョン表記を追加"]], ["2.3", "2026年11月", "自動レイアウトの刷新（矢印）", ["矢印の経路を、機種を避けて直角に進む経路探索方式に全面刷新", "他の矢印と18px以上離して引き、平行して重ならないようにした", "曲がりが少ない経路を選び、近い矢印から先に引く", "矢印を実線のみに統一し、線を太く・矢じりを大きくした", "機種どうしの縦の間隔を広げ、矢印の通り道を確保"]], ["2.2", "2026年11月", "同じ順番の段を縦に並べる", ["「順番」が同じ段は、同じ列に縦に並ぶ", "同じ列の段は、共通の見出しにまとめず、段ごとに色付きの見出しと枠で表示", "ステップアップのヒアリングの判定を、順番の数字ベースに変更"]], ["2.1", "2026年11月", "段の順番を数字で選べるように", ["各段に「順番」（1〜6）を設定でき、1が一番左になる", "矢印が重なって見えなくなる問題の修正（縦線を通路ごとに割り当て）", "同じ段を結ぶ矢印、段を飛ばす矢印の通り道を整理"]], ["2.0", "2026年11月", "部門テーマとコンサル先の追加", ["部門（季節AV／家電／情報／通信）を選ぶと、背景色とデザインがその部門のシートに切り替わる", "コンサル先の段を追加できる（初期は STD / MID / FLAG、最大6つ）", "段の名前・補足・色を編集でき、不要な段は削除できる", "書き出すファイル名の先頭に部門名を付ける"]], ["1.2", "2026年11月", "リンクで共有", ["作戦表をリンクにして共有する機能（サーバー保存なし、リンク内にデータを格納）", "合言葉（8文字以上）による暗号化に対応（任意）", "受け取り側に確認画面を表示し、不正なデータは読み込まない安全対策", "写真はリンクに含めない"]], ["1.1", "2026年11月", "画像出力と高解像度出力", ["PDFに加えて、PNG画像で出力できるようにした", "解像度（標準／高／最高）を選べ、拡大しても文字がつぶれにくい", "端末ごとの上限に合わせて、解像度を自動で調整", "README（PDF／Markdown）と、図入りの使い方ガイドを作成"]], ["1.0", "2026年11月", "初版公開（GitHub Pages）", ["作戦のフロー図（STD／MID／FLAG の3段、矢印、段を飛ばす流れ）", "機種カード（メーカー＝型番／価格／特徴／伝えること／写真）", "コンサルトーク（ヒアリングとコンサルのしかた）を1ページ目に掲載", "今週の狙い・注意点を大きな文字で表示し、タイトルを最大の文字に", "コンサルトーク下に「付帯品（左）」「S4（右）」の箇条書き枠を追加", "A4／A3、横／縦、文字サイズの詳細設定、保存、PDF出力", "サイト名を「戦略メーカー」、公開URLを sennryakumaker に変更", "※ 色の再設計は取りやめ、以前の配色に戻して公開"]]];
 function verDialog(){
   shRender('<h2 id="shtitle">更新履歴　<small style="font-weight:500;color:var(--muted)">いまは Ver.'+VERSION+'</small></h2>'+
    CHANGELOG.map(function(v){return '<div class="warn" style="margin:10px 0"><b>Ver.'+esc(v[0])+'</b>　'+esc(v[2])+' <span style="color:var(--muted)">（'+esc(v[1])+'）</span><ul style="margin:4px 0 0;padding-left:1.2em">'+v[3].map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>'}).join('')+
@@ -1069,9 +1544,12 @@ document.addEventListener('input',function(e){
     changed();return;
   }
   if(t.dataset.k){p[t.dataset.k]=t.value;changed();return}
+  if(t.dataset.pid){var pm=(p.pool||[]).filter(function(x){return x.id===t.dataset.pid})[0];if(!pm)return;var pf=t.dataset.f;pm[pf]=pf==='price'?(t.value===''?'':Number(t.value)):t.value;changed();return}
   if(t.dataset.nid){
     var n=p.nodes.filter(function(x){return x.id===t.dataset.nid})[0];if(!n)return;
-    var f=t.dataset.f;n[f]=f==='price'?(t.value===''?'':Number(t.value)):t.value;
+    var f=t.dataset.f;
+    if(f==='sc'||f==='sr'){if(t.value==='')delete n[f];else n[f]=+t.value;changed();renderEditor();return}
+    n[f]=f==='price'?(t.value===''?'':Number(t.value)):t.value;
     changed();
     if(f==='tier'){renderEditor()}else if(f==='model'||f==='name'){refreshEdgeLabels()}
     return;
@@ -1091,17 +1569,53 @@ document.addEventListener('click',function(e){
     if(st.pane==='view')setTimeout(fit,0);return;
   }
   if(a==='newplan'){guardLeave(function(){loadPlan(blankPlan())});return}
-  if(a==='sample'){guardLeave(function(){loadPlan(samplePlan())});return}
+  if(a==='sample'){sampleDialog();return}
   if(a==='save'){savePlan();return}
   if(a==='del'){deletePlan();return}
   if(a==='pdf'){exportPdf();return}
   if(a==='img'){exportImg();return}
+  if(a==='nkind'){var kn=nodeById(id);if(kn){kn.kind=(kn.kind===b.dataset.v)?'':b.dataset.v;changed();renderEditor()}return}
+  if(a==='scell'){var S0=shelfSize(p),cc=+b.dataset.c,rr=+b.dataset.r,at=p.nodes.filter(function(n){return S0.pos[n.id].c===cc&&S0.pos[n.id].r===rr})[0],sl=st.pk?nodeById2(st.pk):null;
+    if(!sl){if(at)st.pk=at.id;renderEditor();return}
+    if(at&&at.id===sl.id){st.pk=null;renderEditor();return}
+    shelfFreeze(p);var o={c:sl.sc,r:sl.sr};if(at){at.sc=o.c;at.sr=o.r}sl.sc=cc;sl.sr=rr;p.sg={c:Math.max(S0.c,cc),r:Math.max(S0.r,rr)};st.pk=null;changed();renderEditor();return}
+  if(a==='sone'){var P1=shelfPos(p),ord=p.nodes.slice().sort(function(x,y){return P1[x.id].c-P1[y.id].c||P1[x.id].r-P1[y.id].r});
+    ord.forEach(function(n,i){n.sc=Math.min(i+1,30);n.sr=1});p.sg={c:Math.min(Math.max(ord.length,1),30),r:1};changed();renderEditor();return}
+  if(a==='sgrid'){var S1=shelfSize(p),v=b.dataset.v;p.sg={c:S1.c,r:S1.r};if(v==='c+')p.sg.c++;if(v==='c-')p.sg.c--;if(v==='r+')p.sg.r++;if(v==='r-')p.sg.r--;changed();renderEditor();return}
+  if(a==='elv'){var gl=p.edges.filter(function(x){return x.id===id})[0];if(gl){gl.lv=b.dataset.v||'';changed();renderEditor()}return}
+  if(a==='eimp'){var ge=p.edges.filter(function(x){return x.id===id})[0];if(ge){ge.imp=!ge.imp;changed();renderEditor()}return}
+  if(a==='sarrow'){p.sa=!p.sa;changed();return}
+  if(a==='view'){p.view=b.dataset.v;changed();return}
   if(a==='mode'){st.mode=b.dataset.v==='full'?'full':'easy';try{localStorage.setItem('sm_mode',st.mode)}catch(e){}renderEditor();return}
   if(a==='estep'){var v=b.dataset.v,nn=easySteps().length;st.step=v==='next'?st.step+1:(v==='prev'?st.step-1:+v);st.step=Math.max(0,Math.min(nn-1,st.step||0));renderEditor();var ed=$('#ed');if(ed)ed.scrollTop=0;try{window.scrollTo(0,0)}catch(e){}return}
   if(a==='epick'){var ee=p.edges.filter(function(x){return x.id===id})[0];if(ee){ee[b.dataset.f]=b.dataset.v;changed();renderEditor()}return}
+  if(a==='theme'){var o=['auto','light','dark'];setTheme(o[(o.indexOf(getTheme())+1)%3]);return}
   if(a==='ver'){verDialog();return}
   if(a==='share'){if(STANDALONE)shareDialog();else shareHelp();return}
-  if(a==='nadd'){p.nodes.push({id:uid('n'),tier:b.dataset.t,maker:'',model:'',name:'',price:'',point:'',photo:''})}
+  if(a==='padd'){p.pool=p.pool||[];var lk3=p.mkind||(p.pool.length?p.pool[p.pool.length-1].kind:(p.nodes.length?p.nodes[p.nodes.length-1].kind:''));if(!lk3&&p.dept)lk3=kindsFor(p)[0].id;p.pool.push({id:uid('m'),maker:'',model:'',name:'',price:'',point:'',photo:'',kind:lk3||''});changed();renderEditor();return}
+  if(a==='dkind'){var dv=b.dataset.v;p.mkind=(p.mkind===dv)?'':dv;if(p.mkind){(p.pool||[]).concat(p.nodes).forEach(function(m){m.kind=p.mkind})}changed();renderEditor();return}
+  if(a==='ptier'){var pt=(p.pool||[]).filter(function(x){return x.id===id})[0];if(pt){pt.tier=b.dataset.v;changed();renderEditor()}return}
+  if(a==='goedit'){pvJump('node:'+id);return}
+  if(a==='pdel'){p.pool=(p.pool||[]).filter(function(x){return x.id!==id});changed();renderEditor();return}
+  if(a==='pkind'){var pk=(p.pool||[]).filter(function(x){return x.id===id})[0];if(pk){pk.kind=(pk.kind===b.dataset.v)?'':b.dataset.v;changed();renderEditor()}return}
+  if(a==='cell'){st.cell={c:+b.dataset.c,r:+b.dataset.r};st.ezSel=null;renderEditor();return}
+  if(a==='place'&&st.cell){var m2=(p.pool||[]).filter(function(x){return x.id===id})[0];if(!m2)return;var Sz=shelfSize(p),Lq=tierList(p);shelfFreeze(p);var nid2=uid('n');
+    p.nodes.push({id:nid2,tier:(m2.tier&&Lq.some(function(t){return t.id===m2.tier}))?m2.tier:Lq[Math.min(Lq.length-1,Math.floor((st.cell.c-1)*Lq.length/Sz.c))].id,maker:m2.maker||'',model:m2.model||'',name:m2.name||'',price:m2.price===undefined?'':m2.price,point:m2.point||'',photo:m2.photo||'',kind:m2.kind||'',sc:st.cell.c,sr:st.cell.r});
+    p.pool=p.pool.filter(function(x){return x.id!==id});p.sg={c:Sz.c,r:Sz.r};st.ezSel=nid2;st.cell=null;changed();renderEditor();return}
+  if(a==='unplace'){var un=nodeById2(id);if(un){p.pool=p.pool||[];p.pool.push({id:uid('m'),maker:un.maker,model:un.model,name:un.name,price:un.price,point:un.point,photo:un.photo||'',kind:un.kind||'',tier:un.tier});shelfFreeze(p);p.nodes=p.nodes.filter(function(x){return x.id!==id});p.edges=p.edges.filter(function(x){return x.from!==id&&x.to!==id});st.ezSel=null;changed();renderEditor()}return}
+  if(a==='esz'){var Se=shelfSize(p),k2=b.dataset.k,dd=+b.dataset.d,nv=Math.max(1,Math.min(k2==='c'?30:20,Se[k2]+dd));shelfFreeze(p);var C=Se.c,R=Se.r;if(k2==='c')C=nv;else R=nv;
+    var occ={};p.nodes.forEach(function(n){if(n.sc<=C&&n.sr<=R)occ[n.sc+'_'+n.sr]=1});
+    /* 減らした列・段にいた機種は、空いている場所へ自動で寄せる（1段にしたいときも、機種があって止まらない） */
+    p.nodes.filter(function(n){return n.sc>C||n.sr>R}).sort(function(x,y){return x.sr-y.sr||x.sc-y.sc}).forEach(function(n){var done=false;
+      for(var r=1;r<=R&&!done;r++)for(var c=1;c<=C&&!done;c++)if(!occ[c+'_'+r]){n.sc=c;n.sr=r;occ[c+'_'+r]=1;done=true}
+      if(!done){if(k2==='r'){C++;n.sc=C;n.sr=1}else{R++;n.sc=1;n.sr=R}occ[n.sc+'_'+n.sr]=1}});
+    p.sg={c:Math.min(30,C),r:Math.min(20,R)};changed();renderEditor();return}
+  if(a==='esh'){var Sx=shelfSize(p),kk=b.dataset.k,vv=+b.dataset.v;shelfFreeze(p);p.sg={c:Sx.c,r:Sx.r};p.sg[kk]=vv;changed();renderEditor();return}
+  if(a==='csel'){st.ezSel=id;st.cell=null;renderEditor();return}
+  if(a==='ntier'){var nt=nodeById2(id);if(nt){nt.tier=b.dataset.v;changed();renderEditor()}return}
+  if(a==='cadd'){var Sy=shelfSize(p),cc2=+b.dataset.c,rr2=+b.dataset.r,Lt=tierList(p),lk2=p.nodes.length?p.nodes[p.nodes.length-1].kind:'';if(!lk2&&p.dept)lk2=kindsFor(p)[0].id;
+    shelfFreeze(p);var nid=uid('n');p.nodes.push({id:nid,tier:Lt[Math.min(Lt.length-1,Math.floor((cc2-1)*Lt.length/Sy.c))].id,maker:'',model:'',name:'',price:'',point:'',photo:'',kind:lk2||'',sc:cc2,sr:rr2});p.sg={c:Sy.c,r:Sy.r};st.ezSel=nid;changed();renderEditor();return}
+  if(a==='nadd'){var lk=p.nodes.length?p.nodes[p.nodes.length-1].kind:'';if(!lk&&p.dept)lk=kindsFor(p)[0].id;p.nodes.push({id:uid('n'),tier:b.dataset.t,maker:'',model:'',name:'',price:'',point:'',photo:'',kind:lk||''})}
   else if(a==='ndel'){p.nodes=p.nodes.filter(function(x){return x.id!==id});p.edges=p.edges.filter(function(x){return x.from!==id&&x.to!==id})}
   else if(a==='nup'){moveIn(p.nodes,id,-1,true)}
   else if(a==='ndown'){moveIn(p.nodes,id,1,true)}
@@ -1156,7 +1670,7 @@ window.addEventListener('beforeunload',function(e){
 });
 /* ---------- start ---------- */
 st.cur=samplePlan();
-renderEditor();renderPreview();renderBar();
+setTheme(getTheme(),true);renderEditor();renderPreview();renderBar();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){schedulePreview()});
 
 (async function init(){
