@@ -1319,7 +1319,7 @@ function deletePlan(){
 }
 
 /* ---------- PDF ---------- */
-var STANDALONE=false;
+var STANDALONE=true;
 async function saveBlob(name,blob){
   if(dlcap){await dlcap.save({filename:name,data:blob});return}
   if(!STANDALONE)throw new Error('この表示では保存に対応していません');
